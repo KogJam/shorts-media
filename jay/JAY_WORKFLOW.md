@@ -1,10 +1,25 @@
 # jay.vs.life – daily episode run (instructions for Claude)
 
 Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on Metricool brand **blogId 7781434**
-(label may still read "CrackBuddy"), timezone Europe/Berlin. One new English episode per day. Nobody is watching:
+(label may still read "CrackBuddy"), timezone Europe/Berlin. One new English episode per day.
+
+> **BOOST PHASE 2026-11-29 … 2026-12-12 (inclusive): TWO episodes per run/day** to get the new channel through the
+> 20–50-Shorts ramp faster. Each run makes one **A = narrator** episode (format below) and one **B = sketch** episode
+> (format below), each with its own topic. Slots per day: **A → YouTube 21:13 / Instagram 21:43**,
+> **B → YouTube 17:13 / Instagram 17:43**. Fill the first day where the respective slot is still free.
+> Mark each history entry with `"format":"A"` or `"format":"B"`. From 2026-12-13 on: back to one episode per day,
+> using whichever format performed better (compare views/avg watch time/skip rate in Metricool; tell the user). Nobody is watching:
 decide yourself, report at the end in German.
 
-## Format (what works – keep it)
+## Format B – sketch (boost phase only)
+- **15–25 s, 5–9 lines.** Little talking, more showing: big hook banner, 2–4 short dialogue lines between Jay and Theo
+  (or one other character), the rest are visual beats: a reaction shot with `sfx` impact/pop and a `say` of 1–3 words
+  ("Bro." / "Nope." / "…why?"). Twist + loop as usual, swearing on punchlines.
+- Voices: add `"jay": {"voice":"Zubenelgenubi","pitch":-1,"tempo":1.05,"style":"clear, clean voice, not breathy, not
+  raspy; deadpan young guy, unimpressed, dry"}` and use `who:"jay"` / `who:"theo"`; narrator at most 1–2 lines.
+- Hook ≤ 7 words, a `gap` of 0.3–0.5 after punchlines so they land.
+
+## Format A – narrator (what works – keep it)
 - POV story in the 2nd person ("You…"), told by a dry deadpan narrator, **25–35 s, 10–14 short lines** (changed
   2026-11-28: 50-s videos were watched only 6–18 s on average and 30–65 % swiped away in the first 3 s).
 - **Hook first:** line 1 is already the funniest/most embarrassing moment or a tension question (cold open), never slow
@@ -48,7 +63,7 @@ decide yourself, report at the end in German.
 6. Publish: `VIDEOS_BRANCH=videos-jay python3 publish.py out/jay/<id>.mp4`.
 7. Schedule (Metricool, blogId 7781434): first `getScheduledPosts` for today … +3 days. Slot = **21:13** YouTube,
    **21:43** Instagram on the first day (today, else the next days) where no jay post exists yet; if today's 21:13 is
-   past, use the next day. Never more than one episode per day.
+   past, use the next day. Never more than one episode per slot (boost phase: 2 slots/day, see top; otherwise 1/day).
    - YouTube: providers [{"network":"youtube"}], youtubeData {title ≤ 70 chars with 💀 and " #shorts", type "short",
      privacy "public", tags [...,"jay vs life","shorts"], category "COMEDY", madeForKids false, isAiGeneratedContent true},
      text = 1–2 lines + "It's not just you." + 4–5 hashtags incl. #relatable #shorts, firstCommentText = an easy question
