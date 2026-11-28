@@ -50,7 +50,7 @@ decide yourself, report at the end in German.
    **21:43** Instagram on the first day (today, else the next days) where no jay post exists yet; if today's 21:13 is
    past, use the next day. Never more than one episode per day.
    - YouTube: providers [{"network":"youtube"}], youtubeData {title ≤ 70 chars with 💀 and " #shorts", type "short",
-     privacy "public", tags [...,"jay vs life","shorts"], category "COMEDY", madeForKids false, isAiGeneratedContent false},
+     privacy "public", tags [...,"jay vs life","shorts"], category "COMEDY", madeForKids false, isAiGeneratedContent true},
      text = 1–2 lines + "It's not just you." + 4–5 hashtags incl. #relatable #shorts, firstCommentText = an easy question
      or "Tag the friend who…".
    - Instagram: separate post, providers [{"network":"instagram"}], same media URL (use the static.metricool.com URL
