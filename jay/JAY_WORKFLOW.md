@@ -3,23 +3,12 @@
 Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on Metricool brand **blogId 7781434**
 (label may still read "CrackBuddy"), timezone Europe/Berlin. One new English episode per day.
 
-> **BOOST PHASE 2026-11-29 … 2026-12-12 (inclusive): TWO episodes per run/day** to get the new channel through the
-> 20–50-Shorts ramp faster. Each run makes one **A = narrator** episode (format below) and one **B = sketch** episode
-> (format below), each with its own topic. Slots per day: **A → YouTube 21:13 / Instagram 21:43**,
-> **B → YouTube 17:13 / Instagram 17:43**. Fill the first day where the respective slot is still free.
-> Mark each history entry with `"format":"A"` or `"format":"B"`. From 2026-12-13 on: back to one episode per day,
-> using whichever format performed better (compare views/avg watch time/skip rate in Metricool; tell the user). Nobody is watching:
-decide yourself, report at the end in German.
+> **BOOST PHASE 2026-11-29 … 2026-12-12 (inclusive): TWO episodes per run/day** (same format, two different topics)
+> to get the new channel through the 20–50-Shorts ramp faster. Slots per day: **episode 1 → YouTube 17:13 /
+> Instagram 17:43**, **episode 2 → YouTube 21:13 / Instagram 21:43**. Fill the first day where a slot is still free.
+> From 2026-12-13 on: back to one episode per day (21:13 / 21:43).
 
-## Format B – sketch (boost phase only)
-- **15–25 s, 5–9 lines.** Little talking, more showing: big hook banner, 2–4 short dialogue lines between Jay and Theo
-  (or one other character), the rest are visual beats: a reaction shot with `sfx` impact/pop and a `say` of 1–3 words
-  ("Bro." / "Nope." / "…why?"). Twist + loop as usual, swearing on punchlines.
-- Voices: add `"jay": {"voice":"Zubenelgenubi","pitch":-1,"tempo":1.05,"style":"clear, clean voice, not breathy, not
-  raspy; deadpan young guy, unimpressed, dry"}` and use `who:"jay"` / `who:"theo"`; narrator at most 1–2 lines.
-- Hook ≤ 7 words, a `gap` of 0.3–0.5 after punchlines so they land.
-
-## Format A – narrator (what works – keep it)
+## Format (what works – keep it)
 - POV story in the 2nd person ("You…"), told by a dry deadpan narrator, **25–35 s, 10–14 short lines** (changed
   2026-11-28: 50-s videos were watched only 6–18 s on average and 30–65 % swiped away in the first 3 s).
 - **Hook first:** line 1 is already the funniest/most embarrassing moment or a tension question (cold open), never slow
@@ -28,7 +17,7 @@ decide yourself, report at the end in German.
 - **Funny and tense the whole time:** a joke, roast or escalation every ~4–5 s, new image or camera move every
   2–3 s, no filler lines. Build it like a mini thriller: things get worse and worse → twist → loop.
 - Vary the structure from episode to episode (narrator-led, Theo dialogue-led, countdown, "rules"…) so the channel
-  does not look like mass-produced content.
+  does not look like mass-produced content (but always narrator-led, no pure sketch format).
 - Best so far: "enjoy your meal – you too" (1.4k IG views, 18 s watch time) – short, awkward social moments win.
 - **Topic: an everyday moment almost everyone has lived** ("haha that happened to me" / "relatable"). Not niche,
   not about a specific product, person, game or event. Ideas: forgetting why you entered a room, "enjoy your meal" –
