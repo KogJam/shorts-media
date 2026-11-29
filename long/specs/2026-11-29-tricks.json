@@ -1,0 +1,520 @@
+{
+ "id": "long-2026-11-29-tricks",
+ "title": "Dolphins Sleep With Half a Brain (+9 Wilder Animal Tricks)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "HALF ASLEEP?",
+ "thumb_emoji": "🐬",
+ "intro": [
+  {
+   "say": "Every winter, this animal's eyes turn from gold to deep blue. And it's not a trick of the light.",
+   "q": "reindeer",
+   "q2": "caribou",
+   "clip": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4",
+   "clip_id": 328170
+  },
+  {
+   "say": "A lizard that blushes with tiny crystals instead of paint. A cat that flips itself over in mid air.",
+   "q": "chameleon",
+   "q2": "cat jumping",
+   "clip": "/root/.cache/shorts_clips/8d2bd5a4d0685e65.mp4",
+   "clip_id": 305863,
+   "clip2": "/root/.cache/shorts_clips/678d9cae025698ba.mp4",
+   "clip2_id": 131987
+  },
+  {
+   "say": "Here are ten animal tricks, counted down. And number one is an animal that has never once been fully asleep. Not for a single night. Stay for it.",
+   "q": "dolphin",
+   "q2": "dolphin jumping",
+   "clip": "/root/.cache/shorts_clips/21ae74ba0320e940.mp4",
+   "clip_id": 336601
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hares turn white before it snows",
+   "scenes": [
+    {
+     "say": "Every fall, snowshoe hares do a full costume change. Their summer coat is brown. Their winter coat is bright white.",
+     "q": "snowshoe hare",
+     "q2": "hare",
+     "clip": "/root/.cache/shorts_clips/c77b5998a0c9d615.mp4",
+     "clip_id": 128585,
+     "clip2": "/root/.cache/shorts_clips/ad2210fb8e8aa6c0.mp4",
+     "clip2_id": 177886
+    },
+    {
+     "say": "They are named for their huge back feet. Wide and furry, they spread the hare's weight like real snowshoes, so it can run on top of soft snow.",
+     "q": "hare running",
+     "q2": "hare snow",
+     "clip": "/root/.cache/shorts_clips/8e7f02843ee77e28.mp4",
+     "clip_id": 117293,
+     "clip2": "/root/.cache/shorts_clips/d9155af51def7402.mp4",
+     "clip2_id": 27539
+    },
+    {
+     "say": "But here is the strange part. Snow does not tell them when to turn white. The length of the day does. Shorter days flip the switch, snow or no snow.",
+     "q": "autumn forest",
+     "q2": "forest snow",
+     "clip": "/root/.cache/shorts_clips/459b572c5b6596d8.mp4",
+     "clip_id": 311442,
+     "clip2": "/root/.cache/shorts_clips/a484597419974bc2.mp4",
+     "clip2_id": 185726
+    },
+    {
+     "say": "In one Montana study, a mismatched hare's risk of dying rose by seven percent. And more than twenty species play this same game, like arctic foxes, weasels and ptarmigans.",
+     "q": "arctic fox",
+     "q2": "weasel",
+     "clip": "/root/.cache/shorts_clips/8be30a719a2c1745.mp4",
+     "clip_id": 382171,
+     "clip2": "/root/.cache/shorts_clips/4f42c16493cac074.mp4",
+     "clip2_id": 305344
+    }
+   ]
+  },
+  {
+   "title": "Pigs roll in mud",
+   "scenes": [
+    {
+     "say": "A pig in the mud is not being dirty. Pigs cannot really sweat. They lack working sweat glands, so on a hot day their body heat has nowhere to go.",
+     "q": "pig farm",
+     "q2": "pig sleeping",
+     "clip": "/root/.cache/shorts_clips/e2e995ec5337da87.mp4",
+     "clip_id": 139512,
+     "clip2": "/root/.cache/shorts_clips/b7c40c4983b6efb3.mp4",
+     "clip2_id": 124427
+    },
+    {
+     "say": "So they wallow. A good mud bath can cool a pig by about two degrees Celsius. And mud beats water, because it dries slowly, so the cooling lasts much longer.",
+     "q": "wild boar",
+     "q2": "pig wallowing",
+     "clip": "/root/.cache/shorts_clips/5b0841c9893c9493.mp4",
+     "clip_id": 103364,
+     "clip2": "/root/.cache/shorts_clips/2473f68f4fd9ab58.mp4",
+     "clip2_id": 85657
+    },
+    {
+     "say": "The mud layer also works like sunscreen. Pigs with pale skin can get sunburned, and a coat of dried mud shields them from the sun.",
+     "q": "piglet",
+     "q2": "pig sun",
+     "clip": "/root/.cache/shorts_clips/c26636e85a887557.mp4",
+     "clip_id": 276546,
+     "clip2": "/root/.cache/shorts_clips/2c0f1cc132f6985f.mp4",
+     "clip2_id": 72323
+    },
+    {
+     "say": "A review of sixty six studies found cooling is the best proven reason. Wild pigs also seem to scrape off ticks and lice in the mud. And pigs keep their toilet far away from their bed.",
+     "q": "wild boar forest",
+     "q2": "pigs eating",
+     "clip": "/root/.cache/shorts_clips/c6ec27d25d48940c.mp4",
+     "clip_id": 85656,
+     "clip2": "/root/.cache/shorts_clips/ed30bb1d54988c8b.mp4",
+     "clip2_id": 352708
+    },
+    {
+     "say": "But the next animal has a cooling trick of its own, and it might even let it feel heat from across the room.",
+     "q": "dog nose",
+     "q2": "dog",
+     "clip": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+     "clip_id": 185938,
+     "clip2": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4",
+     "clip2_id": 37172
+    }
+   ]
+  },
+  {
+   "title": "Dog noses are always wet",
+   "scenes": [
+    {
+     "say": "A dog's nose makes a thin layer of mucus, and smell molecules stick better to a wet surface. Dogs have about one hundred million scent receptor sites. We have about six million.",
+     "q": "dog sniffing",
+     "q2": "dog grass",
+     "clip": "/root/.cache/shorts_clips/90de271bc47412bc.mp4",
+     "clip_id": 40357,
+     "clip2": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4",
+     "clip2_id": 5631
+    },
+    {
+     "say": "Dogs also lick their noses, to keep them wet and to pass scents to a special organ in the roof of the mouth. When a dog sleeps, its nose dries out. One lick, and it is wet again.",
+     "q": "dog licking",
+     "q2": "dog sleeping",
+     "clip": "/root/.cache/shorts_clips/419002f051183114.mp4",
+     "clip_id": 332799,
+     "clip2": "/root/.cache/shorts_clips/2123f1c6f578492c.mp4",
+     "clip2_id": 15304
+    },
+    {
+     "say": "And here is a bonus. The ridges on every dog's nose form a pattern that is unique, a bit like a human fingerprint.",
+     "q": "dog close up",
+     "q2": "puppy",
+     "clip": "/root/.cache/shorts_clips/02321a22aaa5b47d.mp4",
+     "clip_id": 368117,
+     "clip2": "/root/.cache/shorts_clips/c0423a8be6ad2aa5.mp4",
+     "clip2_id": 47892
+    },
+    {
+     "say": "Now the surprise. In a 2020 study, trained dogs picked out a faintly warm object from about five feet away. That cold, wet tip may work as a heat sensor.",
+     "q": "dog running",
+     "q2": "dog walking",
+     "clip": "/root/.cache/shorts_clips/c9f3b56ecf91a4c3.mp4",
+     "clip_id": 98824,
+     "clip2": "/root/.cache/shorts_clips/ab233d6a9d9e7349.mp4",
+     "clip2_id": 98815
+    }
+   ]
+  },
+  {
+   "title": "Snakes flick their tongues",
+   "scenes": [
+    {
+     "say": "A snake's tongue flicks out, flicks back, again and again. It looks like tasting. But that tongue cannot taste or smell anything at all.",
+     "q": "snake tongue",
+     "q2": "snake",
+     "clip": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4",
+     "clip_id": 143409,
+     "clip2": "/root/.cache/shorts_clips/d4c6a143a8f3faec.mp4",
+     "clip2_id": 173405
+    },
+    {
+     "say": "Each flick grabs tiny scent molecules from the air and the ground. Back inside, the tongue passes them to a special smell organ in the roof of the mouth.",
+     "q": "snake ground",
+     "q2": "snake crawling",
+     "clip": "/root/.cache/shorts_clips/663f0c1caf407d96.mp4",
+     "clip_id": 163305,
+     "clip2": "/root/.cache/shorts_clips/631dfd695958f56f.mp4",
+     "clip2_id": 329420
+    },
+    {
+     "say": "The fork matters too. The two tips can spread twice as wide as the head, so the snake smells in stereo, left and right at the same time.",
+     "q": "python",
+     "q2": "snake head",
+     "clip": "/root/.cache/shorts_clips/db671585b63018b9.mp4",
+     "clip_id": 220923,
+     "clip2": "/root/.cache/shorts_clips/9e0ffc09aeeda1c5.mp4",
+     "clip2_id": 173143
+    },
+    {
+     "say": "And by wiggling the tongue up and down, it samples about one hundred times more air than a single dip. Every flick is really a sniff.",
+     "q": "green snake",
+     "q2": "snake branch",
+     "clip": "/root/.cache/shorts_clips/44d70650ed5012ff.mp4",
+     "clip_id": 212324,
+     "clip2": "/root/.cache/shorts_clips/f875fd81c44b7374.mp4",
+     "clip2_id": 111135
+    }
+   ]
+  },
+  {
+   "title": "Reindeer eyes turn blue in winter",
+   "scenes": [
+    {
+     "say": "Remember the eyes from the start? Here they are. Reindeer have a mirror at the back of the eye, and its color changes with the seasons.",
+     "q": "reindeer",
+     "q2": "reindeer antlers",
+     "clip": "/root/.cache/shorts_clips/d7ecd10b65992a16.mp4",
+     "clip_id": 82206,
+     "clip2": "/root/.cache/shorts_clips/0e34e378b53a2a98.mp4",
+     "clip2_id": 93097
+    },
+    {
+     "say": "In summer, that mirror is golden. In winter, it turns deep blue. Up in the Arctic, winter brings about three months of near darkness.",
+     "q": "arctic winter",
+     "q2": "snow landscape",
+     "clip": "/root/.cache/shorts_clips/202de2a053714dc6.mp4",
+     "clip_id": 385077,
+     "clip2": "/root/.cache/shorts_clips/bf7621ea18667ed4.mp4",
+     "clip2_id": 236893
+    },
+    {
+     "say": "So their pupils stay wide open, not for hours, but for months. That traps fluid in the eye, the pressure rises, and tiny fibers in the mirror get squeezed together.",
+     "q": "reindeer herd",
+     "q2": "reindeer winter",
+     "clip": "/root/.cache/shorts_clips/7ede554a4d21b036.mp4",
+     "clip_id": 7328,
+     "clip2": "/root/.cache/shorts_clips/8cf2681573ef340d.mp4",
+     "clip2_id": 93834
+    },
+    {
+     "say": "Packed tighter, the fibers reflect blue light instead of gold. Scientists found the winter eye is at least one thousand times more sensitive to light.",
+     "q": "northern lights",
+     "q2": "winter forest",
+     "clip": "/root/.cache/shorts_clips/eac20bd262617324.mp4",
+     "clip_id": 218646,
+     "clip2": "/root/.cache/shorts_clips/f65e5f1f2781a07d.mp4",
+     "clip2_id": 176989
+    },
+    {
+     "say": "And there is more. A 2011 study found reindeer can see ultraviolet light. White fur and lichen soak up ultraviolet, so on bright snow, they show up dark.",
+     "q": "reindeer eating",
+     "q2": "reindeer lapland",
+     "clip": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+     "clip_id": 103275,
+     "clip2": "/root/.cache/shorts_clips/863acd9c015f1d73.mp4",
+     "clip2_id": 324139
+    },
+    {
+     "say": "The next animal also reads the sky, but it uses it to fly three thousand miles to a place it has never seen.",
+     "q": "monarch butterfly",
+     "q2": "butterfly",
+     "clip": "/root/.cache/shorts_clips/843d9543b7dd6719.mp4",
+     "clip_id": 102404,
+     "clip2": "/root/.cache/shorts_clips/97f5d00f72153bb5.mp4",
+     "clip2_id": 134591
+    }
+   ]
+  },
+  {
+   "title": "Monarchs fly 3,000 miles",
+   "scenes": [
+    {
+     "say": "Every fall, monarch butterflies fly up to three thousand miles to the mountains of central Mexico. None of them has ever been there before.",
+     "q": "monarch butterfly",
+     "q2": "butterfly flower",
+     "clip": "/root/.cache/shorts_clips/450fbcdc8ed9f0f2.mp4",
+     "clip_id": 102405,
+     "clip2": "/root/.cache/shorts_clips/41ba58f4af745d93.mp4",
+     "clip2_id": 134590
+    },
+    {
+     "say": "The ones that arrive are the great grandchildren of the ones that left in spring. Summer monarchs live only about four weeks. But the fall generation lives up to eight months.",
+     "q": "butterfly",
+     "q2": "monarch caterpillar",
+     "clip": "/root/.cache/shorts_clips/42059f6739ef9a2f.mp4",
+     "clip_id": 12060,
+     "clip2": "/root/.cache/shorts_clips/4dcdfc3bc4dd7eb2.mp4",
+     "clip2_id": 172451
+    },
+    {
+     "say": "They steer by the sun. And because the sun moves across the sky, they need a clock. Part of that clock sits in their antennae.",
+     "q": "butterfly sky",
+     "q2": "butterflies flying",
+     "clip": "/root/.cache/shorts_clips/1d6ee76da9fccf4d.mp4",
+     "clip_id": 126905,
+     "clip2": "/root/.cache/shorts_clips/c8161297b3cfa08a.mp4",
+     "clip2_id": 141156
+    },
+    {
+     "say": "That bright orange is a warning, too. As caterpillars they eat milkweed, which is full of toxins, and many birds learn to leave them alone.",
+     "q": "milkweed",
+     "q2": "caterpillar",
+     "clip": "/root/.cache/shorts_clips/fec8e4862a5d9fb0.mp4",
+     "clip_id": 41581,
+     "clip2": "/root/.cache/shorts_clips/f5cb8edf087a39ab.mp4",
+     "clip2_id": 6370
+    }
+   ]
+  },
+  {
+   "title": "Parrots can copy your voice",
+   "scenes": [
+    {
+     "say": "Why can parrots copy your voice? The answer is in the brain. In 2015, scientists compared the brains of nine parrot species. Parrots have an extra outer ring that other birds do not.",
+     "q": "parrot close up",
+     "q2": "macaw",
+     "clip": "/root/.cache/shorts_clips/8b436c99e0b25ddc.mp4",
+     "clip_id": 172943,
+     "clip2": "/root/.cache/shorts_clips/2613bda053d95a47.mp4",
+     "clip2_id": 9219
+    },
+    {
+     "say": "That ring wraps around their song learning centers. And the best talkers had the biggest rings.",
+     "q": "african grey parrot",
+     "q2": "grey parrot",
+     "clip": "/root/.cache/shorts_clips/26aa1e8d52cc2359.mp4",
+     "clip_id": 111207,
+     "clip2": "/root/.cache/shorts_clips/060ddfce9d659642.mp4",
+     "clip2_id": 379746
+    },
+    {
+     "say": "They do not even use a voice box like ours. The sound comes from an organ deep in the chest, called the syrinx.",
+     "q": "parrot flying",
+     "q2": "macaw flying",
+     "clip": "/root/.cache/shorts_clips/db07a72ee40a66de.mp4",
+     "clip_id": 116780,
+     "clip2": "/root/.cache/shorts_clips/d54a8b96639469c1.mp4",
+     "clip2_id": 171242
+    },
+    {
+     "say": "In the wild, parrots copy the calls of their flock, and each region has its own dialect. A pet parrot treats your family as its flock, so it copies you.",
+     "q": "parrots flock",
+     "q2": "budgie",
+     "clip": "/root/.cache/shorts_clips/c15948698b625355.mp4",
+     "clip_id": 138891,
+     "clip2": "/root/.cache/shorts_clips/541c8680b158f196.mp4",
+     "clip2_id": 46026
+    },
+    {
+     "say": "But the next animal talks without a single sound. It talks with color.",
+     "q": "chameleon",
+     "q2": "chameleon eye",
+     "clip": "/root/.cache/shorts_clips/160f6074f1eae889.mp4",
+     "clip_id": 2019,
+     "clip2": "/root/.cache/shorts_clips/da99f9bc1b7a7766.mp4",
+     "clip2_id": 72394
+    }
+   ]
+  },
+  {
+   "title": "Chameleons don't change color to hide",
+   "scenes": [
+    {
+     "say": "Chameleons don't really change color to blend in. The real reason is more interesting.",
+     "q": "chameleon",
+     "q2": "chameleon branch",
+     "clip": "/root/.cache/shorts_clips/da01f66ab3407fae.mp4",
+     "clip_id": 219153,
+     "clip2": "/root/.cache/shorts_clips/f0519cf940b33e76.mp4",
+     "clip2_id": 267698
+    },
+    {
+     "say": "They don't use pigment for this. Under the skin sit layers of tiny crystals that bounce light back. Packed tightly together, they reflect blue.",
+     "q": "chameleon skin",
+     "q2": "chameleon closeup",
+     "clip": "/root/.cache/shorts_clips/8fa30498da3950bd.mp4",
+     "clip_id": 50655,
+     "clip2": "/root/.cache/shorts_clips/df5bfb8d30c9e1b0.mp4",
+     "clip2_id": 72389
+    },
+    {
+     "say": "When a male gets excited, the crystals spread apart, and he shifts toward yellow and red. Scientists in Geneva showed this in panther chameleons in 2015.",
+     "q": "panther chameleon",
+     "q2": "veiled chameleon",
+     "clip": "/root/.cache/shorts_clips/8386d2ad3ba07edc.mp4",
+     "clip_id": 2878
+    },
+    {
+     "say": "A male can switch in one or two minutes, to impress a female or to warn a rival. A deeper crystal layer reflects heat, so they can sunbathe without overheating.",
+     "q": "chameleon walking",
+     "q2": "chameleon tree",
+     "clip": "/root/.cache/shorts_clips/4cb1f19c0c98a23f.mp4",
+     "clip_id": 353256
+    },
+    {
+     "say": "And those eyes. Each one moves on its own, so a chameleon can watch two directions at once, and see almost all the way around without turning its head.",
+     "q": "chameleon eye",
+     "q2": "chameleon tongue",
+     "clip": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4",
+     "clip_id": 233037
+    }
+   ]
+  },
+  {
+   "title": "Cats land on their feet",
+   "scenes": [
+    {
+     "say": "Cats nearly always land on their feet. In 1894, a French scientist filmed one falling, and people were puzzled, because the cat seemed to turn with nothing to push against.",
+     "q": "cat falling",
+     "q2": "cat jump",
+     "clip": "/root/.cache/shorts_clips/cd6ffe2387ed2bec.mp4",
+     "clip_id": 339324,
+     "clip2": "/root/.cache/shorts_clips/7a697a1cb8262ee8.mp4",
+     "clip2_id": 305341
+    },
+    {
+     "say": "The secret is that it twists in two halves. Its backbone is unusually flexible, and it has no real collarbone. First it works out which way is down, using its eyes and inner ear.",
+     "q": "cat eyes",
+     "q2": "cat face",
+     "clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+     "clip_id": 2879,
+     "clip2": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip2_id": 65438
+    },
+    {
+     "say": "Then it tucks its front legs and spins its front half up to ninety degrees, while the back barely moves. Then it swaps. Front legs out, back legs in, and the rear catches up.",
+     "q": "cat playing",
+     "q2": "cat running",
+     "clip": "/root/.cache/shorts_clips/e1d3c63713e79be0.mp4",
+     "clip_id": 161726,
+     "clip2": "/root/.cache/shorts_clips/fdff2aa47f17b7ed.mp4",
+     "clip2_id": 143890
+    },
+    {
+     "say": "Kittens start doing this at only three to four weeks old. And at the end, the cat spreads out like a parachute to slow down.",
+     "q": "kitten",
+     "q2": "kittens playing",
+     "clip": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+     "clip_id": 4216,
+     "clip2": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+     "clip2_id": 131919
+    },
+    {
+     "say": "So that's the cat. But number one keeps half its brain awake, every single night of its life.",
+     "q": "dolphin",
+     "q2": "dolphins sea",
+     "clip": "/root/.cache/shorts_clips/7df6cac0d3daef4a.mp4",
+     "clip_id": 30968
+    }
+   ]
+  },
+  {
+   "title": "Dolphins never fully sleep",
+   "scenes": [
+    {
+     "say": "And number one. Dolphins never fully fall asleep. Only half of the brain sleeps at a time. The other half stays awake, and so does one eye.",
+     "q": "dolphin",
+     "q2": "dolphins swimming",
+     "clip": "/root/.cache/shorts_clips/7f79dee64f6f842a.mp4",
+     "clip_id": 30966,
+     "clip2": "/root/.cache/shorts_clips/4e818e04825f930f.mp4",
+     "clip2_id": 176275
+    },
+    {
+     "say": "Why? Because for a dolphin, breathing is not automatic. It has to choose every single breath. Half awake, it can still swim up to the surface for air.",
+     "q": "dolphin surface",
+     "q2": "dolphin swimming sea",
+     "clip": "/root/.cache/shorts_clips/2bd6e217566a4c32.mp4",
+     "clip_id": 74891,
+     "clip2": "/root/.cache/shorts_clips/78fd27380bfd627f.mp4",
+     "clip2_id": 24902
+    },
+    {
+     "say": "In 2012, scientists put two dolphins to the test. They had to find hidden targets with sonar, nonstop, for five days. No sign of getting tired.",
+     "q": "dolphin underwater",
+     "q2": "dolphin ocean",
+     "clip": "/root/.cache/shorts_clips/e6509b1218bad965.mp4",
+     "clip_id": 30970,
+     "clip2": "/root/.cache/shorts_clips/54e03f643598edb6.mp4",
+     "clip2_id": 28167
+    },
+    {
+     "say": "One dolphin kept going for fifteen days, until the scientists ended the test. And newborn dolphins and their mothers barely rest at all in the first month after birth.",
+     "q": "baby dolphin",
+     "q2": "dolphin mother calf",
+     "clip": "/root/.cache/shorts_clips/49a82e36f25ef3ae.mp4",
+     "clip_id": 110312
+    },
+    {
+     "say": "Dolphins are not alone. Ducks sleeping in a row keep one eye open on the outside edge, with that half of the brain awake. Half asleep, fully on guard.",
+     "q": "ducks",
+     "q2": "ducks water",
+     "clip": "/root/.cache/shorts_clips/104090c73b2d79af.mp4",
+     "clip_id": 217302,
+     "clip2": "/root/.cache/shorts_clips/370aec898d248d39.mp4",
+     "clip2_id": 219831
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The blue reindeer eyes, the crystal chameleon, or the half asleep dolphin? Tell me in the comments.",
+   "q": "animals",
+   "q2": "wildlife",
+   "clip": "/root/.cache/shorts_clips/699a5d9e4180c554.mp4",
+   "clip_id": 188861,
+   "clip2": "/root/.cache/shorts_clips/4e63719b65e22371.mp4",
+   "clip2_id": 190144
+  },
+  {
+   "say": "And if you want more animal tricks explained, subscribe. There is a new one every few days.",
+   "q": "fox",
+   "q2": "red fox",
+   "clip": "/root/.cache/shorts_clips/9ea614d9874c825e.mp4",
+   "clip_id": 287503,
+   "clip2": "/root/.cache/shorts_clips/3697d0f2944e7118.mp4",
+   "clip2_id": 319743
+  }
+ ]
+}

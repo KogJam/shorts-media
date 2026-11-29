@@ -86,5 +86,27 @@
   "duration_min": 9.69,
   "metricool_id": 441715595,
   "thumbnail": true
+ },
+ {
+  "date": "2026-11-29",
+  "id": "long-2026-11-29-tricks",
+  "title": "Dolphins Sleep With Half a Brain (+9 Wilder Animal Tricks)",
+  "spec": "long/specs/2026-11-29-tricks.json",
+  "chapters": [
+   "trend-hares-turn-white-day-length",
+   "trend-pigs-mud-cant-sweat",
+   "trend-dog-noses-wet",
+   "trend-snakes-flick-tongues",
+   "trend-reindeer-eyes-blue-winter",
+   "trend-monarchs-fly-3000-miles",
+   "trend-parrots-talk-brain-ring",
+   "trend-chameleon-color-crystals",
+   "trend-cats-land-on-feet",
+   "trend-dolphins-half-brain-sleep"
+  ],
+  "slot": "2026-11-29T18:07 Europe/Berlin",
+  "duration_min": 9.6,
+  "metricool_id": 446388822,
+  "thumbnail": true
  }
 ]
