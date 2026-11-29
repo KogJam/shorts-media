@@ -1,0 +1,148 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-dog-zoomies-frap",
+ "hook": "Sudden dog madness?",
+ "title": "Why Dogs Suddenly Get the Zoomies (It Has a Science Name) #shorts",
+ "description": "Scientists call the zoomies FRAPs: frenetic random activity periods. They seem to release pent-up energy or stress, often hit after a bath, in the evening or when you come home, and usually last a few minutes or less. Totally normal!\n\nFollow for what's trending, explained!\n\n#dogs #zoomies #dogfacts #animalfacts #shorts",
+ "tags": [
+  "why do dogs get the zoomies",
+  "dog zoomies",
+  "frap",
+  "dogs",
+  "dog facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do dogs suddenly go crazy and run in circles?",
+   "clip_id": 120522,
+   "clip2_id": 236692,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6c884dbdb56fc19d.mp4"
+  },
+  {
+   "say": "Scientists have a name for it: a FRAP, a frenetic random activity period.",
+   "clip_id": 115896,
+   "clip2_id": 115897,
+   "punch": "FRAP",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/c50f4a8b34e47bef.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c998802e7e90da82.mp4"
+  },
+  {
+   "say": "Nobody knows the exact cause, but it seems to release pent-up energy or stress.",
+   "clip_id": 372467,
+   "clip2_id": 197721,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/563f815c0bc6c1d0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/101aa1ced2bdbb94.mp4"
+  },
+  {
+   "say": "It often hits when you come home, late in the evening, or right after a bath.",
+   "clip_id": 148322,
+   "clip2_id": 77640,
+   "items": [
+    {
+     "emoji": "🛁",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 111252,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/2a72ed95d333c8fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1f6338cb523480f0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4"
+  },
+  {
+   "say": "Plenty of dogs even get it right after pooping.",
+   "clip_id": 4727,
+   "clip2_id": 216019,
+   "punch": "AFTER POOPING",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/50e6d513411c9474.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b440d8aa3f149ff2.mp4"
+  },
+  {
+   "say": "Puppies and young dogs do it most, but older dogs still join in sometimes.",
+   "clip_id": 4740,
+   "clip2_id": 77620,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/086b5e02ba5bdfb7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a9a81ed877ac8a2.mp4"
+  },
+  {
+   "say": "Look for a tucked butt and tail, or a play bow. That's a happy dog.",
+   "clip_id": 115586,
+   "clip2_id": 77623,
+   "punch": "PLAY BOW",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 77625,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/c05b07ab5526368d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+   "inset_path": "/root/.cache/shorts_clips/296663ae4d83b0ee.mp4"
+  },
+  {
+   "say": "It usually lasts a few minutes or less, and it's totally normal. That's why dogs suddenly go crazy.",
+   "clip_id": 317860,
+   "clip2_id": 238759,
+   "punch": "TOTALLY NORMAL",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/e9343d9d561ac14d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b2521b8c98d1c51b.mp4"
+  }
+ ],
+ "credits": [
+  "sharkolot (Pixabay): https://pixabay.com/videos/id-120522/",
+  "MountainDweller (Pixabay): https://pixabay.com/videos/id-236692/"
+ ]
+}

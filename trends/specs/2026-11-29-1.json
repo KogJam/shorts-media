@@ -1,0 +1,150 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-chameleon-color-crystals",
+ "hook": "It's not camouflage",
+ "title": "Chameleons Don't Change Color to Hide (It's Tiny Crystals) #shorts",
+ "description": "A chameleon's color changes come from tiny crystals in its skin. Tightly packed they reflect blue; when a male gets excited they spread apart and the skin turns yellow and red, in one or two minutes. Mostly, those colors are messages, not camouflage.\n\nFollow for what's trending, explained!\n\n#chameleon #animalfacts #reptiles #science #shorts",
+ "tags": [
+  "why do chameleons change color",
+  "chameleon",
+  "chameleon color change",
+  "animal facts",
+  "reptiles",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Chameleons don't change color to hide.",
+   "clip_id": 2019,
+   "clip2_id": 219153,
+   "items": [
+    {
+     "emoji": "🦎",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/160f6074f1eae889.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/da01f66ab3407fae.mp4"
+  },
+  {
+   "say": "They don't use pigment for this. They use tiny crystals in their skin.",
+   "clip_id": 233037,
+   "clip2_id": 67500,
+   "punch": "CRYSTALS",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/34e77b9c38556f3f.mp4"
+  },
+  {
+   "say": "The crystals bounce light back. Packed tightly together, they reflect blue.",
+   "clip_id": 216445,
+   "clip2_id": 72389,
+   "items": [
+    {
+     "emoji": "💎",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 50655,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/e37ff098b25c654f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df5bfb8d30c9e1b0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/8fa30498da3950bd.mp4"
+  },
+  {
+   "say": "When a male gets excited, the crystals spread apart, and he turns yellow and red.",
+   "clip_id": 353256,
+   "clip2_id": 67502,
+   "punch": "YELLOW & RED",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/4cb1f19c0c98a23f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/93292d78c5de1c51.mp4"
+  },
+  {
+   "say": "Geneva scientists found this in panther chameleons in 2015.",
+   "clip_id": 72394,
+   "clip2_id": 67498,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/da99f9bc1b7a7766.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ee9a805070bf7787.mp4"
+  },
+  {
+   "say": "A male can switch in one or two minutes, to court a female or face a rival.",
+   "clip_id": 2878,
+   "clip2_id": 219153,
+   "number": {
+    "value": 2,
+    "prefix": "1-",
+    "suffix": " min",
+    "label": "to switch colors",
+    "y": 0.55,
+    "delay": 1.4
+   },
+   "inset_id": 233037,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/8386d2ad3ba07edc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/da01f66ab3407fae.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4"
+  },
+  {
+   "say": "A deeper crystal layer reflects heat, so they can sunbathe without overheating.",
+   "clip_id": 50655,
+   "clip2_id": 2019,
+   "items": [
+    {
+     "emoji": "☀️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/8fa30498da3950bd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/160f6074f1eae889.mp4"
+  },
+  {
+   "say": "So the colors are mostly messages, not camouflage. Chameleons don't change color to hide.",
+   "clip_id": 67500,
+   "clip2_id": 353256,
+   "punch": "MESSAGES",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/34e77b9c38556f3f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4cb1f19c0c98a23f.mp4"
+  }
+ ],
+ "credits": []
+}

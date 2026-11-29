@@ -1,0 +1,166 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-parrots-talk-brain-ring",
+ "hook": "How can a bird talk?",
+ "title": "Why Parrots Can Talk (Their Brain Has an Extra Ring) #shorts",
+ "description": "Parrot brains have an extra outer 'shell' around their song-learning centers, and the best talkers have the biggest ones. They make sounds with the syrinx deep in the chest, copy their flock's local dialect in the wild, and treat their humans as their flock.\n\nFollow for what's trending, explained!\n\n#parrot #africangrey #birds #animalfacts #shorts",
+ "tags": [
+  "why can parrots talk",
+  "how do parrots talk",
+  "parrot",
+  "african grey",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why can parrots copy your voice?",
+   "clip_id": 131650,
+   "clip2_id": 379746,
+   "items": [
+    {
+     "emoji": "🦜",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a012bdc338fc98ff.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/060ddfce9d659642.mp4"
+  },
+  {
+   "say": "Their brains have something other birds don't: an extra outer ring.",
+   "clip_id": 46026,
+   "clip2_id": 171242,
+   "punch": "EXTRA RING",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/541c8680b158f196.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d54a8b96639469c1.mp4"
+  },
+  {
+   "say": "In 2015, scientists compared the brains of 9 parrot species.",
+   "clip_id": 116780,
+   "clip2_id": 112873,
+   "number": {
+    "value": 9,
+    "prefix": "",
+    "suffix": "",
+    "label": "parrot species",
+    "y": 0.55,
+    "delay": 1.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/db07a72ee40a66de.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/faa662d4b7893c8f.mp4"
+  },
+  {
+   "say": "The best talkers had the biggest rings, wrapped around their song-learning centers.",
+   "clip_id": 131652,
+   "clip2_id": 379735,
+   "inset_id": 2470,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/b8013bbe40e7668e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c355de5e3c3c4034.mp4",
+   "inset_path": "/root/.cache/shorts_clips/6a3696009e1f42db.mp4"
+  },
+  {
+   "say": "And they don't use a voice box like ours. The sound comes from an organ deep in the chest, the syrinx.",
+   "clip_id": 141782,
+   "clip2_id": 113054,
+   "punch": "SYRINX",
+   "punch_y": 0.66,
+   "punch_delay": 4.6,
+   "clip_path": "/root/.cache/shorts_clips/9a215456a383c8e2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5f4705504552f54f.mp4"
+  },
+  {
+   "say": "In the wild, parrots copy their flock's calls, and each region has its own dialect.",
+   "clip_id": 71370,
+   "clip2_id": 116776,
+   "punch": "DIALECTS",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "inset_id": 2471,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/bb72bf002a32cc1e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/42229b89e93d5ad9.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ac6332450b54db48.mp4"
+  },
+  {
+   "say": "A pet parrot treats you as its flock, so it copies your words.",
+   "clip_id": 379748,
+   "clip2_id": 116781,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5840e62c99e5f8ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d97d44b583b5046c.mp4"
+  },
+  {
+   "say": "Alex the African grey learned about 100 words. And that's why parrots can copy your voice.",
+   "clip_id": 114146,
+   "clip2_id": 2472,
+   "number": {
+    "value": 100,
+    "prefix": "",
+    "suffix": "",
+    "label": "words",
+    "y": 0.55,
+    "delay": 1.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/40c5fce1b22ecfc0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d12fe4f3c5f3015a.mp4"
+  }
+ ],
+ "credits": [
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-131650/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-379746/",
+  "robert_arangol (Pixabay): https://pixabay.com/videos/id-46026/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-171242/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-116780/",
+  "Meditation_hypnosis (Pixabay): https://pixabay.com/videos/id-112873/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-131652/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-379735/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-2470/",
+  "u_8vu2tzsgak (Pixabay): https://pixabay.com/videos/id-141782/",
+  "ahrordzon (Pixabay): https://pixabay.com/videos/id-113054/",
+  "TRAPHITHO (Pixabay): https://pixabay.com/videos/id-71370/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-116776/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-2471/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-379748/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-116781/",
+  "ahrordzon (Pixabay): https://pixabay.com/videos/id-114146/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-2472/"
+ ]
+}
