@@ -1,0 +1,95 @@
+{
+ "id": "jay-ep9-what",
+ "title": "Saying 'what?' three times then just laughing",
+ "hook": "POV: you said \"what?\" three times",
+ "engine": "gemini",
+ "music_seed": 43,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "She says something. You say what. For the third time.",
+   "img": "out/jay/ep9/p1_lean.png",
+   "key": "third",
+   "move": "push"
+  },
+  {
+   "say": "There is no fourth what. That's illegal.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "illegal",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you just laugh. Ha. Totally.",
+   "img": "out/jay/ep9/p2_fakelaugh.png",
+   "key": "laugh",
+   "move": "shake"
+  },
+  {
+   "say": "She was not joking.",
+   "img": "out/jay/ep9/p3_stare.png",
+   "key": "not",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.3
+  },
+  {
+   "say": "Her face says: what the fuck is wrong with you.",
+   "img": "out/jay/ep9/p3_stare.png",
+   "key": "fuck",
+   "move": "push"
+  },
+  {
+   "say": "So you nod. Like a broken dashboard dog.",
+   "img": "out/jay/ep9/p4_nod.png",
+   "key": "dog",
+   "move": "pan_r"
+  },
+  {
+   "say": "She asks you something. You say: definitely.",
+   "img": "out/jay/ep9/p4_nod.png",
+   "key": "definitely",
+   "move": "push"
+  },
+  {
+   "say": "Congrats. You're helping her move on Saturday.",
+   "img": "out/jay/ep9/p5_couch.png",
+   "key": "Saturday",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro. Five floors. With a couch. You absolute clown.",
+   "img": "jay/lib/theo_filming_laugh.png",
+   "key": "clown",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "Saturday. You have no idea what she just said.",
+   "img": "out/jay/ep9/p6_plan.png",
+   "key": "idea",
+   "move": "pan_l"
+  },
+  {
+   "say": "So you look her in the eyes, and say... what?",
+   "img": "out/jay/ep9/p1_lean.png",
+   "key": "what",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

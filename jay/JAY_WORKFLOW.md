@@ -49,7 +49,7 @@ Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on
    `sfx` (impact on punchlines, pop), `gap`.
 5. Render: `python3 jay/story.py jay/specs/<spec>.json out/jay/<id>.mp4` (Gemini TTS may hit a rate limit – the
    script waits and retries). Duration **25–35 s** (cut lines if longer, do not speed up the voice). Grab 9 frames into a contact sheet and LOOK at it.
-6. Publish: `VIDEOS_BRANCH=videos-jay python3 publish.py out/jay/<id>.mp4`.
+6. Publish: `VIDEOS_BRANCH=videos-jay python3 publish.py out/jay/<id1>.mp4 [out/jay/<id2>.mp4]` – pass ALL of the run's videos in ONE call (each call force-replaces the branch, so a second call deletes the first video). raw URL may 404 for ~1 min after the push.
 7. Schedule (Metricool, blogId 7781434): first `getScheduledPosts` for today … +3 days. Slot = **21:13** YouTube,
    **21:43** Instagram on the first day (today, else the next days) where no jay post exists yet; if today's 21:13 is
    past, use the next day. Never more than one episode per slot (boost phase: 2 slots/day, see top; otherwise 1/day).

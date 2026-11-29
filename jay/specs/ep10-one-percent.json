@@ -1,0 +1,102 @@
+{
+ "id": "jay-ep10-one-percent",
+ "title": "When your phone hits 1%",
+ "hook": "POV: your phone is at 1%",
+ "engine": "gemini",
+ "music_seed": 47,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Your phone hits one percent. And you become a different person.",
+   "img": "out/jay/ep10/q1_horror.png",
+   "key": "one",
+   "move": "push"
+  },
+  {
+   "say": "Brightness? Gone. Your friends? Muted.",
+   "img": "out/jay/ep10/q1_horror.png",
+   "key": "Muted",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You hold it like a dying soldier in a war movie.",
+   "img": "out/jay/ep10/q2_soldier.png",
+   "key": "soldier",
+   "move": "pull"
+  },
+  {
+   "say": "You beg strangers for a charger like a raccoon.",
+   "img": "out/jay/ep10/q3_beg.png",
+   "key": "raccoon",
+   "move": "pan_r"
+  },
+  {
+   "say": "He has one. Wrong fucking cable.",
+   "img": "out/jay/ep10/q4_cable.png",
+   "key": "Wrong",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.3
+  },
+  {
+   "say": "Then Theo calls.",
+   "img": "jay/lib/theo_phone_night.png",
+   "key": "Theo",
+   "move": "snap",
+   "sfx": "pop"
+  },
+  {
+   "say": "Bro, you're a walking low battery warning.",
+   "img": "jay/lib/theo_phone_night.png",
+   "key": "warning",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "You hang up on him. To save battery.",
+   "img": "out/jay/ep10/q5_hangup.png",
+   "key": "save",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "One percent lasts forty minutes. Strongest one percent in history.",
+   "img": "out/jay/ep10/q1_horror.png",
+   "key": "forty",
+   "move": "pan_l"
+  },
+  {
+   "say": "You get home. You plug it in. Peace.",
+   "img": "out/jay/ep10/q6_plug.png",
+   "key": "Peace",
+   "move": "pull"
+  },
+  {
+   "say": "Five minutes later you unplug it to scroll in bed.",
+   "img": "jay/lib/jay_sofa_phone.png",
+   "key": "scroll",
+   "move": "push"
+  },
+  {
+   "say": "And it hits one percent.",
+   "img": "out/jay/ep10/q1_horror.png",
+   "key": "one",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
