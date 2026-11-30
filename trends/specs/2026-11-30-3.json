@@ -1,0 +1,161 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-huskies-sleep-snow",
+ "hook": "Sleeping in the snow?",
+ "title": "How Huskies Sleep in the Snow (The Tail Trick) #shorts",
+ "description": "Siberian huskies have a double coat: a dense undercoat that insulates like a down jacket and long guard hairs that shed snow. They sleep curled up with the bushy tail over the face, which helps warm the air they breathe, and dog paws recycle heat with a counter-current system. Pet huskies still need shelter in real cold!\n\nFollow for what's trending, explained!\n\n#husky #dogs #dogfacts #animalfacts #shorts",
+ "tags": [
+  "how do huskies sleep in the snow",
+  "husky",
+  "siberian husky",
+  "husky tail",
+  "dog facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How do huskies sleep outside in the snow?",
+   "clip_id": 378654,
+   "clip2_id": 57849,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4bf28f77cd7358ce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f8f9de1b2ec29abd.mp4"
+  },
+  {
+   "say": "Their coat has two layers: a thick fluffy undercoat and long guard hairs.",
+   "clip_id": 45144,
+   "clip2_id": 57849,
+   "punch": "TWO LAYERS",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f8f9de1b2ec29abd.mp4"
+  },
+  {
+   "say": "The undercoat traps heat like a down jacket. The guard hairs shed the snow.",
+   "clip_id": 248278,
+   "clip2_id": 142579,
+   "items": [
+    {
+     "emoji": "🧥",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/610a06e5c0e33efa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4"
+  },
+  {
+   "say": "To sleep, they curl into a ball and wrap that bushy tail over their face.",
+   "clip_id": 248279,
+   "clip2_id": 45144,
+   "punch": "TAIL BLANKET",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/5a44e9f1e98e1465.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4"
+  },
+  {
+   "say": "The tail helps warm the air they breathe, like a built-in scarf.",
+   "clip_id": 336638,
+   "clip2_id": 248269,
+   "items": [
+    {
+     "emoji": "🧣",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/aecc45a1578bb1dc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a6484767899cfdae.mp4"
+  },
+  {
+   "say": "And their paws? In dogs, veins wrap around the paw arteries and recycle the heat.",
+   "clip_id": 251873,
+   "clip2_id": 231913,
+   "punch": "HEAT RECYCLING",
+   "punch_delay": 3.0,
+   "inset_id": 189876,
+   "inset_x": 0.72,
+   "inset_tilt": 5,
+   "punch_y": 0.66,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/342e16c8cf09204b.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f0ae316f5f9981ce.mp4"
+  },
+  {
+   "say": "The breed comes from the Chukchi people of Siberia, who used them to pull sleds.",
+   "clip_id": 150135,
+   "clip2_id": 216019,
+   "items": [
+    {
+     "emoji": "🛷",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/283db9d601f07648.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b440d8aa3f149ff2.mp4"
+  },
+  {
+   "say": "Huskies have worked in temperatures down to minus 60 Fahrenheit. That's how they sleep outside in the snow.",
+   "clip_id": 142579,
+   "clip2_id": 378654,
+   "number": {
+    "value": 60,
+    "prefix": "-",
+    "suffix": "°F",
+    "label": "working temperatures",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4bf28f77cd7358ce.mp4"
+  }
+ ],
+ "credits": [
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-378654/",
+  "koshkosh91 (Pixabay): https://pixabay.com/videos/id-57849/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-45144/",
+  "koshkosh91 (Pixabay): https://pixabay.com/videos/id-57849/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-248278/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-142579/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-248279/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-45144/",
+  "los3amigos_Flipado (Pixabay): https://pixabay.com/videos/id-336638/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-248269/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-231913/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-189876/",
+  "Guyjass (Pixabay): https://pixabay.com/videos/id-150135/",
+  "LynX_BGW (Pixabay): https://pixabay.com/videos/id-216019/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-142579/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-378654/"
+ ]
+}

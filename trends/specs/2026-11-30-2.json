@@ -1,0 +1,160 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-wolves-howl-moon",
+ "hook": "Howling at the moon?",
+ "title": "Wolves Don't Howl at the Moon (So Why Do They Howl?) #shorts",
+ "description": "Howling at the moon is a myth: no study links wolf howls to the moon's phase. Wolves howl to find scattered pack mates and to warn rival packs off their territory, and a howl can carry about 10 km through forest and up to 16 km over open tundra. They simply howl most from dusk to dawn.\n\nFollow for what's trending, explained!\n\n#wolves #wolf #animalfacts #nature #shorts",
+ "tags": [
+  "why do wolves howl",
+  "wolves howl at the moon",
+  "wolf howl",
+  "wolf facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Wolves don't actually howl at the moon.",
+   "clip_id": 171549,
+   "clip2_id": 49709,
+   "items": [
+    {
+     "emoji": "🌕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": true
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e13a0b55a9ee090e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/107a1ac22effc723.mp4"
+  },
+  {
+   "say": "It's a myth. Howling has nothing to do with the moon's phases.",
+   "clip_id": 11721,
+   "clip2_id": 103275,
+   "punch": "MYTH",
+   "punch_delay": 0.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/ffcb073c5ec037ac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/378c2f8549a90786.mp4"
+  },
+  {
+   "say": "Pointing the nose up is thought to help the sound carry.",
+   "clip_id": 278566,
+   "clip2_id": 62595,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b624785df7de0ad2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8e22f0549db88096.mp4"
+  },
+  {
+   "say": "In a forest, a howl travels about 10 kilometers. On open tundra, up to 16.",
+   "clip_id": 114722,
+   "clip2_id": 142579,
+   "number": {
+    "value": 16,
+    "prefix": "",
+    "suffix": " km",
+    "label": "on open tundra",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/25f350032f5c99d8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4"
+  },
+  {
+   "say": "Howling helps a scattered pack find each other, and warns rival packs: this land is taken.",
+   "clip_id": 57275,
+   "clip2_id": 92848,
+   "punch": "TAKEN",
+   "punch_delay": 4.2,
+   "inset_id": 65299,
+   "inset_x": 0.72,
+   "inset_tilt": 5,
+   "punch_y": 0.66,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/5b99bd32360d97ce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0c210bb83de8af26.mp4",
+   "inset_path": "/root/.cache/shorts_clips/32f46aecb098e8d0.mp4"
+  },
+  {
+   "say": "Every wolf has its own voice. A computer once matched howls to wolves with 100 percent accuracy.",
+   "clip_id": 133682,
+   "clip2_id": 100593,
+   "number": {
+    "value": 100,
+    "prefix": "",
+    "suffix": "%",
+    "label": "accuracy",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/a286b6f64827f229.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/92bd44a1e8c45b1b.mp4"
+  },
+  {
+   "say": "Scientists think a wavering chorus may even make the pack sound bigger.",
+   "clip_id": 334768,
+   "clip2_id": 118668,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "SOUND BIGGER",
+   "punch_delay": 2.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/48f9165095753589.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5056f66a68f3b421.mp4"
+  },
+  {
+   "say": "Wolves howl most from dusk to dawn. The moon is just up there.",
+   "clip_id": 156880,
+   "clip2_id": 171547,
+   "punch": "NOT THE MOON",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/2514398ddb7b10e9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d9417abc93bc19a5.mp4"
+  }
+ ],
+ "credits": [
+  "DigitalDreamer (Pixabay): https://pixabay.com/videos/id-171549/",
+  "Mohamed_hassan (Pixabay): https://pixabay.com/videos/id-49709/",
+  "Iconikmg (Pixabay): https://pixabay.com/videos/id-11721/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-103275/",
+  "davidexyz (Pixabay): https://pixabay.com/videos/id-278566/",
+  "Zethian (Pixabay): https://pixabay.com/videos/id-62595/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-114722/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-142579/",
+  "Zethian (Pixabay): https://pixabay.com/videos/id-57275/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-92848/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65299/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-133682/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-100593/",
+  "doktorkleinmusic (Pixabay): https://pixabay.com/videos/id-334768/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-118668/",
+  "we-o_rd35mbse-qe9_umh (Pixabay): https://pixabay.com/videos/id-156880/",
+  "DigitalDreamer (Pixabay): https://pixabay.com/videos/id-171547/"
+ ]
+}

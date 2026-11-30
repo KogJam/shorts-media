@@ -1,0 +1,164 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-robins-sing-winter",
+ "hook": "Singing in December?",
+ "title": "Why Robins Keep Singing All Winter (Even the Females) #shorts",
+ "description": "Most garden birds go quiet after summer, but European robins sing almost all year. In winter each robin, male or female, defends its own feeding territory, and the red breast works as a warning flag. Early Victorian postmen in red were nicknamed robins, which is how the bird ended up on Christmas cards.\n\nFollow for what's trending, explained!\n\n#robin #birds #christmas #animalfacts #shorts",
+ "tags": [
+  "why do robins sing in winter",
+  "robin",
+  "european robin",
+  "christmas robin",
+  "bird facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do robins keep singing all winter?",
+   "clip_id": 21375,
+   "clip2_id": 335134,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7cf2a960c4518a3e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b38ddfe9a6de731a.mp4"
+  },
+  {
+   "say": "Most birds go quiet after summer. Robins sing almost all year.",
+   "clip_id": 20800,
+   "clip2_id": 19783,
+   "punch": "ALL YEAR",
+   "punch_delay": 2.3,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/7c5e11eadbcbae0c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df4343edfa2f4521.mp4"
+  },
+  {
+   "say": "In winter, each robin defends its own food patch, and the song says: keep out.",
+   "clip_id": 100329,
+   "clip2_id": 6265,
+   "items": [
+    {
+     "emoji": "🍞",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 2973,
+   "inset_x": 0.72,
+   "inset_tilt": 5,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/c63fb9df781b780b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18e3484eb87a999b.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ba709e399bef909e.mp4"
+  },
+  {
+   "say": "The twist: females sing too, guarding their own turf.",
+   "clip_id": 68059,
+   "clip2_id": 65801,
+   "punch": "FEMALES TOO",
+   "punch_delay": 0.9,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/031039f8497f50ae.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/65e6904cb914de4d.mp4"
+  },
+  {
+   "say": "Their red breast is a warning flag. Some even attacked a bundle of red feathers.",
+   "clip_id": 21723,
+   "clip2_id": 288087,
+   "items": [
+    {
+     "emoji": "🪶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/427523495c18a0a5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/efcf40a8d658b333.mp4"
+  },
+  {
+   "say": "In some areas, up to 10 percent of adult robins die fighting other robins.",
+   "clip_id": 368040,
+   "clip2_id": 19783,
+   "number": {
+    "value": 10,
+    "prefix": "",
+    "suffix": "%",
+    "label": "of adult deaths: fights",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/84dfdb9802107a4f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df4343edfa2f4521.mp4"
+  },
+  {
+   "say": "Early Victorian postmen wore red and were nicknamed robins, so the bird landed on Christmas cards.",
+   "clip_id": 335134,
+   "clip2_id": 191688,
+   "items": [
+    {
+     "emoji": "✉️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "CHRISTMAS CARDS",
+   "punch_delay": 3.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/b38ddfe9a6de731a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f6d055e19b8584e2.mp4"
+  },
+  {
+   "say": "That sweet song is a battle cry. That's why robins keep singing all winter.",
+   "clip_id": 21723,
+   "clip2_id": 21375,
+   "punch": "BATTLE CRY",
+   "punch_delay": 1.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/427523495c18a0a5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7cf2a960c4518a3e.mp4"
+  }
+ ],
+ "credits": [
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-21375/",
+  "Jacko-007 (Pixabay): https://pixabay.com/videos/id-335134/",
+  "DeanMarston (Pixabay): https://pixabay.com/videos/id-20800/",
+  "DeanMarston (Pixabay): https://pixabay.com/videos/id-19783/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-100329/",
+  "3562285 (Pixabay): https://pixabay.com/videos/id-6265/",
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2973/",
+  "JustYøu (Pixabay): https://pixabay.com/videos/id-68059/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65801/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-21723/",
+  "Kanenori (Pixabay): https://pixabay.com/videos/id-288087/",
+  "Kanenori (Pixabay): https://pixabay.com/videos/id-368040/",
+  "DeanMarston (Pixabay): https://pixabay.com/videos/id-19783/",
+  "Jacko-007 (Pixabay): https://pixabay.com/videos/id-335134/",
+  "King_of_The_Christmas (Pixabay): https://pixabay.com/videos/id-191688/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-21723/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-21375/"
+ ]
+}
