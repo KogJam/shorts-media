@@ -1,0 +1,89 @@
+{
+ "id": "jay-ep11-shower-comeback",
+ "title": "When You Think Of The Comeback 3 Days Later",
+ "hook": "POV: the comeback hits 3 days late",
+ "engine": "gemini",
+ "music_seed": 53,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Someone roasts you at work. Your brain? Completely empty.",
+   "img": "out/jay/ep11/s1_blank.png",
+   "key": "empty",
+   "move": "push"
+  },
+  {
+   "say": "You say, \"You too.\" Makes zero sense.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "zero",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Three days later. Shower. Shampoo in your eyes.",
+   "img": "out/jay/ep11/s2_shower.png",
+   "key": "Shower",
+   "move": "pull"
+  },
+  {
+   "say": "And your brain finally drops the perfect comeback.",
+   "img": "out/jay/ep11/s3_idea.png",
+   "key": "perfect",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You start arguing out loud. With the shampoo bottle.",
+   "img": "out/jay/ep11/s4_argue.png",
+   "key": "shampoo",
+   "move": "pan_r"
+  },
+  {
+   "say": "You win. Obviously. The shampoo had no fucking chance.",
+   "img": "out/jay/ep11/s4_argue.png",
+   "key": "win",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, who are you yelling at? The towel?",
+   "img": "jay/lib/theo_sofa_yell.png",
+   "key": "towel",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "Fifty minutes. Ice cold water. Worth it, clown.",
+   "img": "out/jay/ep11/s7_cold.png",
+   "key": "clown",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next morning, you see the guy. This is your moment.",
+   "img": "out/jay/ep11/s8_morning.png",
+   "key": "moment",
+   "move": "push"
+  },
+  {
+   "say": "He says, \"Morning.\" Your brain? Completely empty.",
+   "img": "out/jay/ep11/s1_blank.png",
+   "key": "empty",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

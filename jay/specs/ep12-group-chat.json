@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep12-group-chat",
+ "title": "When Your Joke Dies In The Group Chat",
+ "hook": "POV: your joke flops in the group chat",
+ "engine": "gemini",
+ "music_seed": 61,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You send your best joke to the group chat. Then... nothing.",
+   "img": "jay/lib/jay_sofa_phone.png",
+   "key": "nothing",
+   "move": "push"
+  },
+  {
+   "say": "Seen by six. Zero replies.",
+   "img": "out/jay/ep12/g2_bed_stare.png",
+   "key": "Zero",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Mia replies. To the message above. About a damn sandwich.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "sandwich",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You type \"haha\" under your own joke. Rock bottom.",
+   "img": "out/jay/ep12/g4_hover.png",
+   "key": "bottom",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then Theo sends the exact same joke.",
+   "img": "jay/lib/theo_phone_night.png",
+   "key": "same",
+   "move": "snap",
+   "sfx": "pop"
+  },
+  {
+   "say": "Forty laughing replies. In ten seconds.",
+   "img": "jay/lib/theo_filming_laugh.png",
+   "key": "Forty",
+   "move": "push"
+  },
+  {
+   "say": "Bro, it only works when someone funny says it, dumbass.",
+   "img": "jay/lib/theo_sofa_pointing.png",
+   "key": "funny",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "You throw your phone at the couch like a betrayed monkey.",
+   "img": "out/jay/ep12/g6_throw.png",
+   "key": "monkey",
+   "move": "pan_l",
+   "sfx": "impact"
+  },
+  {
+   "say": "Three hours later. One reply. Your mom: \"What does it mean?\"",
+   "img": "out/jay/ep12/g7_flat.png",
+   "key": "mom",
+   "move": "push"
+  },
+  {
+   "say": "So you explain your joke to the group chat. Then... nothing.",
+   "img": "jay/lib/jay_sofa_phone.png",
+   "key": "nothing",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
