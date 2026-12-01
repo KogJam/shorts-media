@@ -1,0 +1,151 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-deer-drop-antlers",
+ "hook": "Why throw these away?",
+ "title": "Why Deer and Moose Drop Their Antlers Every Winter #shorts",
+ "description": "Antlers are real bone that grows back every year. After the autumn rut, shorter days lower testosterone, the base weakens and the antlers fall off, usually in early winter, saving weight and energy. In spring they regrow in velvet, the fastest bone growth in the world, and rodents gnaw the old ones for calcium.\n\nFollow for what's trending, explained!\n\n#deer #moose #antlers #animalfacts #shorts",
+ "tags": [
+  "why do deer shed antlers",
+  "moose antlers",
+  "antler shed",
+  "deer facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do deer throw away their antlers every winter?",
+   "clip_id": 145452,
+   "clip2_id": 275929,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/51b4d652fbda5e80.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ac35ff670ea5a3ae.mp4"
+  },
+  {
+   "say": "Antlers are solid bone. A big moose antler can weigh about 40 pounds.",
+   "clip_id": 242450,
+   "clip2_id": 82206,
+   "number": {
+    "value": 40,
+    "prefix": "",
+    "suffix": " lb",
+    "label": "one moose antler",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/78a6ebf5c740629b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d7ecd10b65992a16.mp4"
+  },
+  {
+   "say": "After the autumn mating fights, shorter days make testosterone drop.",
+   "clip_id": 134101,
+   "clip2_id": 137897,
+   "items": [
+    {
+     "emoji": "📉",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4b80f086b7aad981.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6fa1aa57d1f30fdb.mp4"
+  },
+  {
+   "say": "That weakens the joint at the skull, until the antlers simply fall off.",
+   "clip_id": 141551,
+   "clip2_id": 53485,
+   "punch": "FALL OFF",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "inset_id": 82206,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/948a6fdbf41acde8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/60519dff7bb37b01.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d7ecd10b65992a16.mp4"
+  },
+  {
+   "say": "Losing that weight saves energy for the hardest part of winter.",
+   "clip_id": 93370,
+   "clip2_id": 6949,
+   "items": [
+    {
+     "emoji": "🔋",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/6c17c607431d5a76.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a563fd2f8b92fc3.mp4"
+  },
+  {
+   "say": "In spring they grow back inside fuzzy skin called velvet, packed with blood vessels.",
+   "clip_id": 222133,
+   "clip2_id": 222215,
+   "punch": "VELVET",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/10353da80471a4bd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9f966163d61c4004.mp4"
+  },
+  {
+   "say": "It's the fastest bone growth in the world. A moose can add a pound of antler a day.",
+   "clip_id": 91191,
+   "clip2_id": 412,
+   "number": {
+    "value": 1,
+    "prefix": "",
+    "suffix": " lb",
+    "label": "of antler per day",
+    "y": 0.6
+   },
+   "inset_id": 242450,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/d954dbe60debc5bf.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6ef485c9d5c6ac40.mp4",
+   "inset_path": "/root/.cache/shorts_clips/78a6ebf5c740629b.mp4"
+  },
+  {
+   "say": "Mice and squirrels gnaw the old antlers for calcium. And next winter, the deer throw them away again.",
+   "clip_id": 4249,
+   "clip2_id": 948,
+   "punch": "CALCIUM",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "inset_id": 210710,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/a02b231f3065ebe2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4f0ba98569e2ee27.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e5f405e42d7a9b45.mp4"
+  }
+ ],
+ "credits": []
+}

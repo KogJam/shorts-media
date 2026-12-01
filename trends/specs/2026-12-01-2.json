@@ -1,0 +1,159 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cat-tongue-sandpaper",
+ "hook": "Sandpaper tongue?",
+ "title": "Why Cat Tongues Feel Like Sandpaper (Tiny Hollow Claws) #shorts",
+ "description": "A cat's tongue is covered in hundreds of backward-facing spines shaped like tiny claws. A 2018 Georgia Tech study (PNAS) found each spine has a hollow scoop that wicks saliva deep into the fur, about 2 mm tall in house cats, lions and tigers alike. Grooming takes up to a quarter of a cat's waking hours and the evaporating saliva also helps cool them.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #cattongue #animalfacts #shorts",
+ "tags": [
+  "why do cat tongues feel like sandpaper",
+  "cat tongue",
+  "cat grooming",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does a cat's tongue feel like sandpaper?",
+   "clip_id": 215338,
+   "clip2_id": 131163,
+   "items": [
+    {
+     "emoji": "👅",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/34adf8512bccbb01.mp4"
+  },
+  {
+   "say": "It's covered in hundreds of tiny spines, shaped like little claws.",
+   "clip_id": 244935,
+   "clip2_id": 264361,
+   "punch": "TINY CLAWS",
+   "punch_delay": 2.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/a8ed2d852615f42f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/35ffd6bf8cfcf88a.mp4"
+  },
+  {
+   "say": "In 2018, scientists at Georgia Tech found every spine is hollow, like a quill pen.",
+   "clip_id": 162380,
+   "clip2_id": 131559,
+   "punch": "HOLLOW",
+   "punch_delay": 3.0,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4934b61315dead18.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/92530ade1e4ab48f.mp4"
+  },
+  {
+   "say": "Those hollow tips soak up saliva and push it deep into the fur.",
+   "clip_id": 165868,
+   "clip2_id": 48406,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 131163,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/df991486a68ec743.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b685f24895b0f799.mp4",
+   "inset_path": "/root/.cache/shorts_clips/34adf8512bccbb01.mp4"
+  },
+  {
+   "say": "Each spine is about 2 millimeters tall, just long enough to reach the skin.",
+   "clip_id": 143892,
+   "clip2_id": 174896,
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": " mm",
+    "label": "tall spines",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/aa50aef8d973366c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/edd668f2a4597abd.mp4"
+  },
+  {
+   "say": "Lions, tigers and snow leopards have spines the same size as a house cat's.",
+   "clip_id": 162629,
+   "clip2_id": 150376,
+   "punch": "SAME SIZE",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "inset_id": 6970,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/0aaa65e1999eeb41.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/401db5c6ed50525a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f409cf71bbf16377.mp4"
+  },
+  {
+   "say": "Cats groom up to a quarter of their waking hours, and the drying spit cools them.",
+   "clip_id": 39848,
+   "clip2_id": 359717,
+   "number": {
+    "value": 25,
+    "prefix": "",
+    "suffix": "%",
+    "label": "of waking hours",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/53a660fdbd3fd754.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ca2657286c66df96.mp4"
+  },
+  {
+   "say": "The scientists even built a brush that copies it. And that's why a cat's tongue feels like sandpaper.",
+   "clip_id": 85464,
+   "clip2_id": 215338,
+   "punch": "CAT BRUSH",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "🪮",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4"
+  }
+ ],
+ "credits": []
+}

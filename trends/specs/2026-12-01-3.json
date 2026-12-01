@@ -1,0 +1,152 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-octopus-three-hearts",
+ "hook": "Three hearts?!",
+ "title": "Why Octopuses Have Three Hearts (And Blue Blood) #shorts",
+ "description": "Octopuses have two small gill hearts that push blood through the gills and one big systemic heart that sends it around the body. Their blood is blue because it uses copper-based hemocyanin instead of iron, which works well in cold, low-oxygen water. The main heart stops while they swim, which is why they prefer to crawl.\n\nFollow for what's trending, explained!\n\n#octopus #oceanlife #seacreatures #animalfacts #shorts",
+ "tags": [
+  "why do octopuses have three hearts",
+  "octopus",
+  "octopus blue blood",
+  "ocean facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does an octopus need three hearts?",
+   "clip_id": 345470,
+   "clip2_id": 345469,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/fb9384db06691305.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f2fd1b992e7821eb.mp4"
+  },
+  {
+   "say": "Two small hearts only pump blood through its gills, to grab oxygen.",
+   "clip_id": 327162,
+   "clip2_id": 152482,
+   "punch": "GILL HEARTS",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/ff59c399f3d7b34e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1391241486054afc.mp4"
+  },
+  {
+   "say": "The third and biggest heart pushes that fresh blood around the whole body.",
+   "clip_id": 152482,
+   "clip2_id": 1198,
+   "number": {
+    "value": 3,
+    "prefix": "",
+    "suffix": "",
+    "label": "hearts",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/1391241486054afc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/892aff92410fe735.mp4"
+  },
+  {
+   "say": "And that blood is blue. It carries oxygen with copper instead of iron.",
+   "clip_id": 37712,
+   "clip2_id": 312,
+   "punch": "BLUE BLOOD",
+   "punch_delay": 1.0,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "💙",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7c09c04135bf0974.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7b0e11352f3d990a.mp4"
+  },
+  {
+   "say": "Copper blood works better in cold, deep water with very little oxygen.",
+   "clip_id": 312,
+   "clip2_id": 37712,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 345469,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/7b0e11352f3d990a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c09c04135bf0974.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f2fd1b992e7821eb.mp4"
+  },
+  {
+   "say": "Their cousins, cuttlefish, have three hearts and blue blood too.",
+   "clip_id": 332257,
+   "clip2_id": 277227,
+   "punch": "COUSINS",
+   "punch_delay": 1.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/379b6584bcd61148.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b8ae42dfca6ad59d.mp4"
+  },
+  {
+   "say": "But here's the twist: the main heart stops beating when an octopus swims.",
+   "clip_id": 345469,
+   "clip2_id": 327162,
+   "punch": "HEART STOPS",
+   "punch_delay": 3.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/f2fd1b992e7821eb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ff59c399f3d7b34e.mp4"
+  },
+  {
+   "say": "So octopuses would rather crawl than swim. That's why one octopus needs three hearts.",
+   "clip_id": 1198,
+   "clip2_id": 152482,
+   "items": [
+    {
+     "emoji": "🐙",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 327162,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/892aff92410fe735.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1391241486054afc.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ff59c399f3d7b34e.mp4"
+  }
+ ],
+ "credits": []
+}
