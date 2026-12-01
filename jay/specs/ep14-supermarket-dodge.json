@@ -1,0 +1,91 @@
+{
+ "id": "jay-ep14-supermarket-dodge",
+ "title": "When You See Someone You Know At The Supermarket",
+ "hook": "POV: you spot someone you kinda know",
+ "engine": "gemini",
+ "music_seed": 73,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You spot someone you kind of know at the supermarket.",
+   "img": "out/jay/ep14/s1_aisle_peek.png",
+   "key": "know",
+   "move": "push"
+  },
+  {
+   "say": "Not a friend. Not a stranger. A \"hey... you!\" person.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "worst",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you abandon your whole damn cart.",
+   "img": "out/jay/ep14/s2_abandon_cart.png",
+   "key": "cart",
+   "move": "pan_l",
+   "sfx": "impact"
+  },
+  {
+   "say": "Aisle five. Them. You hide in the freezer like a confused monkey.",
+   "img": "out/jay/ep14/s4_freezer_dive.png",
+   "key": "monkey",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, you're a grown-ass man hiding behind lettuce.",
+   "img": "jay/lib/theo_sofa_pointing.png",
+   "key": "lettuce",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "You can't say hi now. It's been eleven minutes. That's a relationship.",
+   "img": "out/jay/ep14/s5_lettuce_hide.png",
+   "key": "relationship",
+   "move": "push"
+  },
+  {
+   "say": "Then there's one checkout open. One.",
+   "img": "out/jay/ep14/s6_checkout_queue.png",
+   "key": "One",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "They turn around. \"Hey... you!\"",
+   "img": "out/jay/ep14/s7_turn_around.png",
+   "key": "you",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "\"Hey... you!\" Holy shit. They were hiding too.",
+   "img": "out/jay/ep14/s7_turn_around.png",
+   "key": "too",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next week. You spot someone you kind of know.",
+   "img": "out/jay/ep14/s1_aisle_peek.png",
+   "key": "know",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

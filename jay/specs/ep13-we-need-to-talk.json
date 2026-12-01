@@ -1,0 +1,83 @@
+{
+ "id": "jay-ep13-we-need-to-talk",
+ "title": "When Your Boss Texts \"We Need To Talk\"",
+ "hook": "POV: your boss texts 'we need to talk'",
+ "engine": "gemini",
+ "music_seed": 67,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Your boss texts at 11 p.m.: \"We need to talk.\"",
+   "img": "jay/lib/jay_bed_panic_phone.png",
+   "key": "talk",
+   "move": "push"
+  },
+  {
+   "say": "No context. Just a period. A fucking period.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "period",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Your brain opens a criminal investigation. Against you.",
+   "img": "jay/lib/jay_bed_ceiling.png",
+   "key": "investigation",
+   "move": "push"
+  },
+  {
+   "say": "You type \"sure!\" Delete. \"lol.\" Delete. Psychopath.",
+   "img": "jay/lib/jay_bed_phone_stare_night.png",
+   "key": "psychopath",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You don't sleep. You write a goodbye speech for the printer.",
+   "img": "out/jay/ep13/d1_desk_night.png",
+   "key": "printer",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next morning, he walks over. Your damn soul leaves your body.",
+   "img": "out/jay/ep13/d2_boss_walk.png",
+   "key": "soul",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "\"Who keeps eating the yogurt from the office fridge?\"",
+   "img": "out/jay/ep13/d3_boss_yogurt.png",
+   "key": "yogurt",
+   "move": "push"
+  },
+  {
+   "say": "Oh. It was you. It was always you, yogurt goblin.",
+   "img": "out/jay/ep13/d4_guilty_spoon.png",
+   "key": "goblin",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "That night, your phone buzzes again. \"We need to talk.\"",
+   "img": "jay/lib/jay_bed_panic_phone.png",
+   "key": "talk",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
