@@ -1,0 +1,156 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-sleep-15-hours",
+ "hook": "15 hours of naps?",
+ "title": "Why Cats Sleep 15 Hours a Day (They're Not Lazy) #shorts",
+ "description": "Cats sleep about 15 hours a day on average, kittens and older cats close to 20. They are built for short, explosive hunts at dawn and dusk, so they save energy in between. About three quarters of that sleep is a light doze with ears ready to react, only a quarter is deep sleep.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #catsleep #animalfacts #shorts",
+ "tags": [
+  "why do cats sleep so much",
+  "cat sleep",
+  "cat facts",
+  "crepuscular",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats sleep about 15 hours a day?",
+   "clip_id": 35693,
+   "clip2_id": 2449,
+   "items": [
+    {
+     "emoji": "💤",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18fccd69a836e71b.mp4"
+  },
+  {
+   "say": "Kittens and older cats can sleep close to 20 hours. That's over half their life.",
+   "clip_id": 174490,
+   "clip2_id": 35733,
+   "number": {
+    "value": 20,
+    "prefix": "",
+    "suffix": " h",
+    "label": "kittens & seniors",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/2b1b1efe282bcc96.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dfdc154128a8f8c0.mp4"
+  },
+  {
+   "say": "Cats are built for short, explosive hunts at dawn and dusk.",
+   "clip_id": 179212,
+   "clip2_id": 137614,
+   "punch": "DAWN & DUSK",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b73052cc44fa7bd2.mp4"
+  },
+  {
+   "say": "Sneaking up and pouncing burns a lot of energy, so they recharge in between.",
+   "clip_id": 180693,
+   "clip2_id": 39011,
+   "items": [
+    {
+     "emoji": "🔋",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 131919,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1563d5b7e87a8cb8.mp4",
+   "inset_path": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4"
+  },
+  {
+   "say": "But most of it isn't deep sleep. About three quarters is a light doze.",
+   "clip_id": 39009,
+   "clip2_id": 39010,
+   "number": {
+    "value": 75,
+    "prefix": "",
+    "suffix": "%",
+    "label": "light dozing",
+    "y": 0.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/905ee8d62fb4426b.mp4"
+  },
+  {
+   "say": "Their ears keep twitching, so even a tiny sound wakes them instantly.",
+   "clip_id": 65438,
+   "clip2_id": 161726,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.5,
+     "cross": false
+    }
+   ],
+   "punch": "STANDBY MODE",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e1d3c63713e79be0.mp4"
+  },
+  {
+   "say": "Only about a quarter is deep sleep. That's when their paws twitch, probably dreaming.",
+   "clip_id": 138220,
+   "clip2_id": 148934,
+   "inset_id": 35693,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "punch": "DREAMING",
+   "punch_delay": 3.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/34c729561f85587c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6b51c1a47f995b47.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4"
+  },
+  {
+   "say": "Save energy, then pounce. That's why cats sleep about 15 hours a day.",
+   "clip_id": 131919,
+   "clip2_id": 46320,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c9846966e969ed9.mp4"
+  }
+ ],
+ "credits": []
+}

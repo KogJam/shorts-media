@@ -1,0 +1,152 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-snow-monkeys-hot-springs",
+ "hook": "A spa day in the snow?",
+ "title": "Why Snow Monkeys Take Hot Baths in Winter #shorts",
+ "description": "Japanese macaques are the primates living farthest north. In 1963 a young female climbed into a hot spring at Jigokudani, others copied her, and a 2018 study of 12 females found that bathing lowers their stress hormones and helps them save body heat in freezing winters.\n\nFollow for what's trending, explained!\n\n#snowmonkeys #japanesemacaque #animalfacts #winter #shorts",
+ "tags": [
+  "snow monkeys",
+  "japanese macaque hot spring",
+  "jigokudani",
+  "why do monkeys bathe",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do these monkeys take hot baths in the snow?",
+   "clip_id": 218735,
+   "clip2_id": 218731,
+   "items": [
+    {
+     "emoji": "♨️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c95aff8da9122bb.mp4"
+  },
+  {
+   "say": "They're Japanese macaques, the primates living farthest north on Earth.",
+   "clip_id": 167329,
+   "clip2_id": 259546,
+   "punch": "FARTHEST NORTH",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/95cd2f8f7c8c47be.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc0bb4e62ecb5498.mp4"
+  },
+  {
+   "say": "In 1963, a young female climbed into a hot spring on a snowy day.",
+   "clip_id": 348049,
+   "clip2_id": 218734,
+   "inset_id": 218735,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/b3c2196e64c23aef.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/88d999f67278509e.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+   "punch": "SINCE 1963",
+   "punch_delay": 0.4,
+   "punch_y": 0.62
+  },
+  {
+   "say": "Others copied her. By 2003, one in three females bathed in winter.",
+   "clip_id": 2262,
+   "clip2_id": 2323,
+   "punch": "1 IN 3",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/c2e1429caccfc006.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f54b0463c9a36f71.mp4"
+  },
+  {
+   "say": "The park even built them their own hot spring, just for monkeys.",
+   "clip_id": 218732,
+   "clip2_id": 142579,
+   "items": [
+    {
+     "emoji": "🐒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5f51e14aa9097bd9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4"
+  },
+  {
+   "say": "Scientists tracked 12 females and found that bathing lowered their stress hormones.",
+   "clip_id": 108836,
+   "clip2_id": 109723,
+   "number": {
+    "value": 12,
+    "prefix": "",
+    "suffix": "",
+    "label": "females studied",
+    "y": 0.6
+   },
+   "inset_id": 218732,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/97ff66aad99548ef.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18cf55f52041482f.mp4",
+   "inset_path": "/root/.cache/shorts_clips/5f51e14aa9097bd9.mp4"
+  },
+  {
+   "say": "The warm water also helps them save body heat on freezing days.",
+   "clip_id": 243875,
+   "clip2_id": 192649,
+   "items": [
+    {
+     "emoji": "🔥",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BODY HEAT",
+   "punch_delay": 2.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/bedf724201ba32c8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fa72e97fe3f981ce.mp4"
+  },
+  {
+   "say": "The top-ranking females soak longest. That's why these monkeys take hot baths in the snow.",
+   "clip_id": 218734,
+   "clip2_id": 218735,
+   "items": [
+    {
+     "emoji": "👑",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.5,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/88d999f67278509e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4"
+  }
+ ],
+ "credits": []
+}

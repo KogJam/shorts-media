@@ -1,0 +1,138 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-how-fish-survive-frozen-lake",
+ "hook": "Life under the ice?",
+ "title": "How Fish Survive Under a Frozen Lake (Water's Weird Trick) #shorts",
+ "description": "Lakes freeze from the top down and the floating ice insulates the water below. Fresh water is densest at about 4 degrees Celsius, so the bottom often stays near 4 degrees all winter. Cold-blooded fish slow down, need far less food and oxygen and rest in the deepest pools.\n\nFollow for what's trending, explained!\n\n#fish #frozenlake #winter #animalfacts #shorts",
+ "tags": [
+  "how do fish survive winter",
+  "frozen lake",
+  "fish under ice",
+  "why ice floats",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How do fish survive under a frozen lake?",
+   "clip_id": 5652,
+   "clip2_id": 277495,
+   "items": [
+    {
+     "emoji": "🧊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/adbf0e489d7e48cd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b5130e8bba769037.mp4"
+  },
+  {
+   "say": "Lakes freeze from the top down, and the ice floats like a lid.",
+   "clip_id": 3146,
+   "clip2_id": 21,
+   "punch": "LID",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/d44fe82e1247ee77.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c4c21124806b778b.mp4"
+  },
+  {
+   "say": "That ice actually insulates the water underneath, like a blanket.",
+   "clip_id": 254850,
+   "clip2_id": 64085,
+   "items": [
+    {
+     "emoji": "🛌",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/acc27b995b27cf08.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e21a97436ae9b0c1.mp4"
+  },
+  {
+   "say": "Fresh water is heaviest at about 4 degrees Celsius, so it sinks to the bottom.",
+   "clip_id": 85683,
+   "clip2_id": 85684,
+   "number": {
+    "value": 4,
+    "prefix": "",
+    "suffix": "°C",
+    "label": "heaviest water",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/5d56d54250e1fb23.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9d370a0c82008330.mp4"
+  },
+  {
+   "say": "So deep down it often stays near 4 degrees, while the ice forms at zero.",
+   "clip_id": 245991,
+   "clip2_id": 237729,
+   "inset_id": 183643,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/d46daa34b259b7ae.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8863c2666fb67922.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e5be1997959b26fb.mp4"
+  },
+  {
+   "say": "Fish are cold-blooded, so their hearts slow down and they barely move.",
+   "clip_id": 130224,
+   "clip2_id": 63959,
+   "punch": "SLOW MODE",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b669982748a0ba6d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6e3dd7f046e80e8b.mp4"
+  },
+  {
+   "say": "They need far less food and oxygen, and most just rest in the deepest pools.",
+   "clip_id": 10531,
+   "clip2_id": 184799,
+   "inset_id": 3146,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/996ffc19a5b7761b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4234561b7a04d059.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d44fe82e1247ee77.mp4"
+  },
+  {
+   "say": "Some koi even burrow into soft mud and doze. That's how fish survive under a frozen lake.",
+   "clip_id": 165132,
+   "clip2_id": 151958,
+   "punch": "BURROW",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/3e55d8ddd42aced8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/85ee3094e661b99f.mp4"
+  }
+ ],
+ "credits": []
+}
