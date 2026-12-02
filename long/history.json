@@ -108,5 +108,27 @@
   "duration_min": 9.6,
   "metricool_id": 446388822,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-02",
+  "id": "long-2026-12-02-glow",
+  "title": "Why Cats' Eyes Glow in the Dark (+9 Wild Animal Secrets)",
+  "spec": "long/specs/2026-12-02-glow.json",
+  "chapters": [
+   "trend-robins-sing-winter",
+   "trend-how-fish-survive-frozen-lake",
+   "trend-why-deer-drop-antlers",
+   "trend-huskies-sleep-snow",
+   "trend-why-snow-monkeys-hot-springs",
+   "trend-wolves-howl-moon",
+   "trend-why-cat-tongue-sandpaper",
+   "trend-dog-zoomies-frap",
+   "trend-why-octopus-three-hearts",
+   "trend-cat-eyes-glow-tapetum"
+  ],
+  "slot": "2026-12-02T18:07 Europe/Berlin",
+  "duration_min": 9.75,
+  "metricool_id": 450960938,
+  "thumbnail": true
  }
 ]

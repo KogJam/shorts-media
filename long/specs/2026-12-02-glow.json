@@ -1,0 +1,529 @@
+{
+ "id": "long-2026-12-02-glow",
+ "title": "Why Cats' Eyes Glow in the Dark (+9 Wild Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "WHY DO THEY GLOW?",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "This animal has three hearts and blue blood. And its main heart stops every time it swims.",
+   "q": "octopus",
+   "q2": "octopus sea",
+   "clip": "/root/.cache/shorts_clips/6d84171a40826729.mp4",
+   "clip_id": 361612
+  },
+  {
+   "say": "Monkeys that take hot baths in the snow. Wolves that are not howling at the moon at all.",
+   "q": "japanese macaque",
+   "q2": "wolf howling",
+   "clip": "/root/.cache/shorts_clips/cc0bb4e62ecb5498.mp4",
+   "clip_id": 259546,
+   "clip2": "/root/.cache/shorts_clips/c2e1429caccfc006.mp4",
+   "clip2_id": 2262
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is hiding in millions of homes, with a mirror built right into its eyes. Stay for it.",
+   "q": "cat eyes",
+   "q2": "cat face",
+   "clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+   "clip_id": 2879,
+   "clip2": "/root/.cache/shorts_clips/35c89f787bf5689d.mp4",
+   "clip2_id": 18284
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Robins sing all winter",
+   "scenes": [
+    {
+     "say": "When summer ends, most garden birds go quiet. But the European robin keeps singing, almost all year round.",
+     "q": "robin bird",
+     "q2": "robin singing",
+     "clip": "/root/.cache/shorts_clips/427523495c18a0a5.mp4",
+     "clip_id": 21723,
+     "clip2": "/root/.cache/shorts_clips/65e6904cb914de4d.mp4",
+     "clip2_id": 65801
+    },
+    {
+     "say": "That sweet song is not a love song. In winter, every robin guards its own patch of food, and the song means one thing. Keep out.",
+     "q": "robin snow",
+     "q2": "bird snow",
+     "clip": "/root/.cache/shorts_clips/9b5bee5367446e5c.mp4",
+     "clip_id": 252546,
+     "clip2": "/root/.cache/shorts_clips/84dfdb9802107a4f.mp4",
+     "clip2_id": 368040
+    },
+    {
+     "say": "And here is the twist. Female robins sing too. They guard their own winter turf, just as hard as the males.",
+     "q": "robin branch",
+     "q2": "small bird branch",
+     "clip": "/root/.cache/shorts_clips/df4343edfa2f4521.mp4",
+     "clip_id": 19783,
+     "clip2": "/root/.cache/shorts_clips/c120849f398a6688.mp4",
+     "clip2_id": 158595
+    },
+    {
+     "say": "That red breast is a warning flag. Robins have even attacked a simple bundle of red feathers. In some areas, up to ten percent of adult robins die fighting other robins.",
+     "q": "robin",
+     "q2": "robin red breast",
+     "clip": "/root/.cache/shorts_clips/7cf2a960c4518a3e.mp4",
+     "clip_id": 21375,
+     "clip2": "/root/.cache/shorts_clips/efcf40a8d658b333.mp4",
+     "clip2_id": 288087
+    },
+    {
+     "say": "They are clever too. A robin will follow a gardener with a spade and grab the worms from fresh soil, just like its ancestors once followed wild boar through the forest.",
+     "q": "garden soil",
+     "q2": "robin ground",
+     "clip": "/root/.cache/shorts_clips/facb0ea8f9f7c9c1.mp4",
+     "clip_id": 367124,
+     "clip2": "/root/.cache/shorts_clips/65e6904cb914de4d.mp4",
+     "clip2_id": 65801
+    }
+   ]
+  },
+  {
+   "title": "Fish survive under a frozen lake",
+   "scenes": [
+    {
+     "say": "In winter, a lake can freeze solid on top. So how do the fish underneath survive for months? Water has a strange trick.",
+     "q": "frozen lake",
+     "q2": "ice lake",
+     "clip": "/root/.cache/shorts_clips/c4c21124806b778b.mp4",
+     "clip_id": 21,
+     "clip2": "/root/.cache/shorts_clips/e21a97436ae9b0c1.mp4",
+     "clip2_id": 64085
+    },
+    {
+     "say": "Lakes freeze from the top down. Ice is lighter than liquid water, so it floats, like a lid. And that lid insulates the water below, like a blanket.",
+     "q": "ice surface",
+     "q2": "ice",
+     "clip": "/root/.cache/shorts_clips/e21a97436ae9b0c1.mp4",
+     "clip_id": 64085
+    },
+    {
+     "say": "Fresh water is heaviest at about four degrees Celsius, so that water sinks to the bottom. Deep down, it often stays near four degrees, while the ice forms at zero.",
+     "q": "underwater lake",
+     "q2": "underwater plants",
+     "clip": "/root/.cache/shorts_clips/4738506c7292aee5.mp4",
+     "clip_id": 1080
+    },
+    {
+     "say": "Fish are cold blooded. Their hearts slow down and they barely move. They need far less food and oxygen,.",
+     "q": "fish underwater",
+     "q2": "fish swimming",
+     "clip": "/root/.cache/shorts_clips/ca45d4c87c148e8c.mp4",
+     "clip_id": 110879,
+     "clip2": "/root/.cache/shorts_clips/2e6a366b5cf472c5.mp4",
+     "clip2_id": 16166
+    },
+    {
+     "say": "Some koi even settle into the soft mud and doze until spring. But the next animal does something even stranger. It throws away part of its own skeleton.",
+     "q": "koi fish",
+     "q2": "koi pond",
+     "clip": "/root/.cache/shorts_clips/4234561b7a04d059.mp4",
+     "clip_id": 184799,
+     "clip2": "/root/.cache/shorts_clips/adbf0e489d7e48cd.mp4",
+     "clip2_id": 5652
+    }
+   ]
+  },
+  {
+   "title": "Deer drop their antlers",
+   "scenes": [
+    {
+     "say": "Every winter, deer and moose throw away their antlers. And those antlers are not horn. They are solid bone. A big moose antler can weigh about forty pounds.",
+     "q": "deer antlers",
+     "q2": "moose",
+     "clip": "/root/.cache/shorts_clips/d954dbe60debc5bf.mp4",
+     "clip_id": 91191,
+     "clip2": "/root/.cache/shorts_clips/948a6fdbf41acde8.mp4",
+     "clip2_id": 141551
+    },
+    {
+     "say": "After the autumn mating fights, shorter days make testosterone drop. That weakens the joint at the skull, until the antlers simply fall off.",
+     "q": "stag",
+     "q2": "red deer",
+     "clip": "/root/.cache/shorts_clips/ab8639bf131e545e.mp4",
+     "clip_id": 200626,
+     "clip2": "/root/.cache/shorts_clips/7622af957eec9242.mp4",
+     "clip2_id": 178270
+    },
+    {
+     "say": "Dropping all that weight saves energy for the hardest part of winter. Unlike horns, antlers grow back every year.",
+     "q": "deer snow",
+     "q2": "deer winter",
+     "clip": "/root/.cache/shorts_clips/5a563fd2f8b92fc3.mp4",
+     "clip_id": 6949,
+     "clip2": "/root/.cache/shorts_clips/6c17c607431d5a76.mp4",
+     "clip2_id": 93370
+    },
+    {
+     "say": "In spring they grow back inside fuzzy skin called velvet, packed with blood vessels. It is the fastest bone growth in the world. A moose can add a pound of antler a day.",
+     "q": "deer velvet",
+     "q2": "young deer",
+     "clip": "/root/.cache/shorts_clips/e7b4ad44268897f7.mp4",
+     "clip_id": 53488,
+     "clip2": "/root/.cache/shorts_clips/31ce09b010dea5f9.mp4",
+     "clip2_id": 13023
+    },
+    {
+     "say": "In most deer, only males grow antlers. Reindeer are the exception. The females grow them too. And the old antlers? Mice and squirrels gnaw them for the calcium.",
+     "q": "reindeer",
+     "q2": "reindeer snow",
+     "clip": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4",
+     "clip_id": 328170
+    }
+   ]
+  },
+  {
+   "title": "Huskies sleep in the snow",
+   "scenes": [
+    {
+     "say": "Huskies can sleep outside in a snowstorm and wake up just fine. Their secret starts with a coat that has two layers.",
+     "q": "husky snow",
+     "q2": "husky",
+     "clip": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4",
+     "clip_id": 45144,
+     "clip2": "/root/.cache/shorts_clips/f8f9de1b2ec29abd.mp4",
+     "clip2_id": 57849
+    },
+    {
+     "say": "Underneath is a thick, fluffy undercoat that traps heat like a down jacket. On top are long guard hairs that shed the snow.",
+     "q": "husky fur",
+     "q2": "husky dog",
+     "clip": "/root/.cache/shorts_clips/3348994982051385.mp4",
+     "clip_id": 233673
+    },
+    {
+     "say": "To sleep, a husky curls into a tight ball and wraps its bushy tail over its face. The tail helps warm the air it breathes, like a built-in scarf.",
+     "q": "husky sleeping",
+     "q2": "dog curled up",
+     "clip": "/root/.cache/shorts_clips/6dfeddc22936c941.mp4",
+     "clip_id": 197226,
+     "clip2": "/root/.cache/shorts_clips/02321a22aaa5b47d.mp4",
+     "clip2_id": 368117
+    },
+    {
+     "say": "And the paws? In dogs, veins wrap around the arteries in the paw and recycle the heat.",
+     "q": "dog paws snow",
+     "q2": "dog running snow",
+     "clip": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+     "clip_id": 251873,
+     "clip2": "/root/.cache/shorts_clips/4ec92cbd34490ced.mp4",
+     "clip2_id": 84757
+    },
+    {
+     "say": "The breed comes from the Chukchi people of Siberia, who used them to pull sleds. Huskies have worked in temperatures down to minus sixty Fahrenheit. And many have blue eyes, or even one blue and one brown.",
+     "q": "sled dogs",
+     "q2": "husky eyes",
+     "clip": "/root/.cache/shorts_clips/283db9d601f07648.mp4",
+     "clip_id": 150135,
+     "clip2": "/root/.cache/shorts_clips/096ec6e1e10c61b7.mp4",
+     "clip2_id": 243721
+    }
+   ]
+  },
+  {
+   "title": "Snow monkeys take hot baths",
+   "scenes": [
+    {
+     "say": "In the mountains of Japan, monkeys sit in steaming hot springs while snow falls on their heads. These are Japanese macaques, the primates living farthest north on Earth.",
+     "q": "snow monkey",
+     "q2": "japanese macaque",
+     "clip": "/root/.cache/shorts_clips/88d999f67278509e.mp4",
+     "clip_id": 218734,
+     "clip2": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+     "clip2_id": 218735
+    },
+    {
+     "say": "It all started in nineteen sixty three. One young female climbed into a hot spring on a snowy day. Others copied her.",
+     "q": "monkey hot spring",
+     "q2": "snow monkeys",
+     "clip": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+     "clip_id": 218735,
+     "clip2": "/root/.cache/shorts_clips/5f51e14aa9097bd9.mp4",
+     "clip2_id": 218732
+    },
+    {
+     "say": "By two thousand and three, about one in three females bathed in winter. The park even built them their own hot spring, just for monkeys.",
+     "q": "monkey bath",
+     "q2": "monkey water",
+     "clip": "/root/.cache/shorts_clips/5f51e14aa9097bd9.mp4",
+     "clip_id": 218732
+    },
+    {
+     "say": "Scientists tracked twelve females and found that bathing lowered their stress hormones. The warm water also helps them save body heat on freezing days. The top ranking females soak the longest.",
+     "q": "macaque water",
+     "q2": "monkey family",
+     "clip": "/root/.cache/shorts_clips/5a7fb6a6904af0e6.mp4",
+     "clip_id": 211115,
+     "clip2": "/root/.cache/shorts_clips/f54b0463c9a36f71.mp4",
+     "clip2_id": 2323
+    },
+    {
+     "say": "And the young ones? Some have been filmed rolling snowballs, just for fun. But the next animal is famous for something it never actually does.",
+     "q": "monkey snow",
+     "q2": "monkey winter",
+     "clip": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+     "clip_id": 218735
+    }
+   ]
+  },
+  {
+   "title": "Wolves don't howl at the moon",
+   "scenes": [
+    {
+     "say": "Wolves howling at the full moon. But it is a myth. Howling has nothing to do with the moon's phases.",
+     "q": "wolf howling",
+     "q2": "full moon",
+     "clip": "/root/.cache/shorts_clips/55d2381157c8f60d.mp4",
+     "clip_id": 108771
+    },
+    {
+     "say": "Wolves point their noses up because it is thought to help the sound carry. In a forest, a howl travels about ten kilometers. On open tundra, up to sixteen.",
+     "q": "wolf",
+     "q2": "wolf forest",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+     "clip2_id": 103275
+    },
+    {
+     "say": "Howling helps a scattered pack find each other again. And it warns rival packs. This land is taken.",
+     "q": "wolf pack",
+     "q2": "wolves running",
+     "clip": "/root/.cache/shorts_clips/25f350032f5c99d8.mp4",
+     "clip_id": 114722,
+     "clip2": "/root/.cache/shorts_clips/5056f66a68f3b421.mp4",
+     "clip2_id": 118668
+    },
+    {
+     "say": "Every wolf has its own voice. A computer once matched howls to the right wolves with one hundred percent accuracy.",
+     "q": "gray wolf",
+     "q2": "wolf portrait",
+     "clip": "/root/.cache/shorts_clips/a286b6f64827f229.mp4",
+     "clip_id": 133682,
+     "clip2": "/root/.cache/shorts_clips/5a9855ebd7b6504f.mp4",
+     "clip2_id": 26170
+    },
+    {
+     "say": "Scientists think a wavering chorus may even make a pack sound bigger than it is. Wolves howl most from dusk to dawn. The moon just happens to be up there.",
+     "q": "wolves snow",
+     "q2": "night sky moon",
+     "clip": "/root/.cache/shorts_clips/b74ec5a687ec32da.mp4",
+     "clip_id": 142472,
+     "clip2": "/root/.cache/shorts_clips/371f0d7930046ae7.mp4",
+     "clip2_id": 57273
+    }
+   ]
+  },
+  {
+   "title": "Cat tongues feel like sandpaper",
+   "scenes": [
+    {
+     "say": "If a cat has ever licked you, you know it feels like sandpaper. That is because its tongue is covered in hundreds of tiny spines, shaped like little claws.",
+     "q": "cat licking",
+     "q2": "cat tongue",
+     "clip": "/root/.cache/shorts_clips/34adf8512bccbb01.mp4",
+     "clip_id": 131163,
+     "clip2": "/root/.cache/shorts_clips/53796cfed486c0d8.mp4",
+     "clip2_id": 23222
+    },
+    {
+     "say": "In twenty eighteen, scientists at Georgia Tech looked closer and found that every spine is hollow, like a quill pen.",
+     "q": "cat close up",
+     "q2": "cat face",
+     "clip": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+     "clip_id": 130424,
+     "clip2": "/root/.cache/shorts_clips/eb0107d48d7d7202.mp4",
+     "clip2_id": 4915
+    },
+    {
+     "say": "Those hollow tips soak up saliva and push it deep into the fur. Each spine is about two millimeters tall, just long enough to reach the skin.",
+     "q": "cat grooming",
+     "q2": "cat cleaning",
+     "clip": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+     "clip_id": 85464,
+     "clip2": "/root/.cache/shorts_clips/4a75b079adf95d01.mp4",
+     "clip2_id": 149552
+    },
+    {
+     "say": "Lions, tigers and snow leopards have spines the same size as a house cat. Cats groom for up to a quarter of their waking hours,, and the drying spit cools them.",
+     "q": "lion",
+     "q2": "tiger",
+     "clip": "/root/.cache/shorts_clips/fbc4b2fa18d7bdf5.mp4",
+     "clip_id": 114145,
+     "clip2": "/root/.cache/shorts_clips/f409cf71bbf16377.mp4",
+     "clip2_id": 6970
+    },
+    {
+     "say": "The scientists even built a brush that copies the cat tongue. But our next animal is not grooming. It is going completely wild, for no clear reason.",
+     "q": "kitten",
+     "q2": "cat",
+     "clip": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+     "clip_id": 131919,
+     "clip2": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+     "clip2_id": 4216
+    }
+   ]
+  },
+  {
+   "title": "Dogs get the zoomies",
+   "scenes": [
+    {
+     "say": "Your dog is calm. Then suddenly it races around the room in circles. Scientists actually have a name for it. A frap, a frenetic random activity period.",
+     "q": "dog running",
+     "q2": "dog running grass",
+     "clip": "/root/.cache/shorts_clips/50e6d513411c9474.mp4",
+     "clip_id": 4727,
+     "clip2": "/root/.cache/shorts_clips/d870f3e12483d238.mp4",
+     "clip2_id": 327638
+    },
+    {
+     "say": "Nobody knows the exact cause. But it seems to release pent up energy or stress, all at once.",
+     "q": "dog zoomies",
+     "q2": "puppy running",
+     "clip": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4",
+     "clip_id": 5631,
+     "clip2": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+     "clip2_id": 156318
+    },
+    {
+     "say": "It often hits when you come home, late in the evening, or right after a bath. Plenty of dogs even get it right after pooping.",
+     "q": "wet dog",
+     "q2": "dog shaking water",
+     "clip": "/root/.cache/shorts_clips/2a72ed95d333c8fe.mp4",
+     "clip_id": 148322,
+     "clip2": "/root/.cache/shorts_clips/6461c96523359bd9.mp4",
+     "clip2_id": 24541
+    },
+    {
+     "say": "Puppies and young dogs do it most, but older dogs still join in sometimes. Look for a tucked butt and tail, or a play bow. That is a happy dog.",
+     "q": "puppy playing",
+     "q2": "dog park",
+     "clip": "/root/.cache/shorts_clips/c91290a448618a02.mp4",
+     "clip_id": 77626,
+     "clip2": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip2_id": 77623
+    },
+    {
+     "say": "It usually lasts a few minutes or less, and it is totally normal. But the next animal has more hearts than you, and blood the color of the sea.",
+     "q": "happy dog",
+     "q2": "dog wagging",
+     "clip": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip_id": 77623
+    }
+   ]
+  },
+  {
+   "title": "Octopuses have three hearts",
+   "scenes": [
+    {
+     "say": "An octopus has three hearts. Two small hearts only pump blood through its gills, to grab oxygen from the water.",
+     "q": "octopus",
+     "q2": "octopus aquarium",
+     "clip": "/root/.cache/shorts_clips/8ddd26efd2b71ef5.mp4",
+     "clip_id": 310715
+    },
+    {
+     "say": "The third and biggest heart pushes that fresh blood around the whole body. And that blood is blue. It carries oxygen with copper instead of iron.",
+     "q": "octopus swimming",
+     "q2": "octopus reef",
+     "clip": "/root/.cache/shorts_clips/d660e272412de927.mp4",
+     "clip_id": 311062
+    },
+    {
+     "say": "Copper blood works better in cold, deep water with very little oxygen. Their cousins, the cuttlefish, have three hearts and blue blood too.",
+     "q": "cuttlefish",
+     "q2": "deep sea",
+     "clip": "/root/.cache/shorts_clips/35cb8c4423d05c32.mp4",
+     "clip_id": 277224,
+     "clip2": "/root/.cache/shorts_clips/b8ae42dfca6ad59d.mp4",
+     "clip2_id": 277227
+    },
+    {
+     "say": "But here is the twist. The main heart stops beating when an octopus swims. So octopuses would rather crawl along the sea floor than swim.",
+     "q": "octopus crawling",
+     "q2": "octopus sand",
+     "clip": "/root/.cache/shorts_clips/8ddd26efd2b71ef5.mp4",
+     "clip_id": 310715
+    },
+    {
+     "say": "And the weirdness does not stop there. About two thirds of an octopus's nerve cells are in its arms, not its brain. Each arm can almost think for itself.",
+     "q": "octopus tentacles",
+     "q2": "octopus arm",
+     "clip": "/root/.cache/shorts_clips/6d84171a40826729.mp4",
+     "clip_id": 361612
+    }
+   ]
+  },
+  {
+   "title": "Cats' eyes glow in the dark",
+   "scenes": [
+    {
+     "say": "Shine a light at a cat at night, and its eyes glow back at you. Behind the retina sits a living mirror, called the tapetum lucidum.",
+     "q": "cat eyes",
+     "q2": "cat night",
+     "clip": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip_id": 65438
+    },
+    {
+     "say": "Light that slips past the retina hits the mirror and bounces back for a second chance. So cats can see in light only sixteen percent as bright as we need.",
+     "q": "cat dark",
+     "q2": "cat at night",
+     "clip": "/root/.cache/shorts_clips/28fdcf0c49e3b92f.mp4",
+     "clip_id": 48578
+    },
+    {
+     "say": "In dim light, their pupils open up to fifty percent wider than ours. And the mirror is packed with crystals of riboflavin, a B vitamin.",
+     "q": "cat eye close up",
+     "q2": "cat eye",
+     "clip": "/root/.cache/shorts_clips/eb0107d48d7d7202.mp4",
+     "clip_id": 4915
+    },
+    {
+     "say": "But there is a catch. To see as sharply as you do, a cat has to be seven times closer.",
+     "q": "cat hunting",
+     "q2": "cat watching",
+     "clip": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4",
+     "clip_id": 161128,
+     "clip2": "/root/.cache/shorts_clips/021d4d23d2180f74.mp4",
+     "clip2_id": 70854
+    },
+    {
+     "say": "Dogs, deer, cows and horses have this mirror too. Humans do not. That is why in your photos, only the animals' eyes glow in the dark.",
+     "q": "deer night",
+     "q2": "horse",
+     "clip": "/root/.cache/shorts_clips/1d1c7d4522399a3c.mp4",
+     "clip_id": 6574,
+     "clip2": "/root/.cache/shorts_clips/b22332159e62766f.mp4",
+     "clip2_id": 146644
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The hot tub monkeys, the three hearted octopus, or the glowing cat eyes? Tell me in the comments.",
+   "q": "animals",
+   "q2": "wildlife",
+   "clip": "/root/.cache/shorts_clips/c36f322dab7c1789.mp4",
+   "clip_id": 265501,
+   "clip2": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4",
+   "clip2_id": 233037
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days.",
+   "q": "fox",
+   "q2": "fox snow",
+   "clip": "/root/.cache/shorts_clips/3697d0f2944e7118.mp4",
+   "clip_id": 319743,
+   "clip2": "/root/.cache/shorts_clips/52ab719350ad0fc7.mp4",
+   "clip2_id": 329290
+  }
+ ]
+}
