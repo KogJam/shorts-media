@@ -1,0 +1,97 @@
+{
+ "id": "jay-ep16-pull-door",
+ "title": "When You Push A Door That Says Pull",
+ "hook": "POV: the door said pull",
+ "engine": "gemini",
+ "music_seed": 64,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You push the door. It doesn't move.",
+   "img": "out/jay/ep16/b1_push.png",
+   "key": "push",
+   "move": "push"
+  },
+  {
+   "say": "It says pull. Right there. In giant letters.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "pull",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you push harder. Like the door owes you money.",
+   "img": "jay/lib/jay_door_strain.png",
+   "key": "money",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Now the whole café is watching.",
+   "img": "out/jay/ep16/b3_stare.png",
+   "key": "watching",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The barista slowly stops making a latte.",
+   "img": "out/jay/ep16/b4_barista.png",
+   "key": "latte",
+   "move": "push"
+  },
+  {
+   "say": "You can't pull now. Pulling means admitting you're a dumbass.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "dumbass",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you check your phone. Like you never wanted coffee anyway.",
+   "img": "out/jay/ep16/b5_fakephone.png",
+   "key": "phone",
+   "move": "pan_r"
+  },
+  {
+   "say": "Bro, it's a door. Not a fucking escape room.",
+   "img": "jay/lib/theo_brickwall_laugh.png",
+   "key": "escape",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "Then a tiny old lady pulls it open. With one finger.",
+   "img": "out/jay/ep16/b6_granny.png",
+   "key": "finger",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You walk in with the dignity of a wet sock.",
+   "img": "out/jay/ep16/b7_walkin.png",
+   "key": "sock",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "On the way out, you pull. It says push.",
+   "img": "out/jay/ep16/b8_exit.png",
+   "key": "push",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

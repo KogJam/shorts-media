@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep15-sidewalk-dance",
+ "title": "When You And A Stranger Step The Same Way",
+ "hook": "POV: you both step the same way",
+ "engine": "gemini",
+ "music_seed": 88,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "A stranger walks straight at you. You both step left.",
+   "img": "out/jay/ep15/a1_faceoff.png",
+   "key": "left",
+   "move": "push"
+  },
+  {
+   "say": "So you step right. So does he.",
+   "img": "out/jay/ep15/a2_mirror.png",
+   "key": "right",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Left. Right. Left. You're slow dancing with a guy named Gary.",
+   "img": "out/jay/ep15/a2_mirror.png",
+   "key": "Gary",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You both do the little laugh. Fucking kill me.",
+   "img": "out/jay/ep15/a3_laugh.png",
+   "key": "kill",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, just walk through him, you confused penguin.",
+   "img": "jay/lib/theo_filming_laugh.png",
+   "key": "penguin",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "So you fake a phone call. Gary fakes one too.",
+   "img": "out/jay/ep15/a4_fakecall.png",
+   "key": "fake",
+   "move": "pan_r"
+  },
+  {
+   "say": "A pigeon walks right between you. Just. Walks.",
+   "img": "out/jay/ep15/a5_pigeon.png",
+   "key": "pigeon",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "That pigeon has more confidence than you'll ever have.",
+   "img": "jay/lib/pigeon_judging_jay.png",
+   "key": "confidence",
+   "move": "push"
+  },
+  {
+   "say": "You squeeze past. Shoulders touch. Disgusting.",
+   "img": "out/jay/ep15/a6_squeeze.png",
+   "key": "shoulders",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You turn the corner. And there's Gary. Again. Shit.",
+   "img": "out/jay/ep15/a1_faceoff.png",
+   "key": "Again",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
