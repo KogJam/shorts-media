@@ -1,0 +1,97 @@
+{
+ "id": "jay-ep18-love-you-bye",
+ "title": "When You Say \"Love You\" To The Pizza Guy",
+ "hook": "POV: you said 'love you' to the pizza guy",
+ "engine": "gemini",
+ "music_seed": 83,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You call to order a pizza. You're crushing it.",
+   "img": "out/jay/ep18/b1_order.png",
+   "key": "crushing",
+   "move": "push"
+  },
+  {
+   "say": "Large pepperoni. Extra cheese. Smooth. A legend.",
+   "img": "jay/lib/jay_sofa_phone.png",
+   "key": "legend",
+   "move": "pan_r"
+  },
+  {
+   "say": "He says, 'Thirty minutes.'",
+   "img": "out/jay/ep18/b2_pizzaguy.png",
+   "key": "thirty",
+   "move": "push"
+  },
+  {
+   "say": "And you say: 'Okay, love you, bye.'",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "love",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Silence. The shittiest silence of your life.",
+   "img": "out/jay/ep18/b4_frozen.png",
+   "key": "silence",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then he whispers: 'Love you too?'",
+   "img": "out/jay/ep18/b3_blush.png",
+   "key": "too",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Love you? To the pizza guy? You fucking clown.",
+   "img": "jay/lib/theo_sofa_pointing.png",
+   "key": "clown",
+   "move": "push",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "You hang up and stare at the wall for thirty minutes.",
+   "img": "jay/lib/jay_hangup_phone.png",
+   "key": "wall",
+   "move": "pull"
+  },
+  {
+   "say": "Doorbell. He drew a heart on the box.",
+   "img": "out/jay/ep18/b5_door.png",
+   "key": "heart",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You tip him forty bucks. That's not a tip. That's hush money.",
+   "img": "out/jay/ep18/b6_tip.png",
+   "key": "hush",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next week you order again. He picks up and says: 'Love you too.'",
+   "img": "out/jay/ep18/b3_blush.png",
+   "key": "too",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

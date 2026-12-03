@@ -1,0 +1,91 @@
+{
+ "id": "jay-ep17-accidental-like",
+ "title": "When You Accidentally Like A Photo From 2019",
+ "hook": "POV: you liked a photo from 2019",
+ "engine": "gemini",
+ "music_seed": 71,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "It's 2 AM. You're deep in someone's profile.",
+   "img": "out/jay/ep17/a1_scroll.png",
+   "key": "deep",
+   "move": "push"
+  },
+  {
+   "say": "Then your thumb slips. Oh shit.",
+   "img": "out/jay/ep17/a2_slip.png",
+   "key": "slips",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Double tap. Little red heart. On their birthday cake from 2019.",
+   "img": "jay/lib/jay_floor_phone_horror.png",
+   "key": "heart",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You unlike it. Too late. They got the notification.",
+   "img": "jay/lib/jay_bed_panic_phone.png",
+   "key": "notification",
+   "move": "push"
+  },
+  {
+   "say": "A cake from 2019? You're a fucking archaeologist.",
+   "img": "jay/lib/theo_phone_night.png",
+   "key": "archaeologist",
+   "move": "push",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Options: change your name. Move countries. Throw the phone in a lake.",
+   "img": "out/jay/ep17/a3_lake.png",
+   "key": "lake",
+   "move": "pan_l"
+  },
+  {
+   "say": "Morning. One new message. 'Lol were you stalking me?'",
+   "img": "out/jay/ep17/a4_morning.png",
+   "key": "stalking",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "You type: 'My cat did it.' You don't have a cat, dumbass.",
+   "img": "out/jay/ep17/a5_typing.png",
+   "key": "cat",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "That night, they like your photo. From 2017.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "2017",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "It's 2 AM. Game on.",
+   "img": "out/jay/ep17/a6_gameon.png",
+   "key": "on",
+   "move": "push",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
