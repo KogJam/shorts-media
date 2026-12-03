@@ -1,0 +1,146 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-octopuses-squirt-ink",
+ "hook": "Not a smoke screen",
+ "title": "Why Octopuses Squirt Ink (It Leaves a Fake Octopus) #shorts",
+ "description": "Octopus ink is mostly melanin, the same pigment found in our hair. Mixed with mucus it can hold together as an octopus-sized blob, a decoy called a pseudomorph, so predators strike the fake while the octopus jets away and changes color.\n\nFollow for what's trending, explained!\n\n#octopus #octopusink #oceanlife #animalfacts #shorts",
+ "tags": [
+  "octopus",
+  "octopus ink",
+  "why do octopuses squirt ink",
+  "pseudomorph",
+  "ocean animals",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do octopuses squirt ink? It's not just a smoke screen.",
+   "clip_id": 327162,
+   "clip2_id": 345470,
+   "items": [
+    {
+     "emoji": "🐙",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ff59c399f3d7b34e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fb9384db06691305.mp4"
+  },
+  {
+   "say": "Octopus ink is made of melanin, the same pigment that colors your hair.",
+   "clip_id": 345469,
+   "clip2_id": 1198,
+   "punch": "MELANIN",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/f2fd1b992e7821eb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/892aff92410fe735.mp4"
+  },
+  {
+   "say": "Mixed with slime, the ink can hold together as a dark blob.",
+   "clip_id": 27806,
+   "clip2_id": 27794,
+   "items": [
+    {
+     "emoji": "🫧",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/22f83c8628b15331.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/905f569f1e1a41b8.mp4"
+  },
+  {
+   "say": "That blob is roughly octopus sized, so a hungry fish attacks the fake instead.",
+   "clip_id": 219676,
+   "clip2_id": 126189,
+   "punch": "DECOY",
+   "punch_delay": 2.8,
+   "punch_y": 0.66,
+   "inset_id": 27806,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/9cfa53651058f500.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c304d16b1619ddf1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/22f83c8628b15331.mp4"
+  },
+  {
+   "say": "Scientists call it a pseudomorph, which means false body.",
+   "clip_id": 332257,
+   "clip2_id": 277224,
+   "punch": "FALSE BODY",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/379b6584bcd61148.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/35cb8c4423d05c32.mp4"
+  },
+  {
+   "say": "While the predator bites the ink, the octopus jets away and changes color.",
+   "clip_id": 277227,
+   "clip2_id": 277231,
+   "inset_id": 345470,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b8ae42dfca6ad59d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2969953dcb213700.mp4",
+   "inset_path": "/root/.cache/shorts_clips/fb9384db06691305.mp4"
+  },
+  {
+   "say": "The ink may even sting eyes, and dull a moray eel's sense of smell.",
+   "clip_id": 254703,
+   "clip2_id": 126190,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "shake",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/bae56289a72ce394.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2f5d42cf668a02fb.mp4"
+  },
+  {
+   "say": "That's why the octopus squirts ink. It leaves a fake octopus behind.",
+   "clip_id": 327852,
+   "clip2_id": 345470,
+   "punch": "FAKE",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/39aea1f251942d22.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fb9384db06691305.mp4"
+  }
+ ],
+ "credits": []
+}

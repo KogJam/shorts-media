@@ -1,0 +1,170 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-kangaroos-born-jellybean",
+ "hook": "Born smaller than a jellybean?",
+ "title": "Why Baby Kangaroos Are Born the Size of a Jellybean #shorts",
+ "description": "A newborn kangaroo arrives after only about a month, roughly 2 centimeters long and under one gram, blind and hairless. It crawls through its mother's fur to the pouch by itself and keeps growing there for months, while mom can even make two kinds of milk at once.\n\nFollow for what's trending, explained!\n\n#kangaroo #joey #animalfacts #australia #shorts",
+ "tags": [
+  "kangaroo",
+  "baby kangaroo",
+  "joey",
+  "kangaroo pouch",
+  "why are kangaroos born so small",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why is a baby kangaroo born the size of a jellybean?",
+   "clip_id": 240501,
+   "clip2_id": 285782,
+   "items": [
+    {
+     "emoji": "🫘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ef1b5144294b1747.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/79b34c636b0f61fc.mp4"
+  },
+  {
+   "say": "After only about a month inside mom, the joey is born, just 2 centimeters long.",
+   "clip_id": 239331,
+   "clip2_id": 119508,
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": " cm",
+    "label": "at birth",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/83161fd6d9dcf918.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d39fc0f588d0adf7.mp4"
+  },
+  {
+   "say": "It's blind, hairless, and weighs less than one gram.",
+   "clip_id": 287002,
+   "clip2_id": 277211,
+   "punch": "BLIND",
+   "punch_delay": 0.6,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "🙈",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/62cdb88f38812bae.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/73bf8420d8bd755f.mp4"
+  },
+  {
+   "say": "Then it crawls up through mom's fur to the pouch, all by itself, in minutes.",
+   "clip_id": 267194,
+   "clip2_id": 243896,
+   "punch": "ALL BY ITSELF",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "inset_id": 285782,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/06b24557dc9b4833.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/741d0ebb972b9dbd.mp4",
+   "inset_path": "/root/.cache/shorts_clips/79b34c636b0f61fc.mp4"
+  },
+  {
+   "say": "Inside, it latches onto a teat and doesn't let go for weeks.",
+   "clip_id": 285782,
+   "clip2_id": 240501,
+   "items": [
+    {
+     "emoji": "🍼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/79b34c636b0f61fc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ef1b5144294b1747.mp4"
+  },
+  {
+   "say": "The pouch works like a womb on the outside, where the baby keeps growing for months.",
+   "clip_id": 171271,
+   "clip2_id": 277210,
+   "punch": "OUTSIDE WOMB",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "inset_id": 240501,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/eb9d2eaadab54900.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7832e7cb2e1237b7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ef1b5144294b1747.mp4"
+  },
+  {
+   "say": "Mom can even pause a new embryo, and feed two joeys two different milks at once.",
+   "clip_id": 261764,
+   "clip2_id": 287412,
+   "punch": "2 MILKS",
+   "punch_delay": 3.0,
+   "punch_y": 0.66,
+   "inset_id": 267194,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🥛",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/6bb67f35dffe7319.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c6933b63476061b5.mp4",
+   "inset_path": "/root/.cache/shorts_clips/06b24557dc9b4833.mp4"
+  },
+  {
+   "say": "Around 8 months later, it hops out for good. Not bad for a jellybean.",
+   "clip_id": 286566,
+   "clip2_id": 181314,
+   "items": [
+    {
+     "emoji": "🫘",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e81d16ef68d0034c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/624003db0066a9b2.mp4"
+  }
+ ],
+ "credits": []
+}

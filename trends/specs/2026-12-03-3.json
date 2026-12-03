@@ -1,0 +1,162 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-how-mice-squeeze-through-tiny-holes",
+ "hook": "Through a pencil-sized hole?",
+ "title": "How Mice Squeeze Through a Pencil-Sized Hole #shorts",
+ "description": "An adult house mouse can slip through a gap of about 6 millimeters. The skull is the widest hard part of its body, so if the head fits the flexible body usually follows, and its whiskers help it feel whether a gap is wide enough.\n\nFollow for what's trending, explained!\n\n#mouse #mice #animalfacts #nature #shorts",
+ "tags": [
+  "mouse",
+  "mice",
+  "how do mice fit through small holes",
+  "mouse squeeze",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How can a mouse squeeze through a hole the size of a pencil?",
+   "clip_id": 134352,
+   "clip2_id": 1288,
+   "items": [
+    {
+     "emoji": "✏️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4"
+  },
+  {
+   "say": "An adult mouse can fit through a gap of just 6 millimeters.",
+   "clip_id": 65812,
+   "clip2_id": 65809,
+   "number": {
+    "value": 6,
+    "prefix": "",
+    "suffix": " mm",
+    "label": "gap",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  },
+  {
+   "say": "The trick is its skull. The head is the widest hard part of its body.",
+   "clip_id": 139442,
+   "clip2_id": 139658,
+   "punch": "SKULL",
+   "punch_delay": 0.9,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "💀",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b6b92d8c8ab22a14.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4"
+  },
+  {
+   "say": "If the head fits, the rest of the body can usually squeeze through after it.",
+   "clip_id": 1288,
+   "clip2_id": 134352,
+   "inset_id": 8256,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f4f90e46592ee43d.mp4"
+  },
+  {
+   "say": "Its whiskers work like a measuring tape, feeling if a gap is wide enough.",
+   "clip_id": 65809,
+   "clip2_id": 65812,
+   "punch": "WHISKERS",
+   "punch_delay": 0.6,
+   "punch_y": 0.66,
+   "items": [
+    {
+     "emoji": "📏",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4"
+  },
+  {
+   "say": "Its ribs and spine are super flexible, so the body flattens and stretches.",
+   "clip_id": 139658,
+   "clip2_id": 139442,
+   "punch": "FLEXIBLE",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "inset_id": 1288,
+   "inset_x": 0.28,
+   "inset_y": 0.33,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b6b92d8c8ab22a14.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4"
+  },
+  {
+   "say": "Mice can also climb rough walls and jump about 30 centimeters high.",
+   "clip_id": 139660,
+   "clip2_id": 134352,
+   "number": {
+    "value": 30,
+    "prefix": "",
+    "suffix": " cm",
+    "label": "jump",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4"
+  },
+  {
+   "say": "So if a pencil fits through a gap, a mouse probably can too.",
+   "clip_id": 8256,
+   "clip2_id": 10823,
+   "inset_id": 65809,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f4f90e46592ee43d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d2117d224efb0c13.mp4",
+   "inset_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  }
+ ],
+ "credits": []
+}
