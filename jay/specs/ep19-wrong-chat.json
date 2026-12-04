@@ -1,0 +1,98 @@
+{
+ "id": "jay-ep19-wrong-chat",
+ "title": "When You Text It To The Wrong Person",
+ "hook": "POV: you sent it to the wrong chat",
+ "engine": "gemini",
+ "music_seed": 91,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just texted 'Theo is such a clown'. To Theo.",
+   "img": "out/jay/ep19/t1_sent.png",
+   "key": "Theo",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Two grey ticks. Then blue.",
+   "img": "out/jay/ep19/t2_theo_read.png",
+   "key": "blue",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "He's typing. He stops. That's so much fucking worse.",
+   "img": "jay/lib/jay_bed_typing_sweat.png",
+   "key": "worse",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You hit 'delete for everyone'. Too late. He read it twice.",
+   "img": "jay/lib/jay_floor_phone_horror.png",
+   "key": "twice",
+   "move": "push"
+  },
+  {
+   "say": "You start packing. New country. New name. Kevin.",
+   "img": "out/jay/ep19/t3_suitcase.png",
+   "key": "Kevin",
+   "move": "pan_r",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro... is it the cap?",
+   "img": "out/jay/ep19/t4_theo_sad.png",
+   "key": "cap",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "Now you feel like the biggest dickhead alive.",
+   "img": "jay/lib/jay_blanket_peek_phone.png",
+   "key": "dickhead",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then he sends another one: 'Jay is such a clown.'",
+   "img": "out/jay/ep19/t5_theo_facepalm.png",
+   "key": "clown",
+   "move": "push"
+  },
+  {
+   "say": "Followed by: 'Shit. Wrong chat.'",
+   "img": "out/jay/ep19/t5_theo_facepalm.png",
+   "key": "wrong",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.35
+  },
+  {
+   "say": "So you text Mia: 'Theo is such a clown.'",
+   "img": "out/jay/ep19/t6_jay_grin.png",
+   "key": "Mia",
+   "move": "pan_l"
+  },
+  {
+   "say": "You hit send. You check the name. It's Theo.",
+   "img": "out/jay/ep19/t1_sent.png",
+   "key": "Theo",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

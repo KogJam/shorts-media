@@ -1,0 +1,88 @@
+{
+ "id": "jay-ep20-fridge",
+ "title": "Opening The Fridge Every 5 Minutes Like Food Respawns",
+ "hook": "POV: you open the fridge for the 6th time",
+ "engine": "gemini",
+ "music_seed": 47,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You open the fridge for the sixth time. Still nothing.",
+   "img": "out/jay/ep20/f1_fridge_inside.png",
+   "key": "sixth",
+   "move": "push"
+  },
+  {
+   "say": "Same ketchup. Same sad lemon. One egg from the Stone Age.",
+   "img": "out/jay/ep20/f1_fridge_inside.png",
+   "key": "egg",
+   "move": "pan_r"
+  },
+  {
+   "say": "You close it. You wait. Maybe it respawns.",
+   "img": "jay/lib/jay_kitchen_blank.png",
+   "key": "respawns",
+   "move": "push"
+  },
+  {
+   "say": "Back to the fridge. Like a confused raccoon.",
+   "img": "jay/lib/jay_fridge_night.png",
+   "key": "raccoon",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, you're staring at it like it owes you money.",
+   "img": "out/jay/ep20/f3_theo_door.png",
+   "key": "money",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "So you order delivery. Big brain.",
+   "img": "jay/lib/jay_sofa_phone.png",
+   "key": "brain",
+   "move": "push"
+  },
+  {
+   "say": "Then Theo takes the lemon, the egg, the ketchup… and makes a fucking gourmet omelette.",
+   "img": "out/jay/ep20/f4_theo_chef.png",
+   "key": "gourmet",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "It's delicious. You hate him.",
+   "img": "out/jay/ep20/f5_jay_eat_angry.png",
+   "key": "hate",
+   "move": "push"
+  },
+  {
+   "say": "Your delivery: cold, crushed, wrong order.",
+   "img": "out/jay/ep20/f6_delivery.png",
+   "key": "wrong",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "You eat it anyway. Then you open the fridge again.",
+   "img": "jay/lib/jay_fridge_guilty_spoon.png",
+   "key": "again",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
