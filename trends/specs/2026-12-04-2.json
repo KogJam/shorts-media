@@ -1,0 +1,212 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-male-mice-sing-love-songs",
+ "hook": "A song you can't hear",
+ "title": "Why Male Mice Sing Love Songs You Can't Hear #shorts",
+ "description": "When male mice smell a female, they sing ultrasonic songs, too high for human ears. Scientists recorded 45 males in 2005, dropped the sound by several octaves and found real song structure with repeating phrases, a bit like a young songbird.\n\nFollow for what's trending, explained!\n\n#mouse #mice #animalfacts #nature #shorts",
+ "tags": [
+  "mouse",
+  "mice",
+  "do mice sing",
+  "mouse song",
+  "ultrasonic",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Male mice sing love songs, and you can't hear them.",
+   "clip_id": 65812,
+   "clip2_id": 65809,
+   "items": [
+    {
+     "emoji": "🎤",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  },
+  {
+   "say": "When a male smells a female's scent, he starts to sing.",
+   "clip_id": 139660,
+   "clip2_id": 139658,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "SCENT",
+   "punch_delay": 0.9,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4"
+  },
+  {
+   "say": "The notes are ultrasonic, much too high for human ears.",
+   "clip_id": 149469,
+   "clip2_id": 142815,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.4,
+     "cross": true
+    }
+   ],
+   "punch": "ULTRASONIC",
+   "punch_delay": 0.6,
+   "punch_y": 0.66,
+   "inset_id": 65809,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/37c9b6a128544a7d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c66da06eb853f5f9.mp4",
+   "inset_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  },
+  {
+   "say": "Scientists recorded 45 male mice and dropped the sound by several octaves.",
+   "clip_id": 1288,
+   "clip2_id": 134352,
+   "number": {
+    "value": 45,
+    "prefix": "",
+    "suffix": "",
+    "label": "mice recorded",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4"
+  },
+  {
+   "say": "Slowed down, it sounds a lot like birds whistling.",
+   "clip_id": 20800,
+   "clip2_id": 2975,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "inset_id": 65812,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/7c5e11eadbcbae0c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/21bedd2a9e2b3207.mp4",
+   "inset_path": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4"
+  },
+  {
+   "say": "And it's a real song, with repeating phrases, like a young songbird learning.",
+   "clip_id": 134352,
+   "clip2_id": 139658,
+   "items": [
+    {
+     "emoji": "🎵",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.4,
+     "cross": false
+    }
+   ],
+   "punch": "REAL SONG",
+   "punch_delay": 0.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4"
+  },
+  {
+   "say": "It's not as fancy as a canary's song, but it's still a song.",
+   "clip_id": 109705,
+   "clip2_id": 109706,
+   "items": [
+    {
+     "emoji": "🐤",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b209a45bcb513fac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/60307ec2f92b89b8.mp4"
+  },
+  {
+   "say": "So the next time a mouse seems silent, it might be singing a love song you can't hear.",
+   "clip_id": 65809,
+   "clip2_id": 1288,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "LOVE SONG",
+   "punch_delay": 2.8,
+   "punch_y": 0.66,
+   "inset_id": 109705,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4",
+   "inset_path": "/root/.cache/shorts_clips/b209a45bcb513fac.mp4"
+  }
+ ],
+ "credits": [
+  "danydory (Pixabay): https://pixabay.com/videos/id-65812/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139660/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139658/",
+  "Damnwell_Media (Pixabay): https://pixabay.com/videos/id-149469/",
+  "31961079 (Pixabay): https://pixabay.com/videos/id-142815/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-1288/",
+  "rzalmanialmani (Pixabay): https://pixabay.com/videos/id-134352/",
+  "DeanMarston (Pixabay): https://pixabay.com/videos/id-20800/",
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2975/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65812/",
+  "rzalmanialmani (Pixabay): https://pixabay.com/videos/id-134352/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139658/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-109705/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-109706/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-1288/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-109705/"
+ ]
+}

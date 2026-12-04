@@ -1,0 +1,193 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-huskies-have-blue-eyes",
+ "hook": "Why those icy blue eyes?",
+ "title": "Why So Many Huskies Have Icy Blue Eyes #shorts",
+ "description": "A 2018 study of more than 6,000 DNA-tested dogs found a duplicated stretch of DNA on chromosome 18, next to a gene that helps build the eye. One copy is enough to give a Siberian husky blue eyes or one blue and one brown eye.\n\nFollow for what's trending, explained!\n\n#husky #siberianhusky #dogs #animalfacts #shorts",
+ "tags": [
+  "husky",
+  "siberian husky",
+  "husky blue eyes",
+  "why do huskies have blue eyes",
+  "dog genetics",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do so many huskies have icy blue eyes?",
+   "clip_id": 378654,
+   "clip2_id": 45144,
+   "items": [
+    {
+     "emoji": "💙",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/husky378654_eye.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4"
+  },
+  {
+   "say": "There's no blue pigment at all. Blue eyes just have less pigment, and light scatters.",
+   "clip_id": 6851,
+   "clip2_id": 378654,
+   "items": [
+    {
+     "emoji": "🎨",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.4,
+     "cross": true
+    }
+   ],
+   "punch": "NO PIGMENT",
+   "punch_delay": 0.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/10a1e335bf57f4b1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4bf28f77cd7358ce.mp4"
+  },
+  {
+   "say": "In 2018, scientists checked the DNA of more than 6,000 dogs.",
+   "clip_id": 150135,
+   "clip2_id": 248279,
+   "number": {
+    "value": 6000,
+    "prefix": "",
+    "suffix": "+",
+    "label": "dogs tested",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/283db9d601f07648.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a44e9f1e98e1465.mp4"
+  },
+  {
+   "say": "Their owners had sent in cheek swabs to a dog DNA testing company.",
+   "clip_id": 248279,
+   "clip2_id": 248269,
+   "items": [
+    {
+     "emoji": "🧪",
+     "x": 0.2,
+     "y": 0.22,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "inset_id": 6973,
+   "inset_x": 0.8,
+   "inset_y": 0.3,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip2_path": "/root/.cache/shorts_clips/a6484767899cfdae.mp4",
+   "inset_path": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+   "clip_path": "/root/.cache/shorts_clips/5a44e9f1e98e1465.mp4"
+  },
+  {
+   "say": "In huskies they found an extra copied chunk of DNA on chromosome 18.",
+   "clip_id": 218955,
+   "clip2_id": 174944,
+   "number": {
+    "value": 18,
+    "prefix": "",
+    "suffix": "",
+    "label": "chromosome",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/d6ce685d2d7f9978.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c29f8d316949fad.mp4"
+  },
+  {
+   "say": "It sits right next to a gene that helps build the eye.",
+   "clip_id": 27019,
+   "clip2_id": 6973,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "punch": "EYE GENE",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "inset_id": 378654,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/c1d374e66075c69e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+   "inset_path": "/root/.cache/shorts_clips/4bf28f77cd7358ce.mp4"
+  },
+  {
+   "say": "Just one copy can give a husky blue eyes, or one blue and one brown.",
+   "clip_id": 248276,
+   "clip2_id": 45144,
+   "items": [
+    {
+     "emoji": "🔵",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    },
+    {
+     "emoji": "🟤",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.3,
+     "cross": false
+    }
+   ],
+   "punch": "ONE COPY",
+   "punch_delay": 0.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/c02d75da45bbd7db.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4"
+  },
+  {
+   "say": "And that tiny copy and paste error is why so many huskies have icy blue eyes.",
+   "clip_id": 378654,
+   "clip2_id": 248279,
+   "items": [
+    {
+     "emoji": "💙",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "inset_id": 150135,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/husky378654_eye.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a44e9f1e98e1465.mp4",
+   "inset_path": "/root/.cache/shorts_clips/283db9d601f07648.mp4"
+  }
+ ],
+ "credits": []
+}

@@ -1,0 +1,207 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-male-lions-have-manes",
+ "hook": "It's not armor",
+ "title": "Why Male Lions Have Manes (It's Not Armor) #shorts",
+ "description": "Scientists in Tanzania's Serengeti found that a lion's mane doesn't protect its neck in fights. Instead it is a signal: lionesses preferred toy lions with dark manes, rival males avoided them, and dark manes go with high testosterone, even though they make males run hotter.\n\nFollow for what's trending, explained!\n\n#lion #lions #animalfacts #wildlife #shorts",
+ "tags": [
+  "lion",
+  "lion mane",
+  "why do lions have manes",
+  "male lion",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does a male lion grow that huge mane?",
+   "clip_id": 264353,
+   "clip2_id": 264360,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/802c39330373f0e0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f0042a54d139ee2e.mp4"
+  },
+  {
+   "say": "Not for protection. Neck wounds were no more common than anywhere else.",
+   "clip_id": 111414,
+   "clip2_id": 180368,
+   "items": [
+    {
+     "emoji": "🛡️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": true
+    }
+   ],
+   "punch": "NOT ARMOR",
+   "punch_delay": 0.5,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/084229d4f844a892.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c99c2513825ea7b1.mp4"
+  },
+  {
+   "say": "So scientists in the Serengeti built life-sized toy lions with different manes.",
+   "clip_id": 264364,
+   "clip2_id": 264358,
+   "items": [
+    {
+     "emoji": "🧸",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5af976e41b6d1368.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c7c6f25facdd66b.mp4"
+  },
+  {
+   "say": "The lionesses found the dark-maned dummies much more attractive.",
+   "clip_id": 162629,
+   "clip2_id": 119066,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.4,
+     "cross": false
+    }
+   ],
+   "punch": "DARK",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 264360,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/0aaa65e1999eeb41.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df3c1d2f122810c0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f0042a54d139ee2e.mp4"
+  },
+  {
+   "say": "Rival males did the opposite. They avoided the dark, long manes.",
+   "clip_id": 263732,
+   "clip2_id": 264358,
+   "punch": "BACK OFF",
+   "punch_delay": 1.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/c4419af4ef012135.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c7c6f25facdd66b.mp4"
+  },
+  {
+   "say": "A dark mane signals high testosterone and a male that has recovered from injury.",
+   "clip_id": 167882,
+   "clip2_id": 99890,
+   "items": [
+    {
+     "emoji": "💪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "TESTOSTERONE",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/96e8fa0b841ab1e0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a99c92103d8555f.mp4"
+  },
+  {
+   "say": "But it comes at a cost. Infrared cameras showed maned males run hotter.",
+   "clip_id": 132932,
+   "clip2_id": 114914,
+   "items": [
+    {
+     "emoji": "🌡️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "HOTTER",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "inset_id": 264353,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/9134c741cb6dff41.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/03b99c25544ade22.mp4",
+   "inset_path": "/root/.cache/shorts_clips/802c39330373f0e0.mp4"
+  },
+  {
+   "say": "So it's not armor. It's a billboard, and that's why a male lion grows that huge mane.",
+   "clip_id": 264360,
+   "clip2_id": 180368,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "inset_id": 126680,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/f0042a54d139ee2e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c99c2513825ea7b1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/dbbfcee80732ec5d.mp4"
+  }
+ ],
+ "credits": [
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264353/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264360/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-111414/",
+  "u_89356hwkpw (Pixabay): https://pixabay.com/videos/id-180368/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264364/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264358/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-162629/",
+  "ivan1a (Pixabay): https://pixabay.com/videos/id-119066/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264360/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-263732/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264358/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-167882/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-99890/",
+  "u_zwlh4zbli2 (Pixabay): https://pixabay.com/videos/id-132932/",
+  "ahrordzon (Pixabay): https://pixabay.com/videos/id-114914/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264353/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264360/",
+  "u_89356hwkpw (Pixabay): https://pixabay.com/videos/id-180368/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-126680/"
+ ]
+}
