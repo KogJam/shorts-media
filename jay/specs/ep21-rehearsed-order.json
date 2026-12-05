@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep21-rehearsed-order",
+ "title": "Rehearsing Your Order 40 Times Then Forgetting Everything",
+ "hook": "POV: you rehearsed your order 40 times",
+ "engine": "gemini",
+ "music_seed": 53,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You've rehearsed your order forty times. Oat latte. Smile. Easy.",
+   "img": "out/jay/ep21/o1_queue.png",
+   "key": "forty",
+   "move": "push"
+  },
+  {
+   "say": "Then the barista smiles: hi, what can I get you?",
+   "img": "out/jay/ep21/o2_barista_hi.png",
+   "key": "hi",
+   "move": "push"
+  },
+  {
+   "say": "And your brain just… deletes itself. Blue screen.",
+   "img": "out/jay/ep21/o3_blank.png",
+   "key": "deletes",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, you had one fucking job.",
+   "img": "out/jay/ep21/o4_theo_queue.png",
+   "key": "job",
+   "move": "push",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "Oat, soy or regular milk? You say: yes.",
+   "img": "out/jay/ep21/o5_sweat.png",
+   "key": "yes",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then she asks your name. And you hesitate. On your own damn name.",
+   "img": "out/jay/ep21/o5_sweat.png",
+   "key": "name",
+   "move": "push"
+  },
+  {
+   "say": "So you panic and say: Theo.",
+   "img": "out/jay/ep21/o3_blank.png",
+   "key": "Theo",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Two minutes later: large yes for Theo!",
+   "img": "out/jay/ep21/o6_barista_call.png",
+   "key": "Theo",
+   "move": "push"
+  },
+  {
+   "say": "Theo takes it. Drinks it. Winks at you, the clown.",
+   "img": "out/jay/ep21/o7_theo_sip.png",
+   "key": "Winks",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you get back in line. And start rehearsing again.",
+   "img": "out/jay/ep21/o1_queue.png",
+   "key": "again",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

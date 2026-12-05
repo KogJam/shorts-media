@@ -1,0 +1,96 @@
+{
+ "id": "jay-ep22-phone-face",
+ "title": "Dropping Your Phone On Your Face At 2 AM",
+ "hook": "POV: your phone drops on your face",
+ "engine": "gemini",
+ "music_seed": 59,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "It's two AM. You're scrolling in bed. Phone straight above your face.",
+   "img": "jay/lib/jay_bed_scroll_night_2am.png",
+   "key": "above",
+   "move": "push"
+  },
+  {
+   "say": "Your arms are shaking. You know the risk. You scroll anyway.",
+   "img": "out/jay/ep22/p1_arms_shake.png",
+   "key": "risk",
+   "move": "push"
+  },
+  {
+   "say": "Then your grip slips.",
+   "img": "jay/lib/jay_bed_phone_slip.png",
+   "key": "slips",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Corner first. Right on the nose.",
+   "img": "out/jay/ep22/p2_phone_nose.png",
+   "key": "nose",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "That's not pain. That's a fucking lesson.",
+   "img": "out/jay/ep22/p2_phone_nose.png",
+   "key": "lesson",
+   "move": "push"
+  },
+  {
+   "say": "So you roll onto your side. Smart. Safe. Genius.",
+   "img": "out/jay/ep22/p3_side.png",
+   "key": "Genius",
+   "move": "pan_r"
+  },
+  {
+   "say": "It tips over. Straight into your eye. Shit.",
+   "img": "out/jay/ep22/p4_eye.png",
+   "key": "eye",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next morning: bro, who punched you?",
+   "img": "out/jay/ep22/p5_theo_bruise.png",
+   "key": "punched",
+   "move": "push",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "You say: my phone. Twice. He laughs for an hour.",
+   "img": "jay/lib/theo_floor_laugh.png",
+   "key": "Twice",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "That night you swear: no phone in bed. Ever.",
+   "img": "jay/lib/jay_bed_ceiling.png",
+   "key": "Ever",
+   "move": "push"
+  },
+  {
+   "say": "It's two AM. You're scrolling in bed.",
+   "img": "jay/lib/jay_bed_scroll_night_2am.png",
+   "key": "scrolling",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
