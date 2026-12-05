@@ -1,0 +1,187 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-hamsters-stuff-their-cheeks",
+ "hook": "Why hamsters stuff their cheeks",
+ "title": "Why Hamsters Stuff Their Cheeks (They Reach the Shoulders) #shorts",
+ "description": "A hamster's cheek pouches stretch all the way back to its shoulders and can make its head double or even triple in size. No saliva goes in, so the food stays dry for the trip back to the burrow.\n\nFollow for what's trending, explained!\n\n#hamster #hamsters #animalfacts #cuteanimals #shorts",
+ "tags": [
+  "hamster",
+  "hamster cheeks",
+  "hamster cheek pouches",
+  "why do hamsters stuff their cheeks",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do hamsters stuff their cheeks like that?",
+   "clip_id": 341608,
+   "clip2_id": 136965,
+   "items": [
+    {
+     "emoji": "🐹",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2464d10a822de5ab.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d59d7f1c96f8a5e6.mp4"
+  },
+  {
+   "say": "Those pouches stretch all the way back to their shoulders.",
+   "clip_id": 32117,
+   "clip2_id": 115804,
+   "punch": "SHOULDERS",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/6349ba9fd6c5472a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f5a157ff2e879c95.mp4"
+  },
+  {
+   "say": "When they're full, a hamster's head can look double or even triple its size.",
+   "clip_id": 136965,
+   "clip2_id": 341608,
+   "items": [
+    {
+     "emoji": "🎈",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "TRIPLE",
+   "punch_delay": 2.2,
+   "punch_y": 0.66,
+   "inset_id": 215069,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/d59d7f1c96f8a5e6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2464d10a822de5ab.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c2e38e0f18dbb7f9.mp4"
+  },
+  {
+   "say": "And no saliva goes in there, so the food stays nice and dry.",
+   "clip_id": 321923,
+   "clip2_id": 32117,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": true
+    }
+   ],
+   "punch": "DRY",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/90f38740a07bccdd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6349ba9fd6c5472a.mp4"
+  },
+  {
+   "say": "Like chipmunks, wild hamsters haul it home to underground pantries.",
+   "clip_id": 216792,
+   "clip2_id": 305821,
+   "items": [
+    {
+     "emoji": "🌰",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 136965,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/30d0fa2451521797.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3259e3e75a58bf44.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d59d7f1c96f8a5e6.mp4"
+  },
+  {
+   "say": "A chipmunk's pouches only reach about the size of its head. Hamsters beat that.",
+   "clip_id": 215069,
+   "clip2_id": 358441,
+   "items": [
+    {
+     "emoji": "🐿️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BIGGER",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/c2e38e0f18dbb7f9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9d9b38b1a8262bab.mp4"
+  },
+  {
+   "say": "Some mother hamsters even hide their babies in their pouches to escape danger.",
+   "clip_id": 115804,
+   "clip2_id": 321923,
+   "items": [
+    {
+     "emoji": "👶",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "BABIES",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/f5a157ff2e879c95.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/90f38740a07bccdd.mp4"
+  },
+  {
+   "say": "A backpack in their face. That's why hamsters stuff their cheeks like that.",
+   "clip_id": 32117,
+   "clip2_id": 341608,
+   "items": [
+    {
+     "emoji": "🎒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 341608,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/6349ba9fd6c5472a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2464d10a822de5ab.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2464d10a822de5ab.mp4"
+  }
+ ],
+ "credits": []
+}

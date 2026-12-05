@@ -1,0 +1,180 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-water-rolls-off-a-duck",
+ "hook": "Why ducks never get soaked",
+ "title": "Why Water Rolls Off a Duck's Back (It's Not Just Oil) #shorts",
+ "description": "Duck feathers are packed with tiny branches whose hooks lock together like Velcro, and oil from a gland above the tail seals them. Together they trap a layer of air that keeps the duck warm and helps it float.\n\nFollow for what's trending, explained!\n\n#duck #ducks #animalfacts #birds #shorts",
+ "tags": [
+  "duck",
+  "ducks",
+  "why don't ducks get wet",
+  "water off a duck's back",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does water roll right off a duck?",
+   "clip_id": 83511,
+   "clip2_id": 17870,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/dd349c6e391a3e4c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cbea2c7adfcdd475.mp4"
+  },
+  {
+   "say": "Most people say it's the oil. That's only half the story.",
+   "clip_id": 297988,
+   "clip2_id": 165728,
+   "items": [
+    {
+     "emoji": "🛢️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "HALF",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/6914d5e3ef5f37f2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3f6b2c49bcbe4671.mp4"
+  },
+  {
+   "say": "Water birds have denser feathers than land birds, packed with more tiny branches called barbules.",
+   "clip_id": 175882,
+   "clip2_id": 203737,
+   "items": [
+    {
+     "emoji": "🪶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 242248,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/2912c64f75a3ca98.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dabf588882b5ec2a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/bdbb3d18ffc3fa67.mp4"
+  },
+  {
+   "say": "Tiny hooks on those branches lock together like Velcro, forming a tight shield.",
+   "clip_id": 242248,
+   "clip2_id": 217302,
+   "punch": "VELCRO",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/bdbb3d18ffc3fa67.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/104090c73b2d79af.mp4"
+  },
+  {
+   "say": "Then a gland above the tail makes oil. The duck rubs its bill there and spreads it everywhere.",
+   "clip_id": 165728,
+   "clip2_id": 219124,
+   "items": [
+    {
+     "emoji": "🧴",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "punch": "OIL GLAND",
+   "punch_delay": 1.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/3f6b2c49bcbe4671.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/24b35df3c5c7e259.mp4"
+  },
+  {
+   "say": "Together, they trap a layer of air that keeps the duck warm and helps it float.",
+   "clip_id": 189058,
+   "clip2_id": 5320,
+   "items": [
+    {
+     "emoji": "🫧",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.4,
+     "cross": false
+    }
+   ],
+   "punch": "AIR",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 82876,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/ec39c823bf41e3ba.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dd42534922f2f7c1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/df422a135f29d617.mp4"
+  },
+  {
+   "say": "That's why some birds spend up to a quarter of their waking hours preening.",
+   "clip_id": 82876,
+   "clip2_id": 219831,
+   "number": {
+    "value": 25,
+    "prefix": "",
+    "suffix": "%",
+    "label": "of waking hours preening",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/df422a135f29d617.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/370aec898d248d39.mp4"
+  },
+  {
+   "say": "Velcro plus oil. And that's why water rolls right off a duck.",
+   "clip_id": 122306,
+   "clip2_id": 268685,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 83511,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/56430a4318286e88.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/acfb0c56faf24082.mp4",
+   "inset_path": "/root/.cache/shorts_clips/dd349c6e391a3e4c.mp4"
+  }
+ ],
+ "credits": []
+}
