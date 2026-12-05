@@ -3,16 +3,22 @@
 Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on Metricool brand **blogId 7781434**
 (label may still read "CrackBuddy"), timezone Europe/Berlin. One new English episode per day.
 
-> **BOOST PHASE 2026-11-29 … 2026-12-12 (inclusive): TWO episodes per run/day** (same format, two different topics)
-> to get the new channel through the 20–50-Shorts ramp faster. Slots per day: **episode 1 → YouTube 17:13 /
-> Instagram 17:43**, **episode 2 → YouTube 21:13 / Instagram 21:43**. Fill the first day where a slot is still free.
-> From 2026-12-13 on: back to one episode per day (21:13 / 21:43).
+> **YouTube = ONE episode per day (changed 2026-12-05).** YouTube Shorts got 0–11 views and only 11 % from the Shorts
+> feed while the same videos get 110–1,500 views on Instagram – 2 uploads/day on a new channel looks like mass
+> production. So:
+> - **Boost phase 2026-11-29 … 2026-12-12 (inclusive): still TWO episodes per run, but only for Instagram.**
+>   Episode A (the one with the stronger, more instantly embarrassing cold open) → **YouTube 21:13 + Instagram 21:43**.
+>   Episode B → **Instagram only, 17:43** (no YouTube post; use the raw GitHub URL from publish.py as media).
+> - From 2026-12-13 on: one episode per day (YouTube 21:13 / Instagram 21:43).
+> - Fill the first day where the slots are still free; never more than one jay YouTube post per day.
 
 ## Format (what works – keep it)
 - POV story in the 2nd person ("You…"), told by a dry deadpan narrator, **25–35 s, 10–14 short lines** (changed
   2026-11-28: 50-s videos were watched only 6–18 s on average and 30–65 % swiped away in the first 3 s).
 - **Hook first:** line 1 is already the funniest/most embarrassing moment or a tension question (cold open), never slow
-  setup. Spec field `"hook"`: ≤ 8 words, e.g. "POV: you said 'you too' to the waiter" – story.py shows it as a white
+  setup. **The punchline/embarrassing moment must be visible and spoken within the first 1.5 s** – no "So you…",
+  no scene-setting, no name intro. Best IG skip rates (~30 %) came from instantly awkward openers ("you too" to the
+  waiter, pushing a "pull" door); setup-first openers were skipped by 50–65 %. Spec field `"hook"`: ≤ 8 words, e.g. "POV: you said 'you too' to the waiter" – story.py shows it as a white
   banner at the top for the whole video (optional `"hook_secs"` to hide it earlier).
 - **Funny and tense the whole time:** a joke, roast or escalation every ~4–5 s, new image or camera move every
   2–3 s, no filler lines. Build it like a mini thriller: things get worse and worse → twist → loop.
@@ -52,7 +58,7 @@ Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on
 6. Publish: `VIDEOS_BRANCH=videos-jay python3 publish.py out/jay/<id1>.mp4 [out/jay/<id2>.mp4]` – pass ALL of the run's videos in ONE call (each call force-replaces the branch, so a second call deletes the first video). raw URL may 404 for ~1 min after the push.
 7. Schedule (Metricool, blogId 7781434): first `getScheduledPosts` for today … +3 days. Slot = **21:13** YouTube,
    **21:43** Instagram on the first day (today, else the next days) where no jay post exists yet; if today's 21:13 is
-   past, use the next day. Never more than one episode per slot (boost phase: 2 slots/day, see top; otherwise 1/day).
+   past, use the next day. Never more than one episode per slot and never more than ONE jay YouTube post per day (see top).
    - YouTube: providers [{"network":"youtube"}], youtubeData {title ≤ 70 chars with 💀 and " #shorts", type "short",
      privacy "public", tags [...,"jay vs life","shorts"], category "COMEDY", madeForKids false, isAiGeneratedContent true},
      text = 1–2 lines + "It's not just you." + 4–5 hashtags incl. #relatable #shorts, firstCommentText = an easy question
@@ -60,6 +66,7 @@ Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on
    - Instagram: separate post, providers [{"network":"instagram"}], same media URL (use the static.metricool.com URL
      returned by the YouTube post), instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}, lowercase
      caption + "it's not just you." + 5–6 hashtags ending with #reels, same firstCommentText.
+   - Instagram-only episode (boost phase episode B): same Instagram settings, media = the raw GitHub URL.
    - Never TikTok. Confirm both come back PENDING.
 8. Append to `jay/history.json` `{date, id, title, topic, yt_slot, ig_slot}`, commit spec + history + new lib images
    (never out/, never keys), push main.
