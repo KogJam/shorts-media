@@ -1,0 +1,85 @@
+{
+ "id": "jay-ep23-trip",
+ "title": "Tripping On Flat Ground Then Pretending To Jog",
+ "hook": "POV: you tripped on flat ground",
+ "engine": "gemini",
+ "music_seed": 61,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You trip. On flat ground. In front of everyone.",
+   "img": "out/jay/ep23/t1_trip.png",
+   "key": "trip",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you start jogging. Like that was the plan.",
+   "img": "out/jay/ep23/t3_jog.png",
+   "key": "jogging",
+   "move": "pan_r"
+  },
+  {
+   "say": "Then you glare at the sidewalk like it owes you money.",
+   "img": "out/jay/ep23/t2_glare.png",
+   "key": "money",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "A pigeon shakes its head.",
+   "img": "jay/lib/pigeon_judging_jay.png",
+   "key": "pigeon",
+   "move": "push"
+  },
+  {
+   "say": "Bro, you tripped on air and did fucking cardio.",
+   "img": "out/jay/ep23/t5_theo_yell.png",
+   "key": "cardio",
+   "move": "shake",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "He filmed it. Mia comments: graceful, dumbass.",
+   "img": "jay/lib/jay_street_phone_red.png",
+   "key": "dumbass",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You keep jogging. Three blocks. Lungs on fire.",
+   "img": "out/jay/ep23/t4_exhausted.png",
+   "key": "three",
+   "move": "push"
+  },
+  {
+   "say": "Then Theo yells: the café is the other way.",
+   "img": "jay/lib/theo_brickwall_laugh.png",
+   "key": "other",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.3
+  },
+  {
+   "say": "You turn around. And trip.",
+   "img": "out/jay/ep23/t1_trip.png",
+   "key": "trip",
+   "move": "shake",
+   "sfx": "impact",
+   "gap": 0.35
+  }
+ ]
+}

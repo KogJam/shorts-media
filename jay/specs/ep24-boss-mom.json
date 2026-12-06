@@ -1,0 +1,84 @@
+{
+ "id": "jay-ep24-boss-mom",
+ "title": "Accidentally Calling Your Boss Mom In A Meeting",
+ "hook": "POV: you called your boss 'mom'",
+ "engine": "gemini",
+ "music_seed": 67,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just called your boss mom. Out loud. In a meeting.",
+   "img": "out/jay/ep24/m1_frozen.png",
+   "key": "mom",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Dead silence. Someone's coffee stops mid-air.",
+   "img": "out/jay/ep24/m2_stare.png",
+   "key": "silence",
+   "move": "pan_r"
+  },
+  {
+   "say": "Your boss is a fifty-year-old man with a mustache.",
+   "img": "out/jay/ep24/m3_boss.png",
+   "key": "mustache",
+   "move": "push"
+  },
+  {
+   "say": "So you commit: thanks, mom. Love you.",
+   "img": "out/jay/ep24/m4_heart.png",
+   "key": "love",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Why would you double down, you absolute clown?",
+   "img": "out/jay/ep24/m7_sink.png",
+   "key": "clown",
+   "move": "push"
+  },
+  {
+   "say": "Theo from accounting is crying under the table.",
+   "img": "out/jay/ep24/m5_theo_table.png",
+   "key": "crying",
+   "move": "pan_l"
+  },
+  {
+   "say": "I'm adding mom to your fucking email signature.",
+   "img": "out/jay/ep24/m5_theo_table.png",
+   "key": "signature",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then your boss says: eat your vegetables.",
+   "img": "out/jay/ep24/m6_boss_point.png",
+   "key": "vegetables",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.3
+  },
+  {
+   "say": "Next morning. Same meeting. You raise your hand: um, mom?",
+   "img": "out/jay/ep24/m1_frozen.png",
+   "key": "mom",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.35
+  }
+ ]
+}
