@@ -130,5 +130,27 @@
   "duration_min": 9.75,
   "metricool_id": 450960938,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-06",
+  "id": "long-2026-12-06-sleep",
+  "title": "Why Cats Sleep 15 Hours a Day (+9 Stranger Animal Facts)",
+  "spec": "long/specs/2026-12-06-sleep.json",
+  "chapters": [
+   "trend-why-male-mice-sing-love-songs",
+   "trend-why-water-rolls-off-a-duck",
+   "trend-why-dogs-kick-after-pooping",
+   "trend-why-lion-roar-so-loud",
+   "trend-why-hamsters-stuff-their-cheeks",
+   "trend-how-mice-squeeze-through-tiny-holes",
+   "trend-why-male-lions-have-manes",
+   "trend-why-octopuses-squirt-ink",
+   "trend-why-kangaroos-born-jellybean",
+   "trend-why-cats-sleep-15-hours"
+  ],
+  "slot": "2026-12-06T18:07 Europe/Berlin",
+  "duration_min": 9.51,
+  "metricool_id": 456365733,
+  "thumbnail": true
  }
 ]

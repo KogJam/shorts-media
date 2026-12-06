@@ -1,0 +1,547 @@
+{
+ "id": "long-2026-12-06-sleep",
+ "title": "Why Cats Sleep 15 Hours a Day (+9 Stranger Animal Facts)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "15 HOURS OF SLEEP?",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "This baby is born smaller than a jellybean. Blind and hairless, it climbs to its mother's pouch all by itself.",
+   "q": "kangaroo",
+   "q2": "kangaroo joey",
+   "clip": "/root/.cache/shorts_clips/624003db0066a9b2.mp4",
+   "clip_id": 181314,
+   "clip2": "/root/.cache/shorts_clips/06b24557dc9b4833.mp4",
+   "clip2_id": 267194
+  },
+  {
+   "say": "A roar you can hear five miles away. An octopus that leaves a fake copy of itself behind.",
+   "q": "lion roaring",
+   "q2": "octopus",
+   "clip": "/root/.cache/shorts_clips/a9cd0033557bee9a.mp4",
+   "clip_id": 249454,
+   "clip2": "/root/.cache/shorts_clips/d45853093d0e4b13.mp4",
+   "clip2_id": 319398
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is probably asleep in your home right now. Stay for it.",
+   "q": "cat sleeping",
+   "q2": "sleeping cat",
+   "clip": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip_id": 35693,
+   "clip2": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+   "clip2_id": 39009
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Mice sing love songs",
+   "scenes": [
+    {
+     "say": "Male mice sing love songs. And you have never heard one, because the notes are far too high for human ears.",
+     "q": "mouse",
+     "q2": "mouse close up",
+     "clip": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+     "clip_id": 139660,
+     "clip2": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4",
+     "clip2_id": 65809
+    },
+    {
+     "say": "It starts with a smell. When a male picks up the scent of a female, he begins to sing, in ultrasound.",
+     "q": "mouse sniffing",
+     "q2": "mice",
+     "clip": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4",
+     "clip_id": 139658
+    },
+    {
+     "say": "In 2005, scientists at Washington University recorded 45 male mice. Then they dropped the recordings by several octaves, so people could finally listen.",
+     "q": "sound wave",
+     "q2": "microphone",
+     "clip": "/root/.cache/shorts_clips/37c9b6a128544a7d.mp4",
+     "clip_id": 149469,
+     "clip2": "/root/.cache/shorts_clips/b6b92d8c8ab22a14.mp4",
+     "clip2_id": 139442
+    },
+    {
+     "say": "Slowed down, it sounds a lot like birds whistling. And it is a real song, with repeating phrases, a bit like a young songbird practicing.",
+     "q": "songbird singing",
+     "q2": "bird singing",
+     "clip": "/root/.cache/shorts_clips/7c5e11eadbcbae0c.mp4",
+     "clip_id": 20800,
+     "clip2": "/root/.cache/shorts_clips/21bedd2a9e2b3207.mp4",
+     "clip2_id": 2975
+    },
+    {
+     "say": "It is not as fancy as a canary. But it is still a song. So the next time a mouse seems silent, it might be singing.",
+     "q": "mouse grass",
+     "q2": "field mouse",
+     "clip": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4",
+     "clip_id": 65812
+    }
+   ]
+  },
+  {
+   "title": "Water rolls off a duck",
+   "scenes": [
+    {
+     "say": "Why does water roll right off a duck? Most people say it is the oil. But that is only half the story.",
+     "q": "duck water",
+     "q2": "duck swimming",
+     "clip": "/root/.cache/shorts_clips/dd42534922f2f7c1.mp4",
+     "clip_id": 5320,
+     "clip2": "/root/.cache/shorts_clips/2912c64f75a3ca98.mp4",
+     "clip2_id": 175882
+    },
+    {
+     "say": "Water birds have denser feathers than land birds, packed with more tiny branches called barbules.",
+     "q": "duck feathers",
+     "q2": "feather close up",
+     "clip": "/root/.cache/shorts_clips/c36f322dab7c1789.mp4",
+     "clip_id": 265501,
+     "clip2": "/root/.cache/shorts_clips/370aec898d248d39.mp4",
+     "clip2_id": 219831
+    },
+    {
+     "say": "Tiny hooks on those branches lock together like Velcro. Together they form a tight shield against the water.",
+     "q": "feather macro",
+     "q2": "duck",
+     "clip": "/root/.cache/shorts_clips/c90de3aeabdc45f4.mp4",
+     "clip_id": 109180,
+     "clip2": "/root/.cache/shorts_clips/692c2fa5390f6d01.mp4",
+     "clip2_id": 135403
+    },
+    {
+     "say": "Then comes the oil. A gland just above the tail makes it. The duck rubs its bill there, and spreads the oil over every feather.",
+     "q": "duck preening",
+     "q2": "duck cleaning",
+     "clip": "/root/.cache/shorts_clips/a8eedcbfbe8ba457.mp4",
+     "clip_id": 129142,
+     "clip2": "/root/.cache/shorts_clips/6914d5e3ef5f37f2.mp4",
+     "clip2_id": 297988
+    },
+    {
+     "say": "Cormorants skip part of this trick. Their feathers soak up water, which helps them dive. That is why they stand with wings spread, drying in the sun.",
+     "q": "cormorant wings",
+     "q2": "cormorant",
+     "clip": "/root/.cache/shorts_clips/971f8284c0ae443f.mp4",
+     "clip_id": 198358,
+     "clip2": "/root/.cache/shorts_clips/efff255dd98ad79b.mp4",
+     "clip2_id": 49229
+    },
+    {
+     "say": "Velcro plus oil traps a layer of air that keeps a duck warm and floating. But the next animal leaves a message with its feet.",
+     "q": "ducks pond",
+     "q2": "duck floating",
+     "clip": "/root/.cache/shorts_clips/dabf588882b5ec2a.mp4",
+     "clip_id": 203737,
+     "clip2": "/root/.cache/shorts_clips/acfb0c56faf24082.mp4",
+     "clip2_id": 268685
+    }
+   ]
+  },
+  {
+   "title": "Dogs kick after pooping",
+   "scenes": [
+    {
+     "say": "Why does your dog kick the grass after it poops? It is not trying to bury it. It is leaving a message.",
+     "q": "dog grass",
+     "q2": "dog running grass",
+     "clip": "/root/.cache/shorts_clips/d1dd2225efe22630.mp4",
+     "clip_id": 45934,
+     "clip2": "/root/.cache/shorts_clips/50e6d513411c9474.mp4",
+     "clip2_id": 4727
+    },
+    {
+     "say": "Dogs have glands between the pads of their paws. In fact, the paw pads are one of the very few places where a dog can sweat at all.",
+     "q": "dog paw",
+     "q2": "dog paws",
+     "clip": "/root/.cache/shorts_clips/4ec92cbd34490ced.mp4",
+     "clip_id": 84757
+    },
+    {
+     "say": "Each kick rubs the dog's personal scent into the ground. A 2020 study found that dogs can tell one dog's paw scent from another's.",
+     "q": "dog sniffing",
+     "q2": "dog nose",
+     "clip": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4",
+     "clip_id": 5631
+    },
+    {
+     "say": "The torn up grass adds a sign you can see, too. Two messages in one. A smell, and a mark that says, I was here.",
+     "q": "dog park",
+     "q2": "dog walking",
+     "clip": "/root/.cache/shorts_clips/0206c99c632c1215.mp4",
+     "clip_id": 357483,
+     "clip2": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip2_id": 77623
+    },
+    {
+     "say": "Wolves scratch the ground in the same way to mark their territory. So it is not a mess. It is a signature.",
+     "q": "wolf",
+     "q2": "wolf walking",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+     "clip2_id": 103275
+    }
+   ]
+  },
+  {
+   "title": "A lion's roar travels 5 miles",
+   "scenes": [
+    {
+     "say": "A lion's roar can be heard about five miles away. Up close, it hits around 114 decibels, about 25 times louder than a lawn mower.",
+     "q": "lion roaring",
+     "q2": "lion roar",
+     "clip": "/root/.cache/shorts_clips/5a99c92103d8555f.mp4",
+     "clip_id": 99890,
+     "clip2": "/root/.cache/shorts_clips/f4a997f52ae983dc.mp4",
+     "clip2_id": 254139
+    },
+    {
+     "say": "The secret is the shape of its vocal folds. In most animals, these folds are thin, like triangles.",
+     "q": "lion face",
+     "q2": "lion close up",
+     "clip": "/root/.cache/shorts_clips/2d1c5eca3cd2e7f3.mp4",
+     "clip_id": 94169,
+     "clip2": "/root/.cache/shorts_clips/96e8fa0b841ab1e0.mp4",
+     "clip2_id": 167882
+    },
+    {
+     "say": "In lions and tigers they are flat and square, with a thick pad of fat. That shape vibrates easily, so a huge roar needs less air from the lungs.",
+     "q": "tiger roaring",
+     "q2": "tiger",
+     "clip": "/root/.cache/shorts_clips/aa50aef8d973366c.mp4",
+     "clip_id": 143892,
+     "clip2": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4",
+     "clip2_id": 145320
+    },
+    {
+     "say": "Only a few big cats can truly roar. Lions, tigers, jaguars and leopards. The snow leopard cannot. And the cheetah does not roar at all. It purrs, like a house cat.",
+     "q": "cheetah",
+     "q2": "snow leopard",
+     "clip": "/root/.cache/shorts_clips/b06fd51607d3bb47.mp4",
+     "clip_id": 202278,
+     "clip2": "/root/.cache/shorts_clips/733e395acb85e181.mp4",
+     "clip2_id": 119527
+    },
+    {
+     "say": "Lions roar to say, this is my territory, and to find their pride. Males and females both roar. And that roar comes back later in this countdown.",
+     "q": "lion pride",
+     "q2": "lioness",
+     "clip": "/root/.cache/shorts_clips/f409cf71bbf16377.mp4",
+     "clip_id": 6970
+    }
+   ]
+  },
+  {
+   "title": "Hamsters stuff their cheeks",
+   "scenes": [
+    {
+     "say": "Why do hamsters stuff their cheeks like that? Because those pouches stretch all the way back to their shoulders.",
+     "q": "hamster",
+     "q2": "hamster eating",
+     "clip": "/root/.cache/shorts_clips/6349ba9fd6c5472a.mp4",
+     "clip_id": 32117
+    },
+    {
+     "say": "When they are full, a hamster's head can look double, or even triple its size. And no saliva goes in there, so the food stays nice and dry.",
+     "q": "hamster cheeks",
+     "q2": "hamster food",
+     "clip": "/root/.cache/shorts_clips/41541fb94258b59d.mp4",
+     "clip_id": 388254
+    },
+    {
+     "say": "Even the name tells the story. Hamster comes from an old German word, hamstern, which means to hoard.",
+     "q": "hamster seeds",
+     "q2": "golden hamster",
+     "clip": "/root/.cache/shorts_clips/d59d7f1c96f8a5e6.mp4",
+     "clip_id": 136965
+    },
+    {
+     "say": "Like chipmunks, wild hamsters haul their food home to underground pantries. But a chipmunk's pouches only reach about the size of its head. Hamsters beat that.",
+     "q": "chipmunk",
+     "q2": "chipmunk eating",
+     "clip": "/root/.cache/shorts_clips/9d9b38b1a8262bab.mp4",
+     "clip_id": 358441,
+     "clip2": "/root/.cache/shorts_clips/7f778083ab6287da.mp4",
+     "clip2_id": 153698
+    },
+    {
+     "say": "Some mother hamsters even hide their babies in their pouches to escape danger. A backpack in their face. And the next animal has its own impossible escape trick.",
+     "q": "hamster cute",
+     "q2": "hamster running",
+     "clip": "/root/.cache/shorts_clips/f5a157ff2e879c95.mp4",
+     "clip_id": 115804,
+     "clip2": "/root/.cache/shorts_clips/2464d10a822de5ab.mp4",
+     "clip2_id": 341608
+    }
+   ]
+  },
+  {
+   "title": "Mice squeeze through tiny holes",
+   "scenes": [
+    {
+     "say": "An adult mouse can squeeze through a gap of just 6 millimeters. That is about the width of a pencil.",
+     "q": "mouse",
+     "q2": "mouse running",
+     "clip": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4",
+     "clip_id": 134352
+    },
+    {
+     "say": "The trick is its skull. The head is the widest hard part of a mouse's body. If the head fits, the rest can usually squeeze through after it.",
+     "q": "mouse hole",
+     "q2": "mouse head",
+     "clip": "/root/.cache/shorts_clips/b6b92d8c8ab22a14.mp4",
+     "clip_id": 139442
+    },
+    {
+     "say": "Its whiskers work like a measuring tape, feeling whether a gap is wide enough before the mouse even tries.",
+     "q": "mouse whiskers",
+     "q2": "mouse close up",
+     "clip": "/root/.cache/shorts_clips/c37da7aeaadbc1fe.mp4",
+     "clip_id": 1288
+    },
+    {
+     "say": "Its ribs and spine are super flexible, so the body flattens and stretches to follow the head.",
+     "q": "mouse climbing",
+     "q2": "mice",
+     "clip": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4",
+     "clip_id": 139658
+    },
+    {
+     "say": "And if a hole is still too small, a mouse can try to make it bigger. Its front teeth never stop growing, so it keeps gnawing to wear them down.",
+     "q": "mouse eating",
+     "q2": "mouse gnawing",
+     "clip": "/root/.cache/shorts_clips/3229f989fbcf5f16.mp4",
+     "clip_id": 6281
+    }
+   ]
+  },
+  {
+   "title": "Why male lions have manes",
+   "scenes": [
+    {
+     "say": "Remember the roaring lion? Here is his other secret. Why does a male lion grow that huge mane? Not for protection.",
+     "q": "lion mane",
+     "q2": "male lion",
+     "clip": "/root/.cache/shorts_clips/c99c2513825ea7b1.mp4",
+     "clip_id": 180368,
+     "clip2": "/root/.cache/shorts_clips/c351cd6d6afd0ee5.mp4",
+     "clip2_id": 180025
+    },
+    {
+     "say": "Neck wounds were no more common than wounds anywhere else. So scientists in the Serengeti built life sized toy lions, with different manes.",
+     "q": "lion savanna",
+     "q2": "lion walking",
+     "clip": "/root/.cache/shorts_clips/58dddb8a002f553c.mp4",
+     "clip_id": 9579,
+     "clip2": "/root/.cache/shorts_clips/7869b6f01605fdf4.mp4",
+     "clip2_id": 323312
+    },
+    {
+     "say": "The lionesses found the dark maned dummies far more attractive. Rival males did the opposite. They avoided the dark, long manes.",
+     "q": "lioness",
+     "q2": "lions",
+     "clip": "/root/.cache/shorts_clips/df3c1d2f122810c0.mp4",
+     "clip_id": 119066,
+     "clip2": "/root/.cache/shorts_clips/0aaa65e1999eeb41.mp4",
+     "clip2_id": 162629
+    },
+    {
+     "say": "A dark mane signals a strong, healthy male. But it comes at a cost. Infrared cameras showed that maned males run hotter.",
+     "q": "lion resting",
+     "q2": "lion sun",
+     "clip": "/root/.cache/shorts_clips/a3a90180fab6bda2.mp4",
+     "clip_id": 94831,
+     "clip2": "/root/.cache/shorts_clips/e6689818741977a5.mp4",
+     "clip2_id": 303922
+    },
+    {
+     "say": "That may be why, in the hot Tsavo region of Kenya, many male lions have short manes, or almost none at all. So the mane is not armor. It is a billboard.",
+     "q": "lion grass",
+     "q2": "lion",
+     "clip": "/root/.cache/shorts_clips/f0f98eaefb6d7879.mp4",
+     "clip_id": 118059,
+     "clip2": "/root/.cache/shorts_clips/98c2c97ded89bb9d.mp4",
+     "clip2_id": 88023
+    }
+   ]
+  },
+  {
+   "title": "Octopuses squirt fake octopuses",
+   "scenes": [
+    {
+     "say": "Why do octopuses squirt ink? It is not just a smoke screen. Octopus ink is made of melanin, the same pigment that colors your hair.",
+     "q": "octopus",
+     "q2": "octopus swimming",
+     "clip": "/root/.cache/shorts_clips/892aff92410fe735.mp4",
+     "clip_id": 1198
+    },
+    {
+     "say": "Mixed with slime, the ink can hold together as a dark blob. That blob is roughly octopus sized, so a hungry fish attacks the fake instead.",
+     "q": "octopus ink",
+     "q2": "ink water",
+     "clip": "/root/.cache/shorts_clips/fb9384db06691305.mp4",
+     "clip_id": 345470,
+     "clip2": "/root/.cache/shorts_clips/f2fd1b992e7821eb.mp4",
+     "clip2_id": 345469
+    },
+    {
+     "say": "Scientists call it a pseudomorph, which means false body. While the predator bites the ink, the octopus jets away and changes color.",
+     "q": "octopus camouflage",
+     "q2": "octopus reef",
+     "clip": "/root/.cache/shorts_clips/8ddd26efd2b71ef5.mp4",
+     "clip_id": 310715,
+     "clip2": "/root/.cache/shorts_clips/1c825db9d4a7183e.mp4",
+     "clip2_id": 368891
+    },
+    {
+     "say": "The ink may even sting eyes, and dull a moray eel's sense of smell. A decoy and a pepper spray in one.",
+     "q": "moray eel",
+     "q2": "eel",
+     "clip": "/root/.cache/shorts_clips/bae56289a72ce394.mp4",
+     "clip_id": 254703
+    },
+    {
+     "say": "And here is a bonus. The old brown color called sepia is named after the cuttlefish, a cousin of the octopus, because artists once painted with its ink.",
+     "q": "cuttlefish",
+     "q2": "squid",
+     "clip": "/root/.cache/shorts_clips/35cb8c4423d05c32.mp4",
+     "clip_id": 277224,
+     "clip2": "/root/.cache/shorts_clips/b8ae42dfca6ad59d.mp4",
+     "clip2_id": 277227
+    }
+   ]
+  },
+  {
+   "title": "Kangaroos born jellybean-sized",
+   "scenes": [
+    {
+     "say": "A baby kangaroo is born after only about a month inside its mom. It is just 2 centimeters long. The size of a jellybean.",
+     "q": "kangaroo",
+     "q2": "kangaroo mother",
+     "clip": "/root/.cache/shorts_clips/ef1b5144294b1747.mp4",
+     "clip_id": 240501,
+     "clip2": "/root/.cache/shorts_clips/73bf8420d8bd755f.mp4",
+     "clip2_id": 277211
+    },
+    {
+     "say": "It is blind, hairless, and weighs less than one gram. Then it crawls up through its mother's fur to the pouch, all by itself, in minutes.",
+     "q": "kangaroo pouch",
+     "q2": "kangaroo joey",
+     "clip": "/root/.cache/shorts_clips/7be22321beba2b1f.mp4",
+     "clip_id": 301933,
+     "clip2": "/root/.cache/shorts_clips/4807220d09ca8ad0.mp4",
+     "clip2_id": 229330
+    },
+    {
+     "say": "Inside, it latches onto a teat and does not let go for weeks. The pouch works like a womb on the outside, where the baby keeps growing for months.",
+     "q": "joey pouch",
+     "q2": "kangaroo baby",
+     "clip": "/root/.cache/shorts_clips/ff9b9811e59d6eed.mp4",
+     "clip_id": 289175,
+     "clip2": "/root/.cache/shorts_clips/6bb67f35dffe7319.mp4",
+     "clip2_id": 261764
+    },
+    {
+     "say": "And a red kangaroo mom can look after three babies at once. One hopping at her feet, one in the pouch, and a tiny embryo on pause, waiting for its turn.",
+     "q": "red kangaroo",
+     "q2": "kangaroos",
+     "clip": "/root/.cache/shorts_clips/7832e7cb2e1237b7.mp4",
+     "clip_id": 277210,
+     "clip2": "/root/.cache/shorts_clips/69a39a0e91e6ec6d.mp4",
+     "clip2_id": 277212
+    },
+    {
+     "say": "She even makes two different milks at the same time. Around 8 months later, the pouch baby hops out for good. Not bad for a jellybean.",
+     "q": "kangaroo hopping",
+     "q2": "kangaroo jumping",
+     "clip": "/root/.cache/shorts_clips/452b59e9dd00a6c1.mp4",
+     "clip_id": 174688,
+     "clip2": "/root/.cache/shorts_clips/2fb45b0371f14492.mp4",
+     "clip2_id": 277213
+    }
+   ]
+  },
+  {
+   "title": "Cats sleep 15 hours a day",
+   "scenes": [
+    {
+     "say": "And number one. Why do cats sleep about 15 hours a day? Kittens and older cats can sleep close to 20.",
+     "q": "cat sleeping",
+     "q2": "kitten sleeping",
+     "clip": "/root/.cache/shorts_clips/18fccd69a836e71b.mp4",
+     "clip_id": 2449,
+     "clip2": "/root/.cache/shorts_clips/dfdc154128a8f8c0.mp4",
+     "clip2_id": 35733
+    },
+    {
+     "say": "Cats are built for short, explosive hunts, mostly at dawn and dusk. Sneaking up and pouncing burns a lot of energy, so they recharge in between.",
+     "q": "cat hunting",
+     "q2": "cat pounce",
+     "clip": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4",
+     "clip_id": 161128,
+     "clip2": "/root/.cache/shorts_clips/021d4d23d2180f74.mp4",
+     "clip2_id": 70854
+    },
+    {
+     "say": "Remember the roaring lion from earlier? Lions do the same thing. They can rest up to 20 hours a day, and save their energy for the hunt.",
+     "q": "lion sleeping",
+     "q2": "lions resting",
+     "clip": "/root/.cache/shorts_clips/fbc4b2fa18d7bdf5.mp4",
+     "clip_id": 114145
+    },
+    {
+     "say": "But most of a cat's sleep is not deep sleep. About three quarters is a light doze. Their ears keep twitching, so even a tiny sound wakes them instantly.",
+     "q": "cat ears",
+     "q2": "cat waking",
+     "clip": "/root/.cache/shorts_clips/32c8bf0045dbee0d.mp4",
+     "clip_id": 95077,
+     "clip2": "/root/.cache/shorts_clips/00125d5fd7907ef3.mp4",
+     "clip2_id": 297710
+    },
+    {
+     "say": "Only about a quarter is deep sleep. That is when their paws and whiskers twitch. They are probably dreaming.",
+     "q": "cat dreaming",
+     "q2": "cat nap",
+     "clip": "/root/.cache/shorts_clips/f7b9a1e63b5dc6dc.mp4",
+     "clip_id": 27739,
+     "clip2": "/root/.cache/shorts_clips/de6c7f28fccf1944.mp4",
+     "clip2_id": 9324
+    },
+    {
+     "say": "So your cat is not lazy. It is a hunter on standby.",
+     "q": "cat stretching",
+     "q2": "cat yawning",
+     "clip": "/root/.cache/shorts_clips/00e9341184f2c94e.mp4",
+     "clip_id": 320352,
+     "clip2": "/root/.cache/shorts_clips/2e9731f3366a4f31.mp4",
+     "clip2_id": 327640
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The singing mice, the jellybean kangaroo, or the sleeping cat? Tell me in the comments.",
+   "q": "animals",
+   "q2": "wildlife",
+   "clip": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4",
+   "clip_id": 233037,
+   "clip2": "/root/.cache/shorts_clips/4e63719b65e22371.mp4",
+   "clip2_id": 190144
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days.",
+   "q": "kitten",
+   "q2": "cat playing",
+   "clip": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip_id": 131919,
+   "clip2": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+   "clip2_id": 4216
+  }
+ ]
+}
