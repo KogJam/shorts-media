@@ -1,0 +1,211 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-190996/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77626/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-7259/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4727/",
+  "ElfinFox (Pixabay): https://pixabay.com/videos/id-37478/",
+  "ElfinFox (Pixabay): https://pixabay.com/videos/id-37476/",
+  "u_urqhiwwe29 (Pixabay): https://pixabay.com/videos/id-157990/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-14869/",
+  "ElfinFox (Pixabay): https://pixabay.com/videos/id-37478/",
+  "FuriousPhoenixAU (Pixabay): https://pixabay.com/videos/id-40357/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "BrendaLanddeck (Pixabay): https://pixabay.com/videos/id-45934/",
+  "Romario99 (Pixabay): https://pixabay.com/videos/id-74257/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-103275/",
+  "Zethian (Pixabay): https://pixabay.com/videos/id-197226/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-190996/",
+  "u_5zxqd0533a (Pixabay): https://pixabay.com/videos/id-156318/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/"
+ ],
+ "id": "trend-why-dogs-kick-after-pooping",
+ "hook": "Why the backwards kick?",
+ "title": "Why Dogs Kick the Grass After Pooping (It's Not to Bury It) #shorts",
+ "description": "Dogs have scent glands between their paw pads, so the kick rubs their personal scent into the ground and leaves a visible mark. A 2020 study found dogs can tell one dog's paw scent from another's.\n\nFollow for what's trending, explained!\n\n#dog #dogs #dogfacts #animalfacts #shorts",
+ "tags": [
+  "dog",
+  "dogs",
+  "why do dogs kick after pooping",
+  "dog behavior",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your dog kick the grass after it poops?",
+   "clip_id": 190996,
+   "clip2_id": 77626,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/78970c539feb2957.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c91290a448618a02.mp4"
+  },
+  {
+   "say": "It's not trying to bury it. It's leaving a message.",
+   "clip_id": 7259,
+   "clip2_id": 4727,
+   "items": [
+    {
+     "emoji": "💌",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "MESSAGE",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/9fba754f91b055ae.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/50e6d513411c9474.mp4"
+  },
+  {
+   "say": "Dogs have scent glands between the pads of their paws.",
+   "clip_id": 37478,
+   "clip2_id": 37476,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "SCENT GLANDS",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/3c6eb32a50ff923f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e0a1b46daff39a3f.mp4"
+  },
+  {
+   "say": "Each kick rubs their personal scent into the ground.",
+   "clip_id": 157990,
+   "clip2_id": 14869,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 37478,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/e780152c4598d983.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/39be2e0ca5063b24.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3c6eb32a50ff923f.mp4"
+  },
+  {
+   "say": "A 2020 study found dogs can tell one dog's paw scent from another's.",
+   "clip_id": 40357,
+   "clip2_id": 251873,
+   "items": [
+    {
+     "emoji": "🔍",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "PAW ID",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/90de271bc47412bc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4"
+  },
+  {
+   "say": "The torn up grass adds a sign you can see, too. I was here.",
+   "clip_id": 45934,
+   "clip2_id": 74257,
+   "items": [
+    {
+     "emoji": "📍",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "I WAS HERE",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/d1dd2225efe22630.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6e9f29c836b0b585.mp4"
+  },
+  {
+   "say": "Wolves scratch the ground the same way to mark their territory.",
+   "clip_id": 103275,
+   "clip2_id": 197226,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 190996,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6dfeddc22936c941.mp4",
+   "inset_path": "/root/.cache/shorts_clips/78970c539feb2957.mp4"
+  },
+  {
+   "say": "So it's not a mess, it's a signature. That's why your dog kicks the grass after it poops.",
+   "clip_id": 156318,
+   "clip2_id": 15305,
+   "items": [
+    {
+     "emoji": "✍️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "SIGNATURE",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4"
+  }
+ ]
+}

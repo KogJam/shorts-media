@@ -1,0 +1,212 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180693/",
+  "gustavo_belemmi (Pixabay): https://pixabay.com/videos/id-2879/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130789/",
+  "blackmarketmusic (Pixabay): https://pixabay.com/videos/id-210523/",
+  "blackmarketmusic (Pixabay): https://pixabay.com/videos/id-210511/",
+  "JawadAliKhan (Pixabay): https://pixabay.com/videos/id-141630/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-64547/",
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180693/",
+  "blackmarketmusic (Pixabay): https://pixabay.com/videos/id-210515/",
+  "blackmarketmusic (Pixabay): https://pixabay.com/videos/id-210532/",
+  "fabriciosena2020 (Pixabay): https://pixabay.com/videos/id-64931/",
+  "blackmarketmusic (Pixabay): https://pixabay.com/videos/id-210506/",
+  "shaqib95 (Pixabay): https://pixabay.com/videos/id-173507/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130424/",
+  "gustavo_belemmi (Pixabay): https://pixabay.com/videos/id-2879/",
+  "kieutruongphoto (Pixabay): https://pixabay.com/videos/id-35693/",
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180693/"
+ ],
+ "id": "trend-why-cats-slow-blink",
+ "hook": "Your cat's secret smile",
+ "title": "Why Cats Slowly Blink at You (It's a Cat Smile) #shorts",
+ "description": "In a 2020 University of Sussex study, cats slow blinked back far more when their owners slow blinked at them first, and even approached a stranger who did it. Scientists call it the cat smile.\n\nFollow for what's trending, explained!\n\n#cat #cats #catfacts #animalfacts #shorts",
+ "tags": [
+  "cat",
+  "cats",
+  "cat slow blink",
+  "why do cats slow blink",
+  "cat behavior",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your cat slowly blink at you?",
+   "clip_id": 180693,
+   "clip2_id": 2879,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4"
+  },
+  {
+   "say": "Scientists call it a cat smile, and you can smile back.",
+   "clip_id": 65438,
+   "clip2_id": 130789,
+   "items": [
+    {
+     "emoji": "😊",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "CAT SMILE",
+   "punch_delay": 1.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bd9680b768837b9f.mp4"
+  },
+  {
+   "say": "In a 2020 study, owners slow blinked at their 21 cats.",
+   "clip_id": 210523,
+   "clip2_id": 210511,
+   "number": {
+    "value": 21,
+    "prefix": "",
+    "suffix": "",
+    "label": "cats tested",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/968fc85b8d543409.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/302b199864579645.mp4"
+  },
+  {
+   "say": "The cats blinked back much more than when owners just sat there.",
+   "clip_id": 141630,
+   "clip2_id": 64547,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BLINKED BACK",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 180693,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/a448ca33c8c0599f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e5292af9f0a67ca0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c63334446ac116b6.mp4"
+  },
+  {
+   "say": "Then a stranger tried it on 24 other cats.",
+   "clip_id": 210515,
+   "clip2_id": 210532,
+   "items": [
+    {
+     "emoji": "🧍",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "number": {
+    "value": 24,
+    "prefix": "",
+    "suffix": "",
+    "label": "new cats",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/cc043c6963345be5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/91326cc7befadaef.mp4"
+  },
+  {
+   "say": "They blinked back too, and were more likely to walk up to the stranger.",
+   "clip_id": 64931,
+   "clip2_id": 210506,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "WALKED UP",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/cb8dc48de6ed1436.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/72205f16e2e448ed.mp4"
+  },
+  {
+   "say": "To try it, narrow your eyes like a relaxed smile, then close them for a second or two.",
+   "clip_id": 173507,
+   "clip2_id": 130424,
+   "items": [
+    {
+     "emoji": "😌",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 2879,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/6d8bcc3b167907fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+   "inset_path": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4"
+  },
+  {
+   "say": "If your cat blinks back, that's a friendly, relaxed hello. That's why your cat slowly blinks at you.",
+   "clip_id": 35693,
+   "clip2_id": 180693,
+   "items": [
+    {
+     "emoji": "💛",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "HELLO",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c63334446ac116b6.mp4"
+  }
+ ]
+}

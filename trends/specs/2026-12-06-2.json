@@ -1,0 +1,215 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "Luiz-Jorge-Artista (Pixabay): https://pixabay.com/videos/id-9579/",
+  "prescott10 (Pixabay): https://pixabay.com/videos/id-94169/",
+  "ahrordzon (Pixabay): https://pixabay.com/videos/id-114145/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-94831/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-99890/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-180025/",
+  "Thamnguyen_TBVN (Pixabay): https://pixabay.com/videos/id-249454/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-109722/",
+  "dianakuehn30010 (Pixabay): https://pixabay.com/videos/id-6970/",
+  "u_esxp8hxwk1 (Pixabay): https://pixabay.com/videos/id-122124/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-162629/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264355/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-126680/",
+  "u_esxp8hxwk1 (Pixabay): https://pixabay.com/videos/id-122124/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264349/",
+  "ivan1a (Pixabay): https://pixabay.com/videos/id-119066/",
+  "MikoEP (Pixabay): https://pixabay.com/videos/id-264351/",
+  "Luiz-Jorge-Artista (Pixabay): https://pixabay.com/videos/id-9579/",
+  "ahrordzon (Pixabay): https://pixabay.com/videos/id-114145/"
+ ],
+ "id": "trend-why-lion-roar-so-loud",
+ "hook": "Heard 5 miles away?",
+ "title": "Why a Lion's Roar Carries 5 Miles (Square Vocal Cords) #shorts",
+ "description": "A lion's roar can hit 114 decibels up close and be heard about 5 miles away. A 2011 study found lions and tigers have flat, square vocal folds that vibrate with little lung pressure.\n\nFollow for what's trending, explained!\n\n#lion #lions #animalfacts #wildlife #shorts",
+ "tags": [
+  "lion",
+  "lion roar",
+  "why do lions roar",
+  "big cats",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How can a lion's roar be heard 5 miles away?",
+   "clip_id": 9579,
+   "clip2_id": 94169,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/58dddb8a002f553c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2d1c5eca3cd2e7f3.mp4"
+  },
+  {
+   "say": "Up close, it hits 114 decibels, about 25 times louder than a lawn mower.",
+   "clip_id": 114145,
+   "clip2_id": 94831,
+   "punch": "25X",
+   "punch_delay": 2.8,
+   "punch_y": 0.66,
+   "number": {
+    "value": 114,
+    "prefix": "",
+    "suffix": " dB",
+    "label": "up close",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/fbc4b2fa18d7bdf5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a3a90180fab6bda2.mp4"
+  },
+  {
+   "say": "The secret is the shape of its vocal folds.",
+   "clip_id": 99890,
+   "clip2_id": 180025,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "VOCAL FOLDS",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/5a99c92103d8555f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c351cd6d6afd0ee5.mp4"
+  },
+  {
+   "say": "In most animals, these folds are thin, like triangles.",
+   "clip_id": 249454,
+   "clip2_id": 109722,
+   "items": [
+    {
+     "emoji": "🔺",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 6970,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/a9cd0033557bee9a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c9614698d1a89ed0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f409cf71bbf16377.mp4"
+  },
+  {
+   "say": "In lions and tigers, they're flat and square, with a thick pad of fat.",
+   "clip_id": 122124,
+   "clip2_id": 162629,
+   "items": [
+    {
+     "emoji": "🟧",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "SQUARE",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/8d78a66e2fd4fdce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0aaa65e1999eeb41.mp4"
+  },
+  {
+   "say": "That shape vibrates easily, so a huge roar needs less air from the lungs.",
+   "clip_id": 264355,
+   "clip2_id": 126680,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "inset_id": 122124,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/15341d2ea1140c5d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dbbfcee80732ec5d.mp4",
+   "inset_path": "/root/.cache/shorts_clips/8d78a66e2fd4fdce.mp4"
+  },
+  {
+   "say": "Lions roar to say, this is my territory, and to find their pride.",
+   "clip_id": 264349,
+   "clip2_id": 119066,
+   "items": [
+    {
+     "emoji": "🗺️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "MY LAND",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/b51e48e806a8303f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df3c1d2f122810c0.mp4"
+  },
+  {
+   "say": "Males and females both roar. That's how a lion's roar is heard 5 miles away.",
+   "clip_id": 264351,
+   "clip2_id": 9579,
+   "items": [
+    {
+     "emoji": "📢",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "5 MILES",
+   "punch_delay": 3.2,
+   "punch_y": 0.66,
+   "inset_id": 114145,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/5ee0220259273bc6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/58dddb8a002f553c.mp4",
+   "inset_path": "/root/.cache/shorts_clips/fbc4b2fa18d7bdf5.mp4"
+  }
+ ]
+}
