@@ -1,0 +1,91 @@
+{
+ "id": "jay-ep26-stomach-growl",
+ "title": "When Your Stomach Growls In A Silent Library",
+ "hook": "POV: your stomach growled in the library",
+ "engine": "gemini",
+ "music_seed": 73,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Your stomach just growled. In a silent library. Like a dying whale.",
+   "img": "out/jay/ep26/b1_growl.png",
+   "key": "growled",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Forty people look up.",
+   "img": "out/jay/ep26/b2_stare.png",
+   "key": "forty",
+   "move": "pan_r"
+  },
+  {
+   "say": "You fake a cough. Way too late.",
+   "img": "out/jay/ep26/b3_cough.png",
+   "key": "cough",
+   "move": "push"
+  },
+  {
+   "say": "It growls again. Second verse, holy shit.",
+   "img": "out/jay/ep26/b1_growl.png",
+   "key": "verse",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Feed the beast! It's scaring the librarian!",
+   "img": "out/jay/ep26/b5_theo_laugh.png",
+   "key": "beast",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "The librarian walks over. Like a sheriff.",
+   "img": "out/jay/ep26/b7_librarian.png",
+   "key": "sheriff",
+   "move": "push"
+  },
+  {
+   "say": "She drops a granola bar and leaves.",
+   "img": "out/jay/ep26/b8_granola.png",
+   "key": "granola",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The wrapper is the loudest fucking thing on earth.",
+   "img": "out/jay/ep26/b9_wrapper.png",
+   "key": "loudest",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You eat it. Silence. Victory.",
+   "img": "out/jay/ep26/b11_chew.png",
+   "key": "victory",
+   "move": "pull",
+   "gap": 0.3
+  },
+  {
+   "say": "Then your stomach growls: thank you.",
+   "img": "out/jay/ep26/b1_growl.png",
+   "key": "thank",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.35
+  }
+ ]
+}

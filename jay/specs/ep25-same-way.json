@@ -1,0 +1,92 @@
+{
+ "id": "jay-ep25-same-way",
+ "title": "Saying Goodbye Then Walking The Same Way",
+ "hook": "POV: you said bye, then walked the same way",
+ "engine": "gemini",
+ "music_seed": 71,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You said bye to Gary from work. Then you both walked the same way.",
+   "img": "out/jay/ep25/a1_walk_side.png",
+   "key": "same",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Haha, small world. It's one street, you dumbass.",
+   "img": "out/jay/ep25/a3_jay_smile.png",
+   "key": "dumbass",
+   "move": "push"
+  },
+  {
+   "say": "You speed up. He speeds up. It's a race.",
+   "img": "out/jay/ep25/a4_powerwalk.png",
+   "key": "race",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Theo walks past, filming.",
+   "img": "jay/lib/theo_street_film_point.png",
+   "key": "filming",
+   "move": "pan_l"
+  },
+  {
+   "say": "Walk faster, grandpa!",
+   "img": "jay/lib/theo_street_film_point.png",
+   "key": "faster",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "You stop to tie your shoe. You're wearing slip-ons.",
+   "img": "out/jay/ep25/a6_slipon.png",
+   "key": "slip-ons",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Gary waits. Of course he fucking waits.",
+   "img": "out/jay/ep25/a7_gary_wait.png",
+   "key": "waits",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Same bus. His knee touches yours.",
+   "img": "out/jay/ep25/a8_bus.png",
+   "key": "knee",
+   "move": "pan_r"
+  },
+  {
+   "say": "You jump off early. Gary too. He lives here, you clown.",
+   "img": "out/jay/ep25/a10_gary_wave.png",
+   "key": "clown",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.3
+  },
+  {
+   "say": "So you say bye. And walk the same way.",
+   "img": "out/jay/ep25/a1_walk_side.png",
+   "key": "same",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.35
+  }
+ ]
+}
