@@ -1,0 +1,201 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cat-ears-swivel",
+ "hook": "Your cat's secret radar",
+ "title": "Why Cat Ears Swivel Like Radar (32 Muscles Each) #shorts",
+ "description": "Each cat ear is moved by 32 muscles and can turn on its own, and cats hear pitches far above the human limit of about 20,000 hertz, right up into the squeaks of mice and rats.\n\nFollow for what's trending, explained!\n\n#cat #cats #catfacts #animalfacts #shorts",
+ "tags": [
+  "cat",
+  "cats",
+  "cat ears",
+  "cat hearing",
+  "why do cat ears move",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cat ears swivel like little radar dishes?",
+   "clip_id": 297710,
+   "clip2_id": 95091,
+   "items": [
+    {
+     "emoji": "📡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/00125d5fd7907ef3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b31173287384f212.mp4"
+  },
+  {
+   "say": "Each cat ear is moved by 32 separate muscles.",
+   "clip_id": 173507,
+   "clip2_id": 64547,
+   "number": {
+    "prefix": "",
+    "suffix": "",
+    "y": 0.55,
+    "value": 32,
+    "label": "muscles per ear"
+   },
+   "clip_path": "/root/.cache/shorts_clips/6d8bcc3b167907fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e5292af9f0a67ca0.mp4"
+  },
+  {
+   "say": "And each ear can turn on its own, aiming at a different sound.",
+   "clip_id": 95076,
+   "clip2_id": 95077,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "ON ITS OWN",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/dfedb9d3934cb1b4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/32c8bf0045dbee0d.mp4"
+  },
+  {
+   "say": "Now the wild part. You hear up to about 20,000 hertz.",
+   "clip_id": 65438,
+   "clip2_id": 143890,
+   "number": {
+    "prefix": "",
+    "suffix": "",
+    "y": 0.55,
+    "value": 20000,
+    "label": "hertz: your limit"
+   },
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fdff2aa47f17b7ed.mp4"
+  },
+  {
+   "say": "Cats hear sounds more than three times higher than that.",
+   "clip_id": 161726,
+   "clip2_id": 137614,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.5,
+     "cross": false
+    }
+   ],
+   "punch": "3X HIGHER",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 297710,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/e1d3c63713e79be0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b73052cc44fa7bd2.mp4",
+   "inset_path": "/root/.cache/shorts_clips/00125d5fd7907ef3.mp4"
+  },
+  {
+   "say": "That matches the high squeaks of mice and rats, which we can't hear at all.",
+   "clip_id": 161128,
+   "clip2_id": 131919,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "MICE",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4"
+  },
+  {
+   "say": "So a cat can hear dinner moving inside a bush.",
+   "clip_id": 179212,
+   "clip2_id": 232739,
+   "items": [
+    {
+     "emoji": "🌿",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 161128,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/73a1b68631d40c3e.mp4",
+   "inset_path": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4"
+  },
+  {
+   "say": "When your cat's ears snap around, it heard something you didn't. That's why cat ears swivel like radar.",
+   "clip_id": 236714,
+   "clip2_id": 297710,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "IT HEARD IT",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/70db472cdeca3213.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/00125d5fd7907ef3.mp4"
+  }
+ ],
+ "credits": [
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-297710/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-95091/",
+  "shaqib95 (Pixabay): https://pixabay.com/videos/id-173507/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-64547/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-95076/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-95077/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/",
+  "JawadAliKhan (Pixabay): https://pixabay.com/videos/id-143890/",
+  "JawadAliKhan (Pixabay): https://pixabay.com/videos/id-161726/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137614/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-297710/",
+  "pruslee (Pixabay): https://pixabay.com/videos/id-161128/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-131919/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-232739/",
+  "pruslee (Pixabay): https://pixabay.com/videos/id-161128/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-236714/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-297710/"
+ ]
+}

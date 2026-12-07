@@ -1,0 +1,215 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-sniff-everything",
+ "hook": "Your dog reads the air",
+ "title": "Why Dogs Sniff Everything (Their Nose Has Two Air Lanes) #shorts",
+ "description": "Dogs have up to 300 million smell receptors versus about 6 million in people, a smell brain about 40 times bigger, and a nose that splits air into a breathing lane and a smelling lane.\n\nFollow for what's trending, explained!\n\n#dog #dogs #dogfacts #animalfacts #shorts",
+ "tags": [
+  "dog",
+  "dogs",
+  "dog nose",
+  "dog sense of smell",
+  "why do dogs sniff everything",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your dog sniff absolutely everything?",
+   "clip_id": 104,
+   "clip2_id": 159169,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a64f6f74505bbc88.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5c44d615d03a355b.mp4"
+  },
+  {
+   "say": "Its nose is 10,000 to 100,000 times better than yours.",
+   "clip_id": 341605,
+   "clip2_id": 321920,
+   "number": {
+    "prefix": "",
+    "suffix": "x",
+    "y": 0.55,
+    "value": 100000,
+    "label": "better at smelling (up to)"
+   },
+   "clip_path": "/root/.cache/shorts_clips/5adad44ff49a2692.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e57d56400e90220d.mp4"
+  },
+  {
+   "say": "You have about 6 million smell sensors. A dog has up to 300 million.",
+   "clip_id": 185938,
+   "clip2_id": 37172,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": " million",
+    "y": 0.55,
+    "value": 300,
+    "label": "smell sensors"
+   },
+   "clip_path": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4"
+  },
+  {
+   "say": "And the brain part that sorts smells is 40 times bigger than ours.",
+   "clip_id": 15305,
+   "clip2_id": 251873,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "40X BIGGER",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4"
+  },
+  {
+   "say": "Inside the nose, air splits into two lanes: one for breathing, one just for smelling.",
+   "clip_id": 40357,
+   "clip2_id": 321919,
+   "items": [
+    {
+     "emoji": "🌬️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "TWO LANES",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 104,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/90de271bc47412bc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/459a4316411d8823.mp4",
+   "inset_path": "/root/.cache/shorts_clips/a64f6f74505bbc88.mp4"
+  },
+  {
+   "say": "Old air leaves through the side slits, so it never mixes with new smells.",
+   "clip_id": 14869,
+   "clip2_id": 57179,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "SIDE SLITS",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "inset_id": 40357,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/39be2e0ca5063b24.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c3a1f26c7bab5877.mp4",
+   "inset_path": "/root/.cache/shorts_clips/90de271bc47412bc.mp4"
+  },
+  {
+   "say": "Each nostril even smells on its own, building a 3D map of scent.",
+   "clip_id": 236692,
+   "clip2_id": 30518,
+   "items": [
+    {
+     "emoji": "🗺️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "3D SMELL",
+   "punch_delay": 2.0,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/6c884dbdb56fc19d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/958cba4ba14aa50a.mp4"
+  },
+  {
+   "say": "Every sniff is like reading the news. That's why your dog sniffs absolutely everything.",
+   "clip_id": 159169,
+   "clip2_id": 104,
+   "items": [
+    {
+     "emoji": "📰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "READING",
+   "punch_delay": 1.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/5c44d615d03a355b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a64f6f74505bbc88.mp4"
+  }
+ ],
+ "credits": [
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-104/",
+  "DocumentaciónAudiovisual (Pixabay): https://pixabay.com/videos/id-159169/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-341605/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-321920/",
+  "zekibnc (Pixabay): https://pixabay.com/videos/id-185938/",
+  "Danil_Shostak (Pixabay): https://pixabay.com/videos/id-37172/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "FuriousPhoenixAU (Pixabay): https://pixabay.com/videos/id-40357/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-321919/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-104/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-14869/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-57179/",
+  "FuriousPhoenixAU (Pixabay): https://pixabay.com/videos/id-40357/",
+  "MountainDweller (Pixabay): https://pixabay.com/videos/id-236692/",
+  "FuriousPhoenixAU (Pixabay): https://pixabay.com/videos/id-30518/",
+  "DocumentaciónAudiovisual (Pixabay): https://pixabay.com/videos/id-159169/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-104/"
+ ]
+}

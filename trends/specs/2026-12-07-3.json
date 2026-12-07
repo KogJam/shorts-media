@@ -1,0 +1,230 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-puppies-bite-everything",
+ "hook": "Those tiny needle teeth",
+ "title": "Why Puppies Bite Everything (28 Needle Teeth) #shorts",
+ "description": "Puppies explore the world with their mouths. Their 28 needle-sharp baby teeth fall out from about 3 to 4 months as 42 adult teeth come in, and play with other dogs teaches them how hard is too hard.\n\nFollow for what's trending, explained!\n\n#puppy #puppies #dogfacts #animalfacts #shorts",
+ "tags": [
+  "puppy",
+  "puppies",
+  "puppy biting",
+  "puppy teeth",
+  "why do puppies bite",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do puppies bite absolutely everything?",
+   "clip_id": 111252,
+   "clip2_id": 222837,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9822c9df126c7021.mp4"
+  },
+  {
+   "say": "Puppies explore the world with their mouths, the way we use our hands.",
+   "clip_id": 4740,
+   "clip2_id": 5631,
+   "items": [
+    {
+     "emoji": "👄",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "MOUTH = HANDS",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/086b5e02ba5bdfb7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4"
+  },
+  {
+   "say": "Their first teeth can show up at just two weeks old.",
+   "clip_id": 222837,
+   "clip2_id": 154222,
+   "items": [
+    {
+     "emoji": "🍼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "",
+    "y": 0.55,
+    "value": 2,
+    "label": "weeks old"
+   },
+   "clip_path": "/root/.cache/shorts_clips/9822c9df126c7021.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8f354b5f7afb4952.mp4"
+  },
+  {
+   "say": "That's 28 tiny teeth, so sharp they're called needle teeth.",
+   "clip_id": 139433,
+   "clip2_id": 111254,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "",
+    "y": 0.55,
+    "value": 28,
+    "label": "needle teeth"
+   },
+   "clip_path": "/root/.cache/shorts_clips/7d1cf29c08a88814.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/912e52d478e6d395.mp4"
+  },
+  {
+   "say": "Then, around three to four months, those baby teeth start falling out.",
+   "clip_id": 77626,
+   "clip2_id": 111250,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "FALLING OUT",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "inset_id": 5631,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/c91290a448618a02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5f379238ea441c89.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4"
+  },
+  {
+   "say": "42 adult teeth push in, and chewing helps soothe the teething.",
+   "clip_id": 326429,
+   "clip2_id": 77623,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "",
+    "y": 0.55,
+    "value": 42,
+    "label": "adult teeth"
+   },
+   "clip_path": "/root/.cache/shorts_clips/95e9886860b32cde.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4"
+  },
+  {
+   "say": "Meanwhile, play teaches control. Bite too hard, and the other dog yelps.",
+   "clip_id": 159169,
+   "clip2_id": 77624,
+   "items": [
+    {
+     "emoji": "😣",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "YELP!",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "inset_id": 111252,
+   "inset_x": 0.28,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/5c44d615d03a355b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/84811c26f620ac9a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4"
+  },
+  {
+   "say": "So all that biting is how they learn. That's why puppies bite absolutely everything.",
+   "clip_id": 37130,
+   "clip2_id": 4740,
+   "items": [
+    {
+     "emoji": "💛",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "punch": "LEARNING",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/90dcf8107c7f478d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/086b5e02ba5bdfb7.mp4"
+  }
+ ],
+ "credits": [
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111252/",
+  "goutamdasg6 (Pixabay): https://pixabay.com/videos/id-222837/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4740/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-5631/",
+  "goutamdasg6 (Pixabay): https://pixabay.com/videos/id-222837/",
+  "u_0mmyo8wwcs (Pixabay): https://pixabay.com/videos/id-154222/",
+  "u_j6kfoqr1k7 (Pixabay): https://pixabay.com/videos/id-139433/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111254/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77626/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111250/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-5631/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-326429/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77623/",
+  "DocumentaciónAudiovisual (Pixabay): https://pixabay.com/videos/id-159169/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77624/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111252/",
+  "dmclausen (Pixabay): https://pixabay.com/videos/id-37130/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4740/"
+ ]
+}
