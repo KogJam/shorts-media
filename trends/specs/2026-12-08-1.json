@@ -1,0 +1,210 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-hate-water",
+ "hook": "Cats vs. water?",
+ "title": "Why Cats Hate Water (It's Not the Water, It's the Fur) #shorts",
+ "description": "Wet fur gets heavy, makes a cat less nimble and takes ages to dry. Their ancestor, the African wildcat, mostly lives in deserts, and water can mask a cat's own scent. Yet tigers swim, and Turkish Vans and Maine Coons often love water.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #catlovers #shorts",
+ "tags": [
+  "cats",
+  "why do cats hate water",
+  "cat facts",
+  "wet cat",
+  "turkish van",
+  "maine coon",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats hate water so much?",
+   "clip_id": 232739,
+   "clip2_id": 320869,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/73a1b68631d40c3e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/accb9de2644ca5ae.mp4"
+  },
+  {
+   "say": "Wet fur soaks up water and gets heavy, so the cat moves slower.",
+   "clip_id": 215338,
+   "clip2_id": 3092,
+   "items": [
+    {
+     "emoji": "🏋️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "HEAVY FUR",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4"
+  },
+  {
+   "say": "And it takes a long time to dry, which feels cold and uncomfortable.",
+   "clip_id": 293417,
+   "clip2_id": 28236,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 35693,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/1622f83352af2b21.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8333f23f0a4cfcce.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4"
+  },
+  {
+   "say": "Their ancestor, the African wildcat, mostly lives in deserts, with little water to swim in.",
+   "clip_id": 284568,
+   "clip2_id": 128663,
+   "items": [
+    {
+     "emoji": "🏜️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "DESERT CAT",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/74a8f4c65fc6396b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/343569f168eb8b95.mp4"
+  },
+  {
+   "say": "Water can also mask the cat's own scent, the smell that makes it feel at home.",
+   "clip_id": 122610,
+   "clip2_id": 94323,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7e2d2125f4fd771b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/873d603e5dac3db9.mp4"
+  },
+  {
+   "say": "But not every cat hates it. Tigers swim to cool off and to hunt.",
+   "clip_id": 354038,
+   "clip2_id": 213130,
+   "items": [
+    {
+     "emoji": "🐯",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "TIGERS SWIM",
+   "punch_delay": 2.2,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/a80cd108497dbaf7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/72827c147a0ee6ae.mp4"
+  },
+  {
+   "say": "And breeds like the Turkish Van and Maine Coon often love water.",
+   "clip_id": 135137,
+   "clip2_id": 179212,
+   "items": [
+    {
+     "emoji": "🏊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 232739,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/35fbc8cc2b096769.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+   "inset_path": "/root/.cache/shorts_clips/73a1b68631d40c3e.mp4"
+  },
+  {
+   "say": "So it's not the water itself, it's the wet fur. That's why cats hate water so much.",
+   "clip_id": 236714,
+   "clip2_id": 85464,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "WET FUR",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/70db472cdeca3213.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/da7df0939ea71208.mp4"
+  }
+ ],
+ "credits": [
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-232739/",
+  "veolyur (Pixabay): https://pixabay.com/videos/id-320869/",
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-215338/",
+  "Julianza (Pixabay): https://pixabay.com/videos/id-3092/",
+  "집토끼 (Pixabay): https://pixabay.com/videos/id-293417/",
+  "lawlaw91 (Pixabay): https://pixabay.com/videos/id-28236/",
+  "kieutruongphoto (Pixabay): https://pixabay.com/videos/id-35693/",
+  "antonlukin (Pixabay): https://pixabay.com/videos/id-284568/",
+  "u_vlevztbcy5 (Pixabay): https://pixabay.com/videos/id-128663/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-122610/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-94323/",
+  "kashem26 (Pixabay): https://pixabay.com/videos/id-354038/",
+  "Jaisungwani_1 (Pixabay): https://pixabay.com/videos/id-213130/",
+  "JeanetteAtherton (Pixabay): https://pixabay.com/videos/id-135137/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-232739/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-236714/",
+  "thamnguyen901096 (Pixabay): https://pixabay.com/videos/id-85464/"
+ ]
+}
