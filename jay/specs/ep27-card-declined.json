@@ -1,0 +1,96 @@
+{
+ "id": "jay-ep27-card-declined",
+ "title": "When Your Card Gets Declined At The Checkout",
+ "hook": "POV: your card got declined",
+ "engine": "gemini",
+ "music_seed": 81,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Card declined. Out loud. Twelve people behind you.",
+   "img": "out/jay/ep27/b1_declined.png",
+   "key": "declined",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The machine beeps like it's calling the cops.",
+   "img": "out/jay/ep27/b2_cashier.png",
+   "key": "cops",
+   "move": "push"
+  },
+  {
+   "say": "You try again. Slower. Like that fixes math.",
+   "img": "out/jay/ep27/b3_retry.png",
+   "key": "math",
+   "move": "push"
+  },
+  {
+   "say": "Declined. The cashier says it louder. Holy shit.",
+   "img": "out/jay/ep27/b2_cashier.png",
+   "key": "louder",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, even your card is ghosting you!",
+   "img": "out/jay/ep27/b4_theo_laugh.png",
+   "key": "ghosting",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Your banking app says: four euros and a dream.",
+   "img": "out/jay/ep27/b5_bankapp.png",
+   "key": "dream",
+   "move": "pan_r"
+  },
+  {
+   "say": "You put stuff back. The cheese. Your dignity.",
+   "img": "out/jay/ep27/b6_putback.png",
+   "key": "dignity",
+   "move": "push"
+  },
+  {
+   "say": "Then Theo pays. With a fucking smile.",
+   "img": "out/jay/ep27/b7_theo_pays.png",
+   "key": "smile",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Now you owe Theo. Forever.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "forever",
+   "move": "pull",
+   "gap": 0.3
+  },
+  {
+   "say": "Next day you buy him a coffee to pay him back.",
+   "img": "jay/lib/jay_cafe_counter_sweat.png",
+   "key": "coffee",
+   "move": "push"
+  },
+  {
+   "say": "Card declined.",
+   "img": "out/jay/ep27/b1_declined.png",
+   "key": "declined",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "jay-ep28-chair-lean",
+ "title": "When You Lean Back On Your Chair Too Far",
+ "hook": "POV: you leaned back too far",
+ "engine": "gemini",
+ "music_seed": 88,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You leaned back on your chair. Too far. Your soul left first.",
+   "img": "out/jay/ep28/c1_tip.png",
+   "key": "soul",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "That half second lasts nine business days.",
+   "img": "out/jay/ep28/c1_tip.png",
+   "key": "nine",
+   "move": "push"
+  },
+  {
+   "say": "You grab the desk like it owes you money.",
+   "img": "out/jay/ep28/c2_grip.png",
+   "key": "money",
+   "move": "shake"
+  },
+  {
+   "say": "The chair slams down. Whole office turns. Holy shit.",
+   "img": "jay/lib/coworkers_meeting_stare.png",
+   "key": "office",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You stretch. Very casual. Very fake.",
+   "img": "out/jay/ep28/c3_stretch.png",
+   "key": "fake",
+   "move": "pan_r"
+  },
+  {
+   "say": "Bro, you squeaked like a dog toy!",
+   "img": "out/jay/ep28/c4_theo_laugh.png",
+   "key": "squeaked",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "You did. In a key only dogs can hear.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "dogs",
+   "move": "push"
+  },
+  {
+   "say": "You swear you'll sit like an adult now.",
+   "img": "out/jay/ep28/c5_stiff.png",
+   "key": "adult",
+   "move": "pull"
+  },
+  {
+   "say": "It lasts four minutes.",
+   "img": "out/jay/ep28/c5_stiff.png",
+   "key": "four",
+   "move": "snap",
+   "sfx": "pop"
+  },
+  {
+   "say": "The email loads. You relax. You lean back.",
+   "img": "out/jay/ep28/c6_relax.png",
+   "key": "relax",
+   "move": "push"
+  },
+  {
+   "say": "Oh fuck. Your soul leaves first.",
+   "img": "out/jay/ep28/c1_tip.png",
+   "key": "soul",
+   "move": "shake",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
