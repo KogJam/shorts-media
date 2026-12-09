@@ -1,0 +1,89 @@
+{
+ "id": "jay-ep29-bus-singing",
+ "title": "When You Sing Out Loud With Headphones In",
+ "hook": "POV: you sang out loud with headphones in",
+ "engine": "gemini",
+ "music_seed": 29,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You're singing on the bus. Out loud. With headphones in.",
+   "img": "out/jay/ep29/h1_sing.png",
+   "key": "loud",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "In your head, you sound like a Grammy winner.",
+   "img": "out/jay/ep29/h1_sing.png",
+   "key": "Grammy",
+   "move": "push"
+  },
+  {
+   "say": "Out loud, you sound like a goat stuck in a fence.",
+   "img": "out/jay/ep29/h1_sing.png",
+   "key": "goat",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "You open your eyes. The whole bus is staring. Holy shit.",
+   "img": "out/jay/ep29/h3_stare.png",
+   "key": "staring",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The driver turns the radio up. Self-defense.",
+   "img": "out/jay/ep29/h4_driver.png",
+   "key": "radio",
+   "move": "push"
+  },
+  {
+   "say": "You fake a phone call. Your phone is locked.",
+   "img": "out/jay/ep29/h5_fakecall.png",
+   "key": "locked",
+   "move": "pan_r"
+  },
+  {
+   "say": "Bro, you hit that high note like a dying kettle, you dumbass!",
+   "img": "out/jay/ep29/h6_theo.png",
+   "key": "kettle",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "You get off two stops early. Into the rain. With dignity.",
+   "img": "out/jay/ep29/h7_rain.png",
+   "key": "dignity",
+   "move": "pull"
+  },
+  {
+   "say": "One song. Quietly. You promise.",
+   "img": "out/jay/ep29/h7_rain.png",
+   "key": "promise",
+   "move": "push"
+  },
+  {
+   "say": "Then the chorus hits. And you're singing out loud. Again.",
+   "img": "out/jay/ep29/h8_street.png",
+   "key": "again",
+   "move": "shake",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

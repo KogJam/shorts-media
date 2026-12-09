@@ -1,0 +1,96 @@
+{
+ "id": "jay-ep30-handshake-hug",
+ "title": "When He Goes For A Handshake And You Go For A Hug",
+ "hook": "POV: he went for a handshake, you hugged",
+ "engine": "gemini",
+ "music_seed": 30,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "He went for a handshake. You went for a hug.",
+   "img": "out/jay/ep30/s1_hug.png",
+   "key": "hug",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Now his hand is stabbing you in the stomach.",
+   "img": "out/jay/ep30/s1_hug.png",
+   "key": "stomach",
+   "move": "push"
+  },
+  {
+   "say": "You panic. Fist bump. He panics. High five.",
+   "img": "out/jay/ep30/s2_fist.png",
+   "key": "panic",
+   "move": "pan_r"
+  },
+  {
+   "say": "You just punched his palm. Like a confused monkey.",
+   "img": "out/jay/ep30/s2_fist.png",
+   "key": "monkey",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then you both go for the hug. Too late. Heads collide.",
+   "img": "out/jay/ep30/s3_bonk.png",
+   "key": "heads",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Holy shit. It sounded like two coconuts.",
+   "img": "out/jay/ep30/s3_bonk.png",
+   "key": "coconuts",
+   "move": "push"
+  },
+  {
+   "say": "You pat his shoulder. Twice. Like a coach.",
+   "img": "out/jay/ep30/s4_pat.png",
+   "key": "coach",
+   "move": "pan_l"
+  },
+  {
+   "say": "Bro, that wasn't a greeting, that was a fucking car crash!",
+   "img": "jay/lib/theo_desk_cry_laugh.png",
+   "key": "crash",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then you remember. You're interviewing him.",
+   "img": "out/jay/ep30/s6_interview.png",
+   "key": "interviewing",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Interview's over. He holds out his hand.",
+   "img": "out/jay/ep30/s7_hand.png",
+   "key": "hand",
+   "move": "push"
+  },
+  {
+   "say": "And you go in for the hug.",
+   "img": "out/jay/ep30/s1_hug.png",
+   "key": "hug",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
