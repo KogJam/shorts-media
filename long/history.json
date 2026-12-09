@@ -152,5 +152,27 @@
   "duration_min": 9.51,
   "metricool_id": 456365733,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-09",
+  "id": "long-2026-12-09-blink",
+  "title": "Why Cats Slowly Blink at You (+9 More Animal Mysteries)",
+  "spec": "long/specs/2026-12-09-blink.json",
+  "chapters": [
+   "trend-why-huskies-have-blue-eyes",
+   "trend-why-chihuahuas-shake",
+   "trend-why-puppies-bite-everything",
+   "trend-why-chickens-bob-their-heads",
+   "trend-why-cat-ears-swivel",
+   "trend-snakes-dont-unhinge-their-jaws",
+   "trend-why-dogs-sniff-everything",
+   "trend-why-cats-hate-water",
+   "trend-why-dogs-circle-before-lying-down",
+   "trend-why-cats-slow-blink"
+  ],
+  "slot": "2026-12-09T18:07 Europe/Berlin",
+  "duration_min": 9.6,
+  "metricool_id": 460810379,
+  "thumbnail": true
  }
 ]

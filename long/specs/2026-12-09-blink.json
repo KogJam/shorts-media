@@ -1,0 +1,549 @@
+{
+ "id": "long-2026-12-09-blink",
+ "title": "Why Cats Slowly Blink at You (+9 More Animal Mysteries)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "IS YOUR CAT SMILING?",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "This snake swallowed a 59 kilogram antelope, whole. And its jaw never came unhinged.",
+   "q": "python snake",
+   "q2": "snake",
+   "clip": "/root/.cache/shorts_clips/44d70650ed5012ff.mp4",
+   "clip_id": 212324,
+   "clip2": "/root/.cache/shorts_clips/db671585b63018b9.mp4",
+   "clip2_id": 220923
+  },
+  {
+   "say": "A chicken that holds its head perfectly still while its body keeps walking. A dog nose that splits every breath into two lanes.",
+   "q": "chicken walking",
+   "q2": "dog nose",
+   "clip": "/root/.cache/shorts_clips/03432d567a969f18.mp4",
+   "clip_id": 10685,
+   "clip2": "/root/.cache/shorts_clips/d8ea73243e106b3a.mp4",
+   "clip2_id": 88028
+  },
+  {
+   "say": "Here are ten animal mysteries, counted down. And number one is something your cat might be doing to you right now. Stay for it, because you can answer back.",
+   "q": "cat eyes",
+   "q2": "cat face",
+   "clip": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip_id": 65438,
+   "clip2": "/root/.cache/shorts_clips/a448ca33c8c0599f.mp4",
+   "clip2_id": 141630
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Huskies' icy blue eyes",
+   "scenes": [
+    {
+     "say": "So many huskies stare at you with icy blue eyes. But here is the strange part. There is no blue pigment in those eyes at all.",
+     "q": "husky blue eyes",
+     "q2": "husky",
+     "clip": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4",
+     "clip_id": 45144,
+     "clip2": "/root/.cache/shorts_clips/aac5034415d02a5d.mp4",
+     "clip2_id": 40673
+    },
+    {
+     "say": "Blue eyes simply have less pigment. Light scatters inside the eye, a bit like it scatters in the sky, and that makes them look blue.",
+     "q": "blue sky",
+     "q2": "husky face",
+     "clip": "/root/.cache/shorts_clips/de8df2d1ac38782b.mp4",
+     "clip_id": 158384,
+     "clip2": "/root/.cache/shorts_clips/bc4683ba42bd308d.mp4",
+     "clip2_id": 111179
+    },
+    {
+     "say": "In 2018, scientists checked the DNA of more than 6,000 dogs, from cheek swabs their owners had sent in.",
+     "q": "husky dog",
+     "q2": "dog",
+     "clip": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+     "clip_id": 156318,
+     "clip2": "/root/.cache/shorts_clips/667ff37abd5038c8.mp4",
+     "clip2_id": 180682
+    },
+    {
+     "say": "In huskies they found an extra copied chunk of DNA on chromosome 18, right next to a gene that helps build the eye.",
+     "q": "dna",
+     "q2": "husky puppy",
+     "clip": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+     "clip_id": 6973,
+     "clip2": "/root/.cache/shorts_clips/d6ce685d2d7f9978.mp4",
+     "clip2_id": 218955
+    },
+    {
+     "say": "Just one copy can do it. The blue can be in both eyes, in one eye, or in only part of an eye.",
+     "q": "husky running",
+     "q2": "husky",
+     "clip": "/root/.cache/shorts_clips/5c824ef3bcb67e7e.mp4",
+     "clip_id": 77510,
+     "clip2": "/root/.cache/shorts_clips/b440d8aa3f149ff2.mp4",
+     "clip2_id": 216019
+    }
+   ]
+  },
+  {
+   "title": "Why Chihuahuas shake",
+   "scenes": [
+    {
+     "say": "The Chihuahua is the smallest recognized dog breed. Many weigh just one to six pounds. And many of them seem to shake all the time.",
+     "q": "chihuahua",
+     "q2": "small dog",
+     "clip": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+     "clip_id": 185938,
+     "clip2": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4",
+     "clip2_id": 37172
+    },
+    {
+     "say": "The reason is size. A tiny body has lots of skin for very little inside, so warmth escapes quickly.",
+     "q": "chihuahua dog",
+     "q2": "chihuahua puppy",
+     "clip": "/root/.cache/shorts_clips/8fa11efb4700e86e.mp4",
+     "clip_id": 320471,
+     "clip2": "/root/.cache/shorts_clips/d47f87dc0ba6b66d.mp4",
+     "clip2_id": 231679
+    },
+    {
+     "say": "Small dogs burn about 60 percent more energy per gram than big dogs. Add a thin coat and very little body fat, and they get cold fast.",
+     "q": "big dog small dog",
+     "q2": "dogs playing",
+     "clip": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+     "clip_id": 251873,
+     "clip2": "/root/.cache/shorts_clips/e4fbede2ccd118fd.mp4",
+     "clip2_id": 45588
+    },
+    {
+     "say": "Shivering is the fix. Their muscles twitch super fast to make heat. But they also shake from excitement or nerves, not only from the cold.",
+     "q": "small dog snow",
+     "q2": "chihuahua",
+     "clip": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4",
+     "clip_id": 37172,
+     "clip2": "/root/.cache/shorts_clips/8f583bd125c2d529.mp4",
+     "clip2_id": 264623
+    },
+    {
+     "say": "The breed is named after the Mexican state of Chihuahua, a warm place. Built for heat, not for snow. But the next animal has a very different problem: it bites everything.",
+     "q": "desert",
+     "clip": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4",
+     "clip_id": 37172
+    }
+   ]
+  },
+  {
+   "title": "Why puppies bite everything",
+   "scenes": [
+    {
+     "say": "Puppies bite absolutely everything. Shoes, cables, fingers. And it is not bad behavior. It is how they explore.",
+     "q": "puppy chewing",
+     "q2": "puppy",
+     "clip": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip_id": 77623,
+     "clip2": "/root/.cache/shorts_clips/c417fef378b0670d.mp4",
+     "clip2_id": 78199
+    },
+    {
+     "say": "Puppies use their mouths the way we use our hands. Their first teeth can show up at just two weeks old, 28 tiny teeth, so sharp they are called needle teeth.",
+     "q": "puppy teeth",
+     "q2": "puppies",
+     "clip": "/root/.cache/shorts_clips/22f0fbeade4da244.mp4",
+     "clip_id": 324284,
+     "clip2": "/root/.cache/shorts_clips/0182af2d627f8366.mp4",
+     "clip2_id": 146345
+    },
+    {
+     "say": "Around twelve to sixteen weeks, those baby teeth start falling out. By about six months, the adult teeth are in. About 42 of them. You have 32.",
+     "q": "puppy playing",
+     "q2": "dog teeth",
+     "clip": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4",
+     "clip_id": 111252,
+     "clip2": "/root/.cache/shorts_clips/ba263eb12b445cda.mp4",
+     "clip2_id": 111253
+    },
+    {
+     "say": "Chewing helps soothe the teething. And play is where the real lesson happens. Puppies learn how hard to bite by playing with other puppies.",
+     "q": "puppies playing",
+     "q2": "puppy toy",
+     "clip": "/root/.cache/shorts_clips/912e52d478e6d395.mp4",
+     "clip_id": 111254,
+     "clip2": "/root/.cache/shorts_clips/5f379238ea441c89.mp4",
+     "clip2_id": 111250
+    },
+    {
+     "say": "Bite too hard, and the other puppy yelps and stops playing. The biter learns: softer, or the fun ends. That is called bite inhibition.",
+     "q": "dogs playing",
+     "clip": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip_id": 77623
+    }
+   ]
+  },
+  {
+   "title": "Why chickens bob their heads",
+   "scenes": [
+    {
+     "say": "Chickens bob their heads when they walk. But here is the twist. They are not really bobbing at all.",
+     "q": "chicken walking",
+     "q2": "chicken",
+     "clip": "/root/.cache/shorts_clips/c58292a127a1ff81.mp4",
+     "clip_id": 88597,
+     "clip2": "/root/.cache/shorts_clips/fb16e187cec7e043.mp4",
+     "clip2_id": 7129
+    },
+    {
+     "say": "The head shoots forward, then freezes in place while the body catches up. During that freeze, the eyes get a sharp, clear picture.",
+     "q": "hen",
+     "q2": "rooster",
+     "clip": "/root/.cache/shorts_clips/99ceb86509ef386d.mp4",
+     "clip_id": 147982,
+     "clip2": "/root/.cache/shorts_clips/23c74bfc8019b11d.mp4",
+     "clip2_id": 139969
+    },
+    {
+     "say": "In 1978, researchers at Queen's University in Canada put pigeons on a treadmill. The birds walked, but the view around them never moved.",
+     "q": "pigeon walking",
+     "q2": "pigeon",
+     "clip": "/root/.cache/shorts_clips/eef6db6355a4d27b.mp4",
+     "clip_id": 144680,
+     "clip2": "/root/.cache/shorts_clips/f56032e38148641a.mp4",
+     "clip2_id": 95184
+    },
+    {
+     "say": "And the bobbing stopped. No moving world, no need to freeze. A walking pigeon does this five to eight times every second.",
+     "q": "pigeons",
+     "q2": "dove",
+     "clip": "/root/.cache/shorts_clips/39b4b0801cd4c2d1.mp4",
+     "clip_id": 120095,
+     "clip2": "/root/.cache/shorts_clips/9a75ae2af450cc83.mp4",
+     "clip2_id": 120097
+    },
+    {
+     "say": "It is built in image stabilization. But the next animal has its own built in radar, and it is sitting on top of its head.",
+     "q": "chicken",
+     "q2": "hen walking",
+     "clip": "/root/.cache/shorts_clips/4e63719b65e22371.mp4",
+     "clip_id": 190144,
+     "clip2": "/root/.cache/shorts_clips/9e1a334ae2c7b4a8.mp4",
+     "clip2_id": 118648
+    }
+   ]
+  },
+  {
+   "title": "Why cat ears swivel",
+   "scenes": [
+    {
+     "say": "Watch a cat's ears for a minute. They swivel like tiny radar dishes, sometimes in two different directions at once.",
+     "q": "cat ears",
+     "q2": "cat listening",
+     "clip": "/root/.cache/shorts_clips/e73963e7ee0325f8.mp4",
+     "clip_id": 85461,
+     "clip2": "/root/.cache/shorts_clips/24240e35e119c9b1.mp4",
+     "clip2_id": 39013
+    },
+    {
+     "say": "Each cat ear is moved by 32 muscles. Your ear has only six. That is why a cat can turn each ear on its own, about 180 degrees.",
+     "q": "cat face",
+     "q2": "cat",
+     "clip": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+     "clip_id": 180693,
+     "clip2": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+     "clip2_id": 2879
+    },
+    {
+     "say": "Now the wild part. Cats hear sounds around two octaves higher than people can, and about one octave higher than dogs.",
+     "q": "kitten",
+     "q2": "cat close up",
+     "clip": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+     "clip_id": 131919,
+     "clip2": "/root/.cache/shorts_clips/fdff2aa47f17b7ed.mp4",
+     "clip2_id": 143890
+    },
+    {
+     "say": "That matches the high squeaks of mice and rats, which we often cannot hear at all. So a cat can hear dinner moving inside a bush.",
+     "q": "mouse",
+     "q2": "cat hunting",
+     "clip": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+     "clip_id": 139660,
+     "clip2": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4",
+     "clip2_id": 139658
+    },
+    {
+     "say": "When your cat's ears snap around, it heard something you did not. But the next animal does something with its mouth that sounds impossible.",
+     "q": "cat ears",
+     "q2": "cat grass",
+     "clip": "/root/.cache/shorts_clips/eb0107d48d7d7202.mp4",
+     "clip_id": 4915,
+     "clip2": "/root/.cache/shorts_clips/cb8dc48de6ed1436.mp4",
+     "clip2_id": 64931
+    }
+   ]
+  },
+  {
+   "title": "Snakes don't unhinge their jaws",
+   "scenes": [
+    {
+     "say": "You have probably heard that snakes unhinge their jaws to swallow big meals. They do not. Their jaws never dislocate.",
+     "q": "snake",
+     "q2": "snake head",
+     "clip": "/root/.cache/shorts_clips/d4c6a143a8f3faec.mp4",
+     "clip_id": 173405,
+     "clip2": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4",
+     "clip2_id": 143409
+    },
+    {
+     "say": "The trick is in the lower jaw. It is two separate halves, joined at the front by an elastic ligament, so the two sides spread apart.",
+     "q": "python",
+     "q2": "snake mouth",
+     "clip": "/root/.cache/shorts_clips/9e0ffc09aeeda1c5.mp4",
+     "clip_id": 173143,
+     "clip2": "/root/.cache/shorts_clips/9c4bfa88685da79f.mp4",
+     "clip2_id": 234909
+    },
+    {
+     "say": "The skull has about 30 bones, and some of them move independently. So the snake walks its jaws over its meal, one side, then the other.",
+     "q": "snake head",
+     "q2": "reptile snake",
+     "clip": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4",
+     "clip_id": 143409,
+     "clip2": "/root/.cache/shorts_clips/663f0c1caf407d96.mp4",
+     "clip2_id": 163305
+    },
+    {
+     "say": "That is how one African rock python swallowed a whole impala, about 59 kilograms, in one piece.",
+     "q": "impala",
+     "q2": "python snake",
+     "clip": "/root/.cache/shorts_clips/7d3bda373377ff1d.mp4",
+     "clip_id": 81467,
+     "clip2": "/root/.cache/shorts_clips/8b273aaf24501826.mp4",
+     "clip2_id": 363660
+    },
+    {
+     "say": "And how does it breathe with its mouth full? A snake can push its airway opening out to the side of its mouth, like a built in snorkel.",
+     "q": "cobra",
+     "q2": "snake close up",
+     "clip": "/root/.cache/shorts_clips/adb37705965ef632.mp4",
+     "clip_id": 65301,
+     "clip2": "/root/.cache/shorts_clips/21872cdbf27f9e56.mp4",
+     "clip2_id": 65302
+    }
+   ]
+  },
+  {
+   "title": "Why dogs sniff everything",
+   "scenes": [
+    {
+     "say": "Your dog sniffs absolutely everything. And its nose is said to be ten thousand to one hundred thousand times better than yours.",
+     "q": "dog sniffing",
+     "q2": "dog nose",
+     "clip": "/root/.cache/shorts_clips/3e6525d5605fae55.mp4",
+     "clip_id": 28336,
+     "clip2": "/root/.cache/shorts_clips/c91290a448618a02.mp4",
+     "clip2_id": 77626
+    },
+    {
+     "say": "You have about six million smell sensors. A dog has up to 300 million. And the part of the brain that sorts smells is about 40 times bigger than ours.",
+     "q": "dog nose close up",
+     "q2": "beagle",
+     "clip": "/root/.cache/shorts_clips/bce16692343490ab.mp4",
+     "clip_id": 98818,
+     "clip2": "/root/.cache/shorts_clips/c3a1f26c7bab5877.mp4",
+     "clip2_id": 57179
+    },
+    {
+     "say": "Inside the nose, air splits into a breathing lane and a smelling lane. Old air leaves through the side slits, so it does not mix with new smells.",
+     "q": "dog nose",
+     "q2": "dog sniffing ground",
+     "clip": "/root/.cache/shorts_clips/90de271bc47412bc.mp4",
+     "clip_id": 40357,
+     "clip2": "/root/.cache/shorts_clips/fb35737c98678ca7.mp4",
+     "clip2_id": 49330
+    },
+    {
+     "say": "Here is a bonus. The pattern of bumps on a dog's nose is unique, like your fingerprint. It is fully formed by about two months old.",
+     "q": "puppy",
+     "clip": "/root/.cache/shorts_clips/2a33fb8710d40f97.mp4",
+     "clip_id": 37470
+    },
+    {
+     "say": "So every walk is like reading the news. But the next animal hates one thing more than anything, and it is not what you think.",
+     "q": "dog park",
+     "clip": "/root/.cache/shorts_clips/c91290a448618a02.mp4",
+     "clip_id": 77626
+    }
+   ]
+  },
+  {
+   "title": "Why cats hate water",
+   "scenes": [
+    {
+     "say": "Most cats hate getting wet. But it is not really the water they hate. It is what water does to their fur.",
+     "q": "cat drinking water",
+     "q2": "cat",
+     "clip": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+     "clip_id": 179212,
+     "clip2": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+     "clip2_id": 39009
+    },
+    {
+     "say": "Wet fur soaks up water and gets heavy, so the cat moves slower. And it takes a long time to dry, which feels cold and uncomfortable.",
+     "q": "cat licking",
+     "q2": "cat grooming fur",
+     "clip": "/root/.cache/shorts_clips/53d4a548489b6d89.mp4",
+     "clip_id": 76496,
+     "clip2": "/root/.cache/shorts_clips/6d084512d4d0780d.mp4",
+     "clip2_id": 32037
+    },
+    {
+     "say": "Their ancestor, the African wildcat, mostly lives in dry places. And water can mask a cat's own scent, the smell that makes it feel at home.",
+     "q": "wildcat",
+     "q2": "desert",
+     "clip": "/root/.cache/shorts_clips/cb8f9087110590db.mp4",
+     "clip_id": 140768,
+     "clip2": "/root/.cache/shorts_clips/044cb2f65bace59c.mp4",
+     "clip2_id": 134362
+    },
+    {
+     "say": "But not every cat hates it. Tigers swim to cool off and to hunt. The fishing cat of Asia scoops fish out of the water with slightly webbed paws.",
+     "q": "tiger swimming",
+     "q2": "tiger water",
+     "clip": "/root/.cache/shorts_clips/238db6b865553b76.mp4",
+     "clip_id": 359868,
+     "clip2": "/root/.cache/shorts_clips/cb44b68f38aa3dce.mp4",
+     "clip2_id": 328051
+    },
+    {
+     "say": "And the Turkish Van has a waterproof coat. In its home region, it has been called the swimming cat. So it is not the water itself. It is the wet fur.",
+     "q": "turkish van cat",
+     "q2": "cat white",
+     "clip": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+     "clip_id": 39009,
+     "clip2": "/root/.cache/shorts_clips/614ac4f50524c04f.mp4",
+     "clip2_id": 129992
+    }
+   ]
+  },
+  {
+   "title": "Why dogs spin before lying down",
+   "scenes": [
+    {
+     "say": "Your dog spins in a circle before it finally lies down. A psychologist actually tested why, with 62 dogs and two kinds of floor.",
+     "q": "dog lying down",
+     "q2": "dog bed",
+     "clip": "/root/.cache/shorts_clips/08b759cf1c7ad1d2.mp4",
+     "clip_id": 127622,
+     "clip2": "/root/.cache/shorts_clips/bd566056d0718427.mp4",
+     "clip2_id": 20608
+    },
+    {
+     "say": "On a smooth, flat mat, only about one in five dogs turned a full circle. On a lumpy shag rug, 55 percent did. Nearly three times as many.",
+     "q": "dog indoors",
+     "q2": "dog lying floor",
+     "clip": "/root/.cache/shorts_clips/f10f3e91256e5583.mp4",
+     "clip_id": 47893,
+     "clip2": "/root/.cache/shorts_clips/edb00409806ca3e8.mp4",
+     "clip2_id": 62488
+    },
+    {
+     "say": "So circling seems to build a little nest. Wild ancestors may have trampled down grass, brush or snow to make a flat, soft bed.",
+     "q": "wolf",
+     "q2": "tall grass",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+     "clip2_id": 103275
+    },
+    {
+     "say": "It may also chase out snakes and bugs hiding in the grass. And curling into a tight ball keeps body heat in on cold nights.",
+     "q": "dog sleeping curled",
+     "q2": "dog sleeping",
+     "clip": "/root/.cache/shorts_clips/196e8335af57306e.mp4",
+     "clip_id": 234409,
+     "clip2": "/root/.cache/shorts_clips/1571abf611fecd0b.mp4",
+     "clip2_id": 45587
+    },
+    {
+     "say": "Your sofa has no grass, but the instinct stayed. And now, number one. It is a tiny signal your cat may be sending you every day.",
+     "q": "dog sofa",
+     "q2": "cat sofa",
+     "clip": "/root/.cache/shorts_clips/e6e54eaf3a16058f.mp4",
+     "clip_id": 65530,
+     "clip2": "/root/.cache/shorts_clips/2123f1c6f578492c.mp4",
+     "clip2_id": 15304
+    }
+   ]
+  },
+  {
+   "title": "Why cats slowly blink at you",
+   "scenes": [
+    {
+     "say": "Your cat looks at you, narrows its eyes, and slowly closes them. Scientists call this the slow blink. And it may be the closest thing a cat has to a smile.",
+     "q": "cat sleepy eyes",
+     "q2": "cat closeup",
+     "clip": "/root/.cache/shorts_clips/43d572a54ff8ef48.mp4",
+     "clip_id": 150872,
+     "clip2": "/root/.cache/shorts_clips/99cc9755d2742721.mp4",
+     "clip2_id": 374072
+    },
+    {
+     "say": "In a study published in 2020, owners slow blinked at their cats. The cats blinked back much more than when their owners just sat there.",
+     "q": "cat owner",
+     "q2": "cat face",
+     "clip": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+     "clip_id": 85464,
+     "clip2": "/root/.cache/shorts_clips/302b199864579645.mp4",
+     "clip2_id": 210511
+    },
+    {
+     "say": "Then a stranger tried it on 24 other cats. They blinked back too, and were more likely to walk up to the stranger's open hand.",
+     "q": "cat portrait",
+     "q2": "cat face close",
+     "clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+     "clip_id": 2879,
+     "clip2": "/root/.cache/shorts_clips/873d603e5dac3db9.mp4",
+     "clip2_id": 94323
+    },
+    {
+     "say": "Why would this work? For many animals, a long unbroken stare can feel like a threat. Researchers think the slow blink may have started as a way to break that stare.",
+     "q": "cat staring",
+     "q2": "cat close up",
+     "clip": "/root/.cache/shorts_clips/bd9680b768837b9f.mp4",
+     "clip_id": 130789,
+     "clip2": "/root/.cache/shorts_clips/bd4807c9a20845ac.mp4",
+     "clip2_id": 336178
+    },
+    {
+     "say": "So try it. Narrow your eyes like a relaxed smile, then close them for a second or two. If your cat blinks back, that is a friendly, relaxed hello.",
+     "q": "cat relaxed",
+     "q2": "sleepy cat",
+     "clip": "/root/.cache/shorts_clips/dfdc154128a8f8c0.mp4",
+     "clip_id": 35733,
+     "clip2": "/root/.cache/shorts_clips/53d4a548489b6d89.mp4",
+     "clip2_id": 76496
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The snorkeling snake, the frozen chicken head, or the cat smile? Tell me in the comments.",
+   "q": "animals",
+   "q2": "cat and dog",
+   "clip": "/root/.cache/shorts_clips/699a5d9e4180c554.mp4",
+   "clip_id": 188861,
+   "clip2": "/root/.cache/shorts_clips/e7bb3c5dc83da02b.mp4",
+   "clip2_id": 233037
+  },
+  {
+   "say": "And if you want more animal mysteries explained, subscribe. There is a new one every few days. Now go slow blink at your cat.",
+   "q": "kitten",
+   "q2": "cat playing",
+   "clip": "/root/.cache/shorts_clips/2bbee0a9745d2ce9.mp4",
+   "clip_id": 133587,
+   "clip2": "/root/.cache/shorts_clips/e1d3c63713e79be0.mp4",
+   "clip2_id": 161726
+  }
+ ]
+}
