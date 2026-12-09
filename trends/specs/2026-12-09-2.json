@@ -1,0 +1,183 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-doggy-paddle-not-a-trot",
+ "hook": "Do dogs trot in water?",
+ "title": "The Doggy Paddle Isn't a Trot (Scientists Filmed It) #shorts",
+ "description": "A scientist filmed 8 swimming dogs from 6 breeds underwater, from a Yorkie to a Newfoundland. Every one used the same stroke: legs sweep down and back, then slide forward tucked close to cut drag. Flat-faced, barrel-chested, short-legged breeds like bulldogs and pugs struggle to stay afloat.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #swimming #shorts",
+ "tags": [
+  "doggy paddle",
+  "how do dogs swim",
+  "dog swimming",
+  "puppy swimming",
+  "dog facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Do dogs really just trot through water?",
+   "clip_id": 77504,
+   "clip2_id": 20843,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f14ec04e82ad5a1a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4506538d86cceea1.mp4"
+  },
+  {
+   "say": "A scientist filmed eight swimming dogs underwater to find out.",
+   "clip_id": 111257,
+   "clip2_id": 111253,
+   "items": [
+    {
+     "emoji": "🎥",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "UNDERWATER CAM",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/d73a8ec776084ad0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ba263eb12b445cda.mp4"
+  },
+  {
+   "say": "Six breeds, from a tiny Yorkie to a huge Newfoundland.",
+   "clip_id": 44123,
+   "clip2_id": 20649,
+   "number": {
+    "value": 6,
+    "prefix": "",
+    "suffix": "",
+    "label": "BREEDS TESTED",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/b3744451fe9a42a4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ed820e208de9aa09.mp4"
+  },
+  {
+   "say": "Surprise: it's not a normal trot. The strides are longer and faster.",
+   "clip_id": 45373,
+   "clip2_id": 20552,
+   "punch": "NOT A TROT",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "inset_id": 111253,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/4a0bf980cbbe78f5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fdfa619ccdf222e3.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ba263eb12b445cda.mp4"
+  },
+  {
+   "say": "Each leg sweeps down and back, then slides forward, tucked close to cut drag.",
+   "clip_id": 111253,
+   "clip2_id": 111257,
+   "items": [
+    {
+     "emoji": "🌊",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "DOWN AND BACK",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/ba263eb12b445cda.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d73a8ec776084ad0.mp4"
+  },
+  {
+   "say": "And every breed, big or small, used that same stroke.",
+   "clip_id": 120522,
+   "clip2_id": 4727,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/50e6d513411c9474.mp4"
+  },
+  {
+   "say": "But bulldogs and pugs, with flat faces, barrel chests and short legs, struggle to stay afloat.",
+   "clip_id": 132645,
+   "clip2_id": 180682,
+   "items": [
+    {
+     "emoji": "🛟",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "inset_id": 77624,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/3cc5e13239d81610.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/667ff37abd5038c8.mp4",
+   "inset_path": "/root/.cache/shorts_clips/84811c26f620ac9a.mp4"
+  },
+  {
+   "say": "So no, dogs don't just trot through water. The doggy paddle is its own move.",
+   "clip_id": 20843,
+   "clip2_id": 77504,
+   "punch": "DOGGY PADDLE",
+   "punch_delay": 2.6,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/4506538d86cceea1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f14ec04e82ad5a1a.mp4"
+  }
+ ],
+ "credits": [
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-77504/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-20843/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111257/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111253/",
+  "Nightwolfone (Pixabay): https://pixabay.com/videos/id-44123/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-20649/",
+  "Nightwolfone (Pixabay): https://pixabay.com/videos/id-45373/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-20552/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111253/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111253/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111257/",
+  "sharkolot (Pixabay): https://pixabay.com/videos/id-120522/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4727/",
+  "vistagrandy (Pixabay): https://pixabay.com/videos/id-132645/",
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180682/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77624/",
+  "AndyFaeth (Pixabay): https://pixabay.com/videos/id-20843/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-77504/"
+ ]
+}

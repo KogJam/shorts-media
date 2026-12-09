@@ -1,0 +1,191 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-bring-dead-animals",
+ "hook": "Why the dead 'gifts'?",
+ "title": "Why Cats Bring You Dead Animals (You're Their Bad Kitten) #shorts",
+ "description": "In a KittyCam study of 55 pet cats, only 23% of kills were brought home; 49% were left behind and 28% eaten, and lizards were the top prey. Scientists think bringing prey home is maternal: mother cats carry prey to kittens to feed and teach them, so your cat may treat you like a not-so-skilled kitten.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #catlovers #shorts",
+ "tags": [
+  "cats",
+  "why do cats bring dead animals",
+  "cat gifts",
+  "cat hunting",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your cat bring you dead animals?",
+   "clip_id": 179212,
+   "clip2_id": 21160,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af9af0e76afa1729.mp4"
+  },
+  {
+   "say": "Cats wearing tiny cameras showed only 23 percent of their kills ever made it home.",
+   "clip_id": 161128,
+   "clip2_id": 34993,
+   "number": {
+    "value": 23,
+    "prefix": "",
+    "suffix": "%",
+    "label": "OF KILLS BROUGHT HOME",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d70c4d3e20b8ce72.mp4"
+  },
+  {
+   "say": "About half were left where they were caught, and 28 percent were eaten.",
+   "clip_id": 65809,
+   "clip2_id": 139658,
+   "items": [
+    {
+     "emoji": "🍽️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d997bd6b9496afbc.mp4"
+  },
+  {
+   "say": "Lizards topped the menu, ahead of mice and birds.",
+   "clip_id": 127153,
+   "clip2_id": 139660,
+   "items": [
+    {
+     "emoji": "🦎",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "LIZARDS",
+   "punch_delay": 1.0,
+   "punch_y": 0.66,
+   "inset_id": 65809,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/2881c3141b134299.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  },
+  {
+   "say": "So why carry anything home? Scientists think it's a mother's instinct.",
+   "clip_id": 67397,
+   "clip2_id": 78157,
+   "punch": "MOM MODE",
+   "punch_delay": 2.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/d7595007dc8bf94d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c1c0314cf6bf40fc.mp4"
+  },
+  {
+   "say": "Mother cats bring prey back to feed their kittens and teach them to hunt.",
+   "clip_id": 78156,
+   "clip2_id": 132065,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e336d2cba02dad60.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/89c9a40b5322cddc.mp4"
+  },
+  {
+   "say": "Your cat may see you as a not so skilled kitten.",
+   "clip_id": 3092,
+   "clip2_id": 143890,
+   "items": [
+    {
+     "emoji": "😹",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BAD KITTEN",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "inset_id": 132065,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fdff2aa47f17b7ed.mp4",
+   "inset_path": "/root/.cache/shorts_clips/89c9a40b5322cddc.mp4"
+  },
+  {
+   "say": "And home feels safe for eating. That's why your cat brings you dead animals.",
+   "clip_id": 256770,
+   "clip2_id": 2360,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9146c9821089724b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5b8a8c44750e1b6f.mp4"
+  }
+ ],
+ "credits": [
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "dmclausen (Pixabay): https://pixabay.com/videos/id-21160/",
+  "pruslee (Pixabay): https://pixabay.com/videos/id-161128/",
+  "VegaPro_electrozapchasti (Pixabay): https://pixabay.com/videos/id-34993/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139658/",
+  "adege (Pixabay): https://pixabay.com/videos/id-127153/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139660/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "yunusgurel (Pixabay): https://pixabay.com/videos/id-67397/",
+  "My_movie (Pixabay): https://pixabay.com/videos/id-78157/",
+  "My_movie (Pixabay): https://pixabay.com/videos/id-78156/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132065/",
+  "Julianza (Pixabay): https://pixabay.com/videos/id-3092/",
+  "JawadAliKhan (Pixabay): https://pixabay.com/videos/id-143890/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132065/",
+  "u_gf9u0fzu5z (Pixabay): https://pixabay.com/videos/id-256770/",
+  "garycunliffe (Pixabay): https://pixabay.com/videos/id-2360/"
+ ]
+}

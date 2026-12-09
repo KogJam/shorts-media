@@ -1,0 +1,194 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-chihuahuas-shake",
+ "hook": "Why do Chihuahuas shake?",
+ "title": "Why Chihuahuas Shake So Much (Tiny Body, Big Heat Loss) #shorts",
+ "description": "Chihuahuas lose heat fast: a tiny body has lots of skin for very little volume, small dogs burn about 60% more energy per gram than big dogs, and they have thin coats and little body fat. Shivering is muscles twitching to make heat, and excitement or nerves can trigger it too.\n\nFollow for what's trending, explained!\n\n#chihuahua #dogfacts #animalfacts #dogs #shorts",
+ "tags": [
+  "chihuahua",
+  "why do chihuahuas shake",
+  "chihuahua shaking",
+  "small dogs",
+  "dog facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do Chihuahuas shake so much?",
+   "clip_id": 185938,
+   "clip2_id": 37172,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4"
+  },
+  {
+   "say": "Tiny body, big problem: they lose heat much faster than big dogs.",
+   "clip_id": 229565,
+   "clip2_id": 246372,
+   "punch": "HEAT LOSS",
+   "punch_delay": 2.2,
+   "punch_y": 0.66,
+   "inset_id": 231913,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/dd7f69e3bcd88bc7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/95be0fe8a6bd2d93.mp4",
+   "inset_path": "/root/.cache/shorts_clips/342e16c8cf09204b.mp4"
+  },
+  {
+   "say": "A small body has lots of skin for very little inside, so warmth escapes quickly.",
+   "clip_id": 189876,
+   "clip2_id": 156318,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f0ae316f5f9981ce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4"
+  },
+  {
+   "say": "Small dogs burn about 60 percent more energy per gram than big dogs.",
+   "clip_id": 280600,
+   "clip2_id": 154222,
+   "number": {
+    "value": 60,
+    "prefix": "",
+    "suffix": "%",
+    "label": "MORE ENERGY PER GRAM",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/6c590ed049407126.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8f354b5f7afb4952.mp4"
+  },
+  {
+   "say": "Add a thin coat and very little body fat, and they get cold fast.",
+   "clip_id": 320471,
+   "clip2_id": 111252,
+   "items": [
+    {
+     "emoji": "🧥",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "THIN COAT",
+   "punch_delay": 1.4,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/8fa11efb4700e86e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4"
+  },
+  {
+   "say": "Shivering is the fix: their muscles twitch super fast to make heat.",
+   "clip_id": 26314,
+   "clip2_id": 4740,
+   "items": [
+    {
+     "emoji": "🔥",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BODY HEATER",
+   "punch_delay": 1.6,
+   "punch_y": 0.66,
+   "inset_id": 37172,
+   "inset_x": 0.72,
+   "inset_y": 0.37,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/b111f6e721e7ebe2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/086b5e02ba5bdfb7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c03ca88833305ef5.mp4"
+  },
+  {
+   "say": "They also shake from excitement or nerves, not only from the cold.",
+   "clip_id": 327638,
+   "clip2_id": 4727,
+   "items": [
+    {
+     "emoji": "🤩",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/d870f3e12483d238.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/50e6d513411c9474.mp4"
+  },
+  {
+   "say": "Chihuahuas come from warm Mexico, built for heat, not cold. That's why Chihuahuas shake so much.",
+   "clip_id": 140757,
+   "clip2_id": 246372,
+   "items": [
+    {
+     "emoji": "🌵",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "punch": "BUILT FOR HEAT",
+   "punch_delay": 1.8,
+   "punch_y": 0.66,
+   "clip_path": "/root/.cache/shorts_clips/e9002354df3e659f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/95be0fe8a6bd2d93.mp4"
+  }
+ ],
+ "credits": [
+  "zekibnc (Pixabay): https://pixabay.com/videos/id-185938/",
+  "Danil_Shostak (Pixabay): https://pixabay.com/videos/id-37172/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-229565/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-246372/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-231913/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-189876/",
+  "u_5zxqd0533a (Pixabay): https://pixabay.com/videos/id-156318/",
+  "jelena2810 (Pixabay): https://pixabay.com/videos/id-280600/",
+  "u_0mmyo8wwcs (Pixabay): https://pixabay.com/videos/id-154222/",
+  "kallydru (Pixabay): https://pixabay.com/videos/id-320471/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111252/",
+  "wcw6900 (Pixabay): https://pixabay.com/videos/id-26314/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4740/",
+  "Danil_Shostak (Pixabay): https://pixabay.com/videos/id-37172/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-327638/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4727/",
+  "JoshuaWoroniecki (Pixabay): https://pixabay.com/videos/id-140757/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-246372/"
+ ]
+}
