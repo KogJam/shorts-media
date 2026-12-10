@@ -1,0 +1,96 @@
+{
+ "id": "jay-ep31-front-camera",
+ "title": "When The Camera Opens On Front Camera",
+ "hook": "POV: the camera opened on front camera",
+ "engine": "gemini",
+ "music_seed": 31,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You open the camera. Front camera. From below.",
+   "img": "out/jay/ep31/h1_below.png",
+   "key": "below",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Four chins. A forehead with its own weather.",
+   "img": "out/jay/ep31/h1_below.png",
+   "key": "chins",
+   "move": "push"
+  },
+  {
+   "say": "Your own face just jump-scared you.",
+   "img": "out/jay/ep31/h2_flinch.png",
+   "key": "jump-scared",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "You only wanted a video of a cute dog.",
+   "img": "out/jay/ep31/h3_dog.png",
+   "key": "dog",
+   "move": "pan_r"
+  },
+  {
+   "say": "The dog saw your face. And left.",
+   "img": "out/jay/ep31/h4_dog_leave.png",
+   "key": "left",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Oh, and you hit record. Eleven seconds of chin.",
+   "img": "out/jay/ep31/h5_record.png",
+   "key": "chin",
+   "move": "push"
+  },
+  {
+   "say": "The shared album syncs. With Theo.",
+   "img": "out/jay/ep31/h6_theo_sync.png",
+   "key": "Theo",
+   "move": "pull"
+  },
+  {
+   "say": "Bro, you look like a potato that saw a ghost, you dumbass!",
+   "img": "out/jay/ep31/h6_theo_sync.png",
+   "key": "potato",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "It's his lock screen now. For fuck's sake.",
+   "img": "out/jay/ep31/h7_lockscreen.png",
+   "key": "lock",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Time for revenge. A heroic selfie.",
+   "img": "out/jay/ep31/h8_pose.png",
+   "key": "heroic",
+   "move": "push"
+  },
+  {
+   "say": "You open the camera. Front camera. From below. Again.",
+   "img": "out/jay/ep31/h1_below.png",
+   "key": "again",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

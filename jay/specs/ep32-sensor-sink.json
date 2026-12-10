@@ -1,0 +1,98 @@
+{
+ "id": "jay-ep32-sensor-sink",
+ "title": "When The Sensor Sink Ignores Only You",
+ "hook": "POV: the sensor sink ignores only you",
+ "engine": "gemini",
+ "music_seed": 32,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "The sensor sink ignores you. Only you.",
+   "img": "out/jay/ep32/s1_sink.png",
+   "key": "ignores",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You wave. Nothing. You wave slower. Like a wizard.",
+   "img": "out/jay/ep32/s1_sink.png",
+   "key": "wizard",
+   "move": "push"
+  },
+  {
+   "say": "The guy next to you just exists. Water. Instantly.",
+   "img": "out/jay/ep32/s3_switch.png",
+   "key": "instantly",
+   "move": "pan_l",
+   "sfx": "impact"
+  },
+  {
+   "say": "You move to his sink. It dies. Out of spite.",
+   "img": "out/jay/ep32/s4_jazz.png",
+   "key": "spite",
+   "move": "snap",
+   "sfx": "pop"
+  },
+  {
+   "say": "Now you're doing jazz hands at a faucet.",
+   "img": "out/jay/ep32/s4_jazz.png",
+   "key": "jazz",
+   "move": "shake"
+  },
+  {
+   "say": "Bro, even the sink thinks you're a ghost, you clown!",
+   "img": "out/jay/ep32/s5_theo.png",
+   "key": "ghost",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "The soap works. Now your hands are soapy. And doomed.",
+   "img": "out/jay/ep32/s6_soap.png",
+   "key": "doomed",
+   "move": "push"
+  },
+  {
+   "say": "The hand dryer? Also dead. Holy shit.",
+   "img": "out/jay/ep32/s7_dryer.png",
+   "key": "dryer",
+   "move": "pan_r",
+   "sfx": "impact"
+  },
+  {
+   "say": "You wipe your hands on your jeans like a damn caveman.",
+   "img": "out/jay/ep32/s8_jeans.png",
+   "key": "caveman",
+   "move": "snap",
+   "sfx": "pop"
+  },
+  {
+   "say": "Finally, the exit. The automatic door doesn't open.",
+   "img": "out/jay/ep32/s9_door.png",
+   "key": "door",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "And the door ignores you too. Only you.",
+   "img": "out/jay/ep32/s9_door.png",
+   "key": "only",
+   "move": "shake",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
