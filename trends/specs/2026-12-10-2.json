@@ -1,0 +1,193 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-moths-fly-into-lights",
+ "hook": "Why do moths fly into lights?",
+ "title": "Why Moths Fly Into Lights (They're Not Attracted to Them) #shorts",
+ "description": "Moths aren't drawn to lamps from far away, they get trapped once they're close. A 2024 Nature Communications study filmed insects in the lab and in Costa Rica: flying insects keep their back turned to the brightest light, which used to be the sky. Near a lamp that tilts them into orbits, stalls and upside-down crashes.\n\nFollow for what's trending, explained!\n\n#moths #insects #animalfacts #nature #shorts",
+ "tags": [
+  "why do moths fly into lights",
+  "moths",
+  "insects",
+  "light pollution",
+  "animal facts",
+  "nature",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do moths fly into lights?",
+   "clip_id": 3706,
+   "clip2_id": 172452,
+   "items": [
+    {
+     "emoji": "💡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/07b69daacb7832ac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a1d2c66b69271588.mp4"
+  },
+  {
+   "say": "Here's the twist: they aren't attracted to the light. They get trapped by it.",
+   "clip_id": 90453,
+   "clip2_id": 75100,
+   "punch": "TRAPPED",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/a1d773fbae42e662.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/368cd85658877f20.mp4"
+  },
+  {
+   "say": "In 2024, scientists tracked 5 kinds of insects around lamps, and wild ones in Costa Rica.",
+   "clip_id": 302962,
+   "clip2_id": 280856,
+   "number": {
+    "value": 5,
+    "label": "insect species tracked",
+    "y": 0.55,
+    "delay": 1.2
+   },
+   "inset_id": 119597,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/50fe6d50a5527d1b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6bd97c97192d9094.mp4",
+   "inset_path": "/root/.cache/shorts_clips/49825b94d76dec0e.mp4"
+  },
+  {
+   "say": "For millions of years, the brightest thing at night was the sky above.",
+   "clip_id": 6962,
+   "clip2_id": 22555,
+   "items": [
+    {
+     "emoji": "🌙",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "float",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/26694d5be4bedc05.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2afdc3d84bc3c00d.mp4"
+  },
+  {
+   "say": "So flying insects keep their back turned toward the light. That tells them which way is up.",
+   "clip_id": 205561,
+   "clip2_id": 29238,
+   "items": [
+    {
+     "emoji": "⬆️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "punch": "BACK TO LIGHT",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/5443c23d9739a4a9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/20ceff6db53bb528.mp4"
+  },
+  {
+   "say": "But a lamp isn't up. They tilt toward it and circle in endless orbits.",
+   "clip_id": 11186,
+   "clip2_id": 248162,
+   "items": [
+    {
+     "emoji": "🔄",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "spin",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "punch": "ORBIT",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/0327701e54e292ee.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/96ea4dc018ddec26.mp4"
+  },
+  {
+   "say": "Right below the bulb, some even flip upside down and crash.",
+   "clip_id": 21781,
+   "clip2_id": 73848,
+   "items": [
+    {
+     "emoji": "🙃",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "punch": "UPSIDE DOWN",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "inset_id": 119636,
+   "inset_x": 0.72,
+   "inset_y": 0.36,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/cdcaf2ca8f87e713.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c10669d21e4373e9.mp4",
+   "inset_path": "/root/.cache/shorts_clips/26ba235463c1aca6.mp4"
+  },
+  {
+   "say": "Their sky compass points at the bulb, and that's why moths fly into lights.",
+   "clip_id": 123610,
+   "clip2_id": 119636,
+   "items": [
+    {
+     "emoji": "🧭",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 0.16,
+     "anim": "spin",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3adfa3093a474fee.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/26ba235463c1aca6.mp4"
+  }
+ ],
+ "credits": [
+  "Lovemyfamily (Pixabay): https://pixabay.com/videos/id-3706/",
+  "adege (Pixabay): https://pixabay.com/videos/id-172452/",
+  "ZAIDoopro (Pixabay): https://pixabay.com/videos/id-90453/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-75100/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-302962/",
+  "nuwaus (Pixabay): https://pixabay.com/videos/id-280856/",
+  "VarsYNemo (Pixabay): https://pixabay.com/videos/id-119597/",
+  "TeeFarm (Pixabay): https://pixabay.com/videos/id-6962/",
+  "adege (Pixabay): https://pixabay.com/videos/id-22555/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-205561/",
+  "Dans4 (Pixabay): https://pixabay.com/videos/id-29238/",
+  "klimkin (Pixabay): https://pixabay.com/videos/id-11186/",
+  "Joe_hackney (Pixabay): https://pixabay.com/videos/id-248162/",
+  "kieutruongphoto (Pixabay): https://pixabay.com/videos/id-21781/",
+  "JustYøu (Pixabay): https://pixabay.com/videos/id-73848/",
+  "adege (Pixabay): https://pixabay.com/videos/id-119636/",
+  "adege (Pixabay): https://pixabay.com/videos/id-123610/",
+  "adege (Pixabay): https://pixabay.com/videos/id-119636/"
+ ]
+}

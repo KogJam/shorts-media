@@ -1,0 +1,211 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-wag-tails",
+ "hook": "Why do dogs wag their tails?",
+ "title": "Why Dogs Wag Their Tails (Left vs Right Means Something) #shorts",
+ "description": "A wagging tail isn't always a happy tail. In a 2007 study of 30 dogs, tails swung more to the right for their owners and more to the left for a big unfamiliar dog. In 2013, dogs watching a left wag got more stressed and their heart rates went up.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #dogbehavior #shorts",
+ "tags": [
+  "why do dogs wag their tails",
+  "dog tail wagging",
+  "dog behavior",
+  "dog facts",
+  "animal facts",
+  "dogs",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do dogs wag their tails?",
+   "clip_id": 109817,
+   "clip2_id": 14869,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f73a282e5da41be1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/39be2e0ca5063b24.mp4"
+  },
+  {
+   "say": "Not always because they're happy. The direction of the wag matters.",
+   "clip_id": 37130,
+   "clip2_id": 10820,
+   "punch": "DIRECTION",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/90dcf8107c7f478d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a1976e449504d002.mp4"
+  },
+  {
+   "say": "In 2007, Italian scientists filmed 30 pet dogs and tracked every wag.",
+   "clip_id": 132355,
+   "clip2_id": 111268,
+   "number": {
+    "value": 30,
+    "label": "dogs filmed",
+    "y": 0.55,
+    "delay": 1.4
+   },
+   "inset_id": 109817,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/0af119a5cea3e194.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/adfbc9bd5a7016de.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f73a282e5da41be1.mp4"
+  },
+  {
+   "say": "When a dog saw its owner, the tail swung more to the right.",
+   "clip_id": 280600,
+   "clip2_id": 45934,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pulse",
+     "delay": 0.6,
+     "cross": false
+    },
+    {
+     "emoji": "➡️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "RIGHT",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/6c590ed049407126.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d1dd2225efe22630.mp4"
+  },
+  {
+   "say": "But facing a big, unfamiliar dog, the wag shifted to the left.",
+   "clip_id": 251873,
+   "clip2_id": 250620,
+   "items": [
+    {
+     "emoji": "⬅️",
+     "x": 0.24,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "LEFT",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/23a628138b9b2dd9.mp4"
+  },
+  {
+   "say": "Each half of the brain steers the opposite side, and each half handles different feelings.",
+   "clip_id": 206173,
+   "clip2_id": 159049,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 0.18,
+     "anim": "pulse",
+     "delay": 0.5,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/6d7c713a94b151ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c11b1bdf72e6136.mp4"
+  },
+  {
+   "say": "Other dogs can read it too. Watching a left wag, their heart rates went up.",
+   "clip_id": 15305,
+   "clip2_id": 382351,
+   "items": [
+    {
+     "emoji": "💓",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "punch": "HEART RATE",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 37130,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2c9a04b80f4654c5.mp4",
+   "inset_path": "/root/.cache/shorts_clips/90dcf8107c7f478d.mp4"
+  },
+  {
+   "say": "So a wag can mean hello, or back off. That's why dogs wag their tails.",
+   "clip_id": 10820,
+   "clip2_id": 372467,
+   "items": [
+    {
+     "emoji": "👋",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    },
+    {
+     "emoji": "🛑",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a1976e449504d002.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/563f815c0bc6c1d0.mp4"
+  }
+ ],
+ "credits": [
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109817/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-14869/",
+  "dmclausen (Pixabay): https://pixabay.com/videos/id-37130/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-10820/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132355/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-111268/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109817/",
+  "jelena2810 (Pixabay): https://pixabay.com/videos/id-280600/",
+  "BrendaLanddeck (Pixabay): https://pixabay.com/videos/id-45934/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-250620/",
+  "TiagoLevi351 (Pixabay): https://pixabay.com/videos/id-206173/",
+  "UniverseUnique (Pixabay): https://pixabay.com/videos/id-159049/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "flutie8211 (Pixabay): https://pixabay.com/videos/id-382351/",
+  "dmclausen (Pixabay): https://pixabay.com/videos/id-37130/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-10820/",
+  "Kaia2687 (Pixabay): https://pixabay.com/videos/id-372467/"
+ ]
+}

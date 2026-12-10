@@ -1,0 +1,174 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-love-boxes",
+ "hook": "Why do cats love boxes?",
+ "title": "Why Cats Love Boxes (Even Fake Ones Taped on the Floor) #shorts",
+ "description": "A box really does calm a cat: in a Dutch shelter study, 19 new cats were split up and the ones with a hiding box were less stressed by day 3. Cats are ambush hunters that like to watch unseen, and in a 2021 citizen science study cats even sat in squares that were only an illusion.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #catbehavior #shorts",
+ "tags": [
+  "why do cats love boxes",
+  "cats in boxes",
+  "if i fits i sits",
+  "cat behavior",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats love boxes?",
+   "clip_id": 305341,
+   "clip2_id": 15911,
+   "items": [
+    {
+     "emoji": "📦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.13,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7a697a1cb8262ee8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/411c7b6cadb6c303.mp4"
+  },
+  {
+   "say": "Because a box actually lowers a cat's stress. Scientists tested it.",
+   "clip_id": 130815,
+   "clip2_id": 130499,
+   "punch": "LESS STRESS",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/557a2162ea9ffbb1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/eb12384d6199a2af.mp4"
+  },
+  {
+   "say": "In a Dutch shelter, 19 new cats were split up. Only half got a hiding box.",
+   "clip_id": 30197,
+   "clip2_id": 3092,
+   "number": {
+    "value": 19,
+    "label": "shelter cats",
+    "y": 0.55,
+    "delay": 1.4
+   },
+   "inset_id": 160486,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 2.6,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/ec3dd68809485bfc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d7d428e6203fd210.mp4"
+  },
+  {
+   "say": "By day 3, the cats with boxes were calmer than the ones without.",
+   "clip_id": 35693,
+   "clip2_id": 174490,
+   "items": [
+    {
+     "emoji": "😌",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "DAY 3",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "clip_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2b1b1efe282bcc96.mp4"
+  },
+  {
+   "say": "Cats are ambush hunters. In a box, nothing can sneak up from behind.",
+   "clip_id": 161128,
+   "clip2_id": 46231,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "punch": "AMBUSH",
+   "punch_y": 0.66,
+   "punch_delay": 0.9,
+   "clip_path": "/root/.cache/shorts_clips/0d5db06a5133ac99.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c21cd53529afd4a6.mp4"
+  },
+  {
+   "say": "And they get to watch the world without being seen.",
+   "clip_id": 147960,
+   "clip2_id": 143654,
+   "items": [
+    {
+     "emoji": "🫣",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/40525cacd04d1ed3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3929beb2b6e2fcfa.mp4"
+  },
+  {
+   "say": "In 2021, owners taped fake squares on the floor, just four corners that hint at a shape.",
+   "clip_id": 149507,
+   "clip2_id": 179212,
+   "items": [
+    {
+     "emoji": "⬜",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 0.16,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "punch": "FAKE SQUARE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 305341,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 3.4,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/f7e6fde124939578.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+   "inset_path": "/root/.cache/shorts_clips/7a697a1cb8262ee8.mp4"
+  },
+  {
+   "say": "Cats sat in the illusion almost as often as a real square. That's why cats love sitting in boxes.",
+   "clip_id": 161726,
+   "clip2_id": 65438,
+   "items": [
+    {
+     "emoji": "😺",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e1d3c63713e79be0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4"
+  }
+ ],
+ "credits": []
+}
