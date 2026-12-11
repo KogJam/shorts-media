@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep34-locked-out",
+ "title": "When The Door Clicks And Your Keys Are Inside",
+ "hook": "POV: the door clicked. keys inside.",
+ "engine": "gemini",
+ "music_seed": 34,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "The door clicks shut. Your keys are inside.",
+   "img": "out/jay/ep34/b1_door.png",
+   "key": "inside",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You pat your pockets. Phone. Wallet. Hope.",
+   "img": "out/jay/ep34/b2_pockets.png",
+   "key": "hope",
+   "move": "push"
+  },
+  {
+   "say": "Handle. Locked. Again, genius. Still locked.",
+   "img": "out/jay/ep34/b3_handle.png",
+   "key": "genius",
+   "move": "pull"
+  },
+  {
+   "say": "Theo has a spare key. He's 'five minutes away'.",
+   "img": "jay/lib/theo_sofa_phone_evil.png",
+   "key": "five",
+   "move": "pan_r"
+  },
+  {
+   "say": "Forty minutes later, a pigeon is judging you.",
+   "img": "out/jay/ep34/b4_stairs.png",
+   "key": "pigeon",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "You locked yourself out in slippers? You confused monkey!",
+   "img": "out/jay/ep34/b5_theo.png",
+   "key": "monkey",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "He doesn't use the key. He just pushes.",
+   "img": "out/jay/ep34/b6_push.png",
+   "key": "pushes",
+   "move": "pan_l"
+  },
+  {
+   "say": "It was never locked. Forty. Minutes.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "never",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You storm inside and slam the door. For fuck's sake.",
+   "img": "out/jay/ep34/b8_slam.png",
+   "key": "slam",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The door clicks shut. Your keys are... on the doormat.",
+   "img": "out/jay/ep34/b7_keys.png",
+   "key": "doormat",
+   "move": "push",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

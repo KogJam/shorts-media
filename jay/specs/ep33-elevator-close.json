@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep33-elevator-close",
+ "title": "When You Press Close On Someone Running",
+ "hook": "POV: you pressed 'close' on him",
+ "engine": "gemini",
+ "music_seed": 33,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Someone's running for the elevator. Your finger hits 'close'.",
+   "img": "out/jay/ep33/a1_press.png",
+   "key": "close",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The doors shut. Right in his face.",
+   "img": "out/jay/ep33/a3_face.png",
+   "key": "face",
+   "move": "pull",
+   "sfx": "pop"
+  },
+  {
+   "say": "Ding. He took the stairs. He beat the elevator.",
+   "img": "out/jay/ep33/a4_panting.png",
+   "key": "stairs",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "He gets in. Silence. Theo is dying in the corner.",
+   "img": "out/jay/ep33/a5_awkward.png",
+   "key": "silence",
+   "move": "pan_r"
+  },
+  {
+   "say": "Bro, he was waving with both arms, you absolute clown!",
+   "img": "out/jay/ep33/a6_theo.png",
+   "key": "clown",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "You say 'sorry, wrong button.' There are two buttons.",
+   "img": "out/jay/ep33/a5_awkward.png",
+   "key": "two",
+   "move": "push"
+  },
+  {
+   "say": "Same floor. He opens the door right next to yours.",
+   "img": "out/jay/ep33/a7_neighbor.png",
+   "key": "next",
+   "move": "pan_l"
+  },
+  {
+   "say": "New neighbor. Every day. For years. Fuck.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "years",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next morning you're late. You sprint for the elevator.",
+   "img": "out/jay/ep33/a8_sprint.png",
+   "key": "sprint",
+   "move": "push"
+  },
+  {
+   "say": "He sees you. He smiles. He presses 'close'.",
+   "img": "out/jay/ep33/a9_shut.png",
+   "key": "close",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

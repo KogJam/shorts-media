@@ -124,7 +124,7 @@
   "date": "2026-12-02",
   "id": "jay-ep16-pull-door",
   "title": "When You Push A Door That Says Pull",
-  "topic": "pushing a café door that says pull while everyone watches; old lady opens it with one finger; on the way out you pull a push door",
+  "topic": "pushing a caf\u00e9 door that says pull while everyone watches; old lady opens it with one finger; on the way out you pull a push door",
   "yt_slot": "2026-12-03 17:13",
   "ig_slot": "2026-12-03 17:43"
  },
@@ -163,15 +163,15 @@
  {
   "date": "2026-12-05",
   "id": "jay-ep21-rehearsed-order",
-  "title": "Rehearsing Your Order 40 Times Then Saying “Yes” 💀",
-  "topic": "rehearsing your café order in the line, blanking at the counter, answering 'yes' to oat or soy, saying 'Theo' as your name; Theo gets the coffee",
+  "title": "Rehearsing Your Order 40 Times Then Saying \u201cYes\u201d \ud83d\udc80",
+  "topic": "rehearsing your caf\u00e9 order in the line, blanking at the counter, answering 'yes' to oat or soy, saying 'Theo' as your name; Theo gets the coffee",
   "yt_slot": "2026-12-05 21:13",
   "ig_slot": "2026-12-05 21:43"
  },
  {
   "date": "2026-12-05",
   "id": "jay-ep22-phone-face",
-  "title": "Dropping Your Phone On Your Face At 2 AM 💀",
+  "title": "Dropping Your Phone On Your Face At 2 AM \ud83d\udc80",
   "topic": "scrolling in bed with the phone above your face, it drops on your nose; rolling to the side, it hits your eye; swear no phone in bed, 2 AM again",
   "yt_slot": "2026-12-06 17:13",
   "ig_slot": "2026-12-06 17:43"
@@ -212,7 +212,7 @@
   "date": "2026-12-08",
   "id": "jay-ep27-card-declined",
   "title": "When Your Card Gets Declined At The Checkout",
-  "topic": "card declined at the supermarket checkout with a queue behind you; cashier repeats it louder; banking app: four euros and a dream; put the cheese back; Theo pays smugly; next day you buy him a coffee to pay back – declined",
+  "topic": "card declined at the supermarket checkout with a queue behind you; cashier repeats it louder; banking app: four euros and a dream; put the cheese back; Theo pays smugly; next day you buy him a coffee to pay back \u2013 declined",
   "yt_slot": "2026-12-09 21:13",
   "ig_slot": "2026-12-09 21:43"
  },
@@ -255,5 +255,21 @@
   "topic": "sensor sink ignores only you; wizard waving; guy next to you gets water instantly; switch sinks, it dies; jazz hands; soap works, dryer dead, wipe on jeans; automatic exit door ignores you too",
   "yt_slot": null,
   "ig_slot": "2026-12-11 17:43"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "jay-ep33-elevator-close",
+  "title": "When You Press Close On Someone Running",
+  "topic": "pressing 'close' on someone running for the elevator; doors shut in his face; he takes the stairs and beats the elevator; Theo dies laughing; 'wrong button' (there are two); he's your new neighbor; next morning he presses 'close' on you",
+  "yt_slot": "2026-12-12 21:13",
+  "ig_slot": "2026-12-12 21:43"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "jay-ep34-locked-out",
+  "title": "When The Door Clicks And Your Keys Are Inside",
+  "topic": "locked out of your apartment taking out the trash; patting pockets; Theo with the spare key is 'five minutes away'; 40 minutes on the stairs with a judging pigeon; Theo just pushes the door \u2013 never locked; you slam it, keys on the doormat outside",
+  "yt_slot": null,
+  "ig_slot": "2026-12-12 17:43"
  }
 ]
