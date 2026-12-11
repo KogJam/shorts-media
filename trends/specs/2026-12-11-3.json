@@ -1,0 +1,174 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-reindeer-red-noses",
+ "hook": "Can reindeer noses glow red?",
+ "title": "Reindeer Noses Really Do Glow Red (On a Heat Camera) #shorts",
+ "description": "In a 2012 study, scientists from the Netherlands and Norway filmed reindeer with infrared cameras and found their noses glow red with heat. The blood vessels in a reindeer's nose are 25% denser than in ours, keeping it from freezing and helping control brain temperature.\n\nFollow for what's trending, explained!\n\n#reindeer #christmas #animalfacts #arctic #shorts",
+ "tags": [
+  "reindeer red nose",
+  "reindeer facts",
+  "christmas animal facts",
+  "animal facts",
+  "arctic animals",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Can a reindeer's nose really glow red?",
+   "clip_id": 385693,
+   "clip2_id": 328170,
+   "items": [
+    {
+     "emoji": "🦌",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/65005ba604967b01.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4"
+  },
+  {
+   "say": "In 2012, scientists pointed infrared cameras at reindeer.",
+   "clip_id": 4921,
+   "clip2_id": 142926,
+   "clip_path": "/root/.cache/shorts_clips/545fea103967627c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fe2bc0e16929b84c.mp4",
+   "punch": "INFRARED",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "items": [
+    {
+     "emoji": "📷",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ]
+  },
+  {
+   "say": "Their noses lit up bright red on the heat images.",
+   "clip_id": 328170,
+   "clip2_id": 385693,
+   "punch": "RED HOT",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "items": [
+    {
+     "emoji": "🔴",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/65005ba604967b01.mp4"
+  },
+  {
+   "say": "Up close, a reindeer nose is packed with tiny blood vessels.",
+   "clip_id": 21617,
+   "clip2_id": 35461,
+   "clip_path": "/root/.cache/shorts_clips/4a6ab1adf41487ac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6884a0e44b0653db.mp4"
+  },
+  {
+   "say": "They're 25 percent denser than the ones in a human nose.",
+   "clip_id": 35461,
+   "clip2_id": 21617,
+   "number": {
+    "value": 25,
+    "suffix": "%",
+    "label": "denser than ours",
+    "y": 0.55,
+    "delay": 0.4
+   },
+   "inset_id": 385693,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.5,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/6884a0e44b0653db.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4a6ab1adf41487ac.mp4",
+   "inset_path": "/root/.cache/shorts_clips/65005ba604967b01.mp4"
+  },
+  {
+   "say": "That warm blood keeps the nose from freezing in the Arctic cold.",
+   "clip_id": 7328,
+   "clip2_id": 344400,
+   "punch": "NO FREEZING",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7ede554a4d21b036.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3215a941106e51c5.mp4"
+  },
+  {
+   "say": "And when they run hard, it helps control the temperature of their brain.",
+   "clip_id": 3350,
+   "clip2_id": 328170,
+   "punch": "BRAIN",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3d7fe5fee9249e6c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4"
+  },
+  {
+   "say": "So the red nose is real science. That's how a reindeer's nose glows red.",
+   "clip_id": 142926,
+   "clip2_id": 385693,
+   "inset_id": 328170,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "✨",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/fe2bc0e16929b84c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/65005ba604967b01.mp4",
+   "inset_path": "/root/.cache/shorts_clips/4475a79836e96c3d.mp4"
+  }
+ ],
+ "credits": []
+}

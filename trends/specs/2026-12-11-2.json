@@ -1,0 +1,178 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-butterflies-taste-with-feet",
+ "hook": "They taste with their FEET?",
+ "title": "Butterflies Taste With Their Feet (It's for Their Babies) #shorts",
+ "description": "Butterflies have taste sensors on their feet. A female drums on a leaf to release its juices and tastes whether the plant is safe for her caterpillars before laying her eggs. Females even have extra taste sensors on their feet.\n\nFollow for what's trending, explained!\n\n#butterfly #insects #animalfacts #nature #shorts",
+ "tags": [
+  "butterflies taste with their feet",
+  "butterfly facts",
+  "insect facts",
+  "animal facts",
+  "nature",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Butterflies taste with their feet.",
+   "clip_id": 219299,
+   "clip2_id": 12060,
+   "items": [
+    {
+     "emoji": "🦋",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/66ec1ac48d6dfd22.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/42059f6739ef9a2f.mp4"
+  },
+  {
+   "say": "Their feet are covered in taste sensors, a bit like the ones on your tongue.",
+   "clip_id": 222620,
+   "clip2_id": 222621,
+   "punch": "FEET",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "items": [
+    {
+     "emoji": "👅",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/23573f3bf8b6691a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8699d08c25bb84a0.mp4"
+  },
+  {
+   "say": "So the moment one lands, it's already tasting what it's standing on.",
+   "clip_id": 172451,
+   "clip2_id": 223335,
+   "items": [
+    {
+     "emoji": "👣",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4dcdfc3bc4dd7eb2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b5510156d01bb46a.mp4"
+  },
+  {
+   "say": "Why? Not every leaf is safe for their caterpillars to eat.",
+   "clip_id": 2104,
+   "clip2_id": 118424,
+   "inset_id": 54130,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "☠️",
+     "x": 0.26,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/91740038740d5139.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c8863fc63695f727.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2b51bfb5e471dc5f.mp4"
+  },
+  {
+   "say": "So a female drums on a leaf with her feet, to release the plant's juices.",
+   "clip_id": 133191,
+   "clip2_id": 175529,
+   "punch": "DRUM",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "items": [
+    {
+     "emoji": "🥁",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "shake",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a6949d969f02e6e9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2d787e36700045c0.mp4"
+  },
+  {
+   "say": "If it tastes right, she lays her eggs there.",
+   "clip_id": 87999,
+   "clip2_id": 364251,
+   "items": [
+    {
+     "emoji": "✅",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f4cb50a01ad2b794.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4f9867784092d4d0.mp4"
+  },
+  {
+   "say": "That's why females even have extra taste sensors on their feet.",
+   "clip_id": 222621,
+   "clip2_id": 23551,
+   "punch": "EXTRA",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 219299,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "clip_path": "/root/.cache/shorts_clips/8699d08c25bb84a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f8b7c67f5c7848e1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/66ec1ac48d6dfd22.mp4"
+  },
+  {
+   "say": "So every landing is a taste test. And that's why butterflies taste with their feet.",
+   "clip_id": 219728,
+   "clip2_id": 172451,
+   "punch": "TASTE TEST",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "items": [
+    {
+     "emoji": "😋",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1a6546a68fc0c0b9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4dcdfc3bc4dd7eb2.mp4"
+  }
+ ],
+ "credits": []
+}

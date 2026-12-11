@@ -1,0 +1,188 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-meow-at-humans",
+ "hook": "Cats meow... only for you?",
+ "title": "Why Cats Meow at You, But Not at Each Other #shorts",
+ "description": "Adult cats rarely meow to each other. Kittens mew to call their mother, and feral cats meow much less than pet cats, while house cats meow mostly at people and build their own set of meows for their owners.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #catbehavior #shorts",
+ "tags": [
+  "why do cats meow",
+  "cat meowing",
+  "cat behavior",
+  "cat facts",
+  "animal facts",
+  "cats",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats meow at you, but not at each other?",
+   "clip_id": 277120,
+   "clip2_id": 202831,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/31a03c107a363501.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4"
+  },
+  {
+   "say": "Grown cats rarely meow to other cats. They mostly talk with smell and body language.",
+   "clip_id": 241180,
+   "clip2_id": 94581,
+   "punch": "RARELY",
+   "punch_y": 0.66,
+   "punch_delay": 0.9,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/8b9897cd3b979b38.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0624bd4938c5ae46.mp4"
+  },
+  {
+   "say": "Meowing starts with kittens. They mew to call their mother.",
+   "clip_id": 131919,
+   "clip2_id": 67397,
+   "inset_id": 90193,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.5,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🍼",
+     "x": 0.26,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d7595007dc8bf94d.mp4",
+   "inset_path": "/root/.cache/shorts_clips/af583b003d85ff5f.mp4"
+  },
+  {
+   "say": "Most cats grow out of it. Feral cats meow much less than pet cats.",
+   "clip_id": 143654,
+   "clip2_id": 347102,
+   "punch": "FERAL",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/3929beb2b6e2fcfa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c2fcba56c4a4bddd.mp4"
+  },
+  {
+   "say": "In one study, feral cats were more likely to hiss or growl.",
+   "clip_id": 216828,
+   "clip2_id": 76390,
+   "items": [
+    {
+     "emoji": "😾",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/abee2b69b54c7709.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/97e4392c6db3dae6.mp4"
+  },
+  {
+   "say": "But house cats meowed far more often, and only at humans.",
+   "clip_id": 210511,
+   "clip2_id": 210524,
+   "punch": "ONLY HUMANS",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "items": [
+    {
+     "emoji": "🧍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/302b199864579645.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af715c760aef641a.mp4"
+  },
+  {
+   "say": "Many cats even build a whole set of meows just for their owner.",
+   "clip_id": 46320,
+   "clip2_id": 202831,
+   "inset_id": 277120,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "🍽️",
+     "x": 0.72,
+     "y": 0.28,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.6,
+     "cross": false
+    },
+    {
+     "emoji": "🚪",
+     "x": 0.82,
+     "y": 0.4,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7c9846966e969ed9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+   "inset_path": "/root/.cache/shorts_clips/31a03c107a363501.mp4"
+  },
+  {
+   "say": "So that meow is a language made just for you. That's why cats meow at people.",
+   "clip_id": 85464,
+   "clip2_id": 94581,
+   "punch": "FOR YOU",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0624bd4938c5ae46.mp4"
+  }
+ ],
+ "credits": []
+}
