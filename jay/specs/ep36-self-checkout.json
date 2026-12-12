@@ -1,0 +1,84 @@
+{
+ "id": "jay-ep36-self-checkout",
+ "title": "When The Self Checkout Hates You",
+ "hook": "POV: the self-checkout yelled at you",
+ "engine": "gemini",
+ "music_seed": 36,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "'Unexpected item in the bagging area.' It's your own bag.",
+   "img": "out/jay/ep36/b1_bag.png",
+   "key": "bag",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You lift the bag. It yells louder. Everyone stares.",
+   "img": "out/jay/ep36/b3_queue.png",
+   "key": "louder",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "The attendant walks over. Slowly. Like a sheriff.",
+   "img": "out/jay/ep36/b4_attendant.png",
+   "key": "sheriff",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "One tap. Done. Zero eye contact.",
+   "img": "out/jay/ep36/b4_attendant.png",
+   "key": "tap",
+   "move": "pull"
+  },
+  {
+   "say": "You lost a fight to a banana robot, you confused monkey!",
+   "img": "jay/lib/theo_market_queue_laugh.png",
+   "key": "monkey",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next item. 'Unexpected item.' Same banana.",
+   "img": "out/jay/ep36/b2_wince.png",
+   "key": "banana",
+   "move": "shake"
+  },
+  {
+   "say": "You whisper 'please' to a machine. In public.",
+   "img": "out/jay/ep36/b5_plead.png",
+   "key": "please",
+   "move": "push"
+  },
+  {
+   "say": "Human cashier it is. Twelve people in line. Fuck.",
+   "img": "jay/lib/jay_market_checkout_queue.png",
+   "key": "twelve",
+   "move": "pan_l",
+   "sfx": "impact"
+  },
+  {
+   "say": "Behind you: 'Unexpected item.' It's Theo. His own bag.",
+   "img": "jay/lib/theo_market_queue_laugh.png",
+   "key": "Theo",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}

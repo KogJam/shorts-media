@@ -1,0 +1,85 @@
+{
+ "id": "jay-ep35-video-call",
+ "title": "When You Accidentally Video Call Your Boss",
+ "hook": "POV: you video-called your boss",
+ "engine": "gemini",
+ "music_seed": 35,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "Your thumb just video-called your boss. At midnight.",
+   "img": "out/jay/ep35/a1_call.png",
+   "key": "boss",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Hang up! You stab the screen like it owes you money.",
+   "img": "out/jay/ep35/a2_stab.png",
+   "key": "stab",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "He picks up. Cereal. Dinosaur pajamas. Milk on your chin.",
+   "img": "out/jay/ep35/a4_cereal.png",
+   "key": "dinosaur",
+   "move": "pull",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you freeze. Pretend the Wi-Fi died.",
+   "img": "out/jay/ep35/a4_cereal.png",
+   "key": "freeze",
+   "move": "push"
+  },
+  {
+   "say": "He says: 'Jay. I can see you blinking.'",
+   "img": "out/jay/ep35/a3_boss.png",
+   "key": "blinking",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, you played dead like a possum, you dumbass!",
+   "img": "out/jay/ep35/a5_theo.png",
+   "key": "possum",
+   "move": "shake",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "'Sorry, pocket dial.' Pajamas don't have pockets.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "pockets",
+   "move": "push"
+  },
+  {
+   "say": "'Since you're up... the report.' Holy shit.",
+   "img": "jay/lib/jay_desk_night_writing.png",
+   "key": "report",
+   "move": "pan_r",
+   "sfx": "impact"
+  },
+  {
+   "say": "You text him sorry. Your thumb hits video call. Again.",
+   "img": "out/jay/ep35/a1_call.png",
+   "key": "again",
+   "move": "snap",
+   "sfx": "impact",
+   "gap": 0.4
+  }
+ ]
+}
