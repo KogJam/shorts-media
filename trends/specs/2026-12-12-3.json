@@ -1,0 +1,217 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cardinals-are-so-red",
+ "hook": "Why so red in winter?",
+ "title": "Why Cardinals Are So Red (They Eat Their Color) #shorts",
+ "description": "A cardinal can't make red by itself. It eats seeds and fruit with yellow carotenoid pigments and turns them into red feathers, and new feathers lose their gray tips over fall, so males look brightest by midwinter.\n\nFollow for what's trending, explained!\n\n#cardinals #birds #animalfacts #birdwatching #shorts",
+ "tags": [
+  "why are cardinals red",
+  "northern cardinal",
+  "cardinal bird",
+  "bird facts",
+  "animal facts",
+  "winter birds",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are cardinals so red in winter?",
+   "clip_id": 107996,
+   "clip2_id": 111568,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3508925f392683d0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1f18b1baeb410d55.mp4"
+  },
+  {
+   "say": "They eat their color. A cardinal can't make red by itself.",
+   "clip_id": 108002,
+   "clip2_id": 209283,
+   "punch": "THEY EAT IT",
+   "punch_y": 0.66,
+   "punch_delay": 0.3,
+   "number": {
+    "value": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "red pigment it can make alone",
+    "y": 0.44
+   },
+   "clip_path": "/root/.cache/shorts_clips/7b148b7976d26f52.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c6ca396b01853190.mp4"
+  },
+  {
+   "say": "It eats seeds and fruit with yellow pigments called carotenoids.",
+   "clip_id": 120956,
+   "clip2_id": 175098,
+   "inset_id": 209283,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.5,
+   "inset_tilt": 5,
+   "punch": "YELLOW",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "items": [
+    {
+     "emoji": "🟡",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ef94ca5647df7df7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/eefcd5a5a7478e22.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c6ca396b01853190.mp4"
+  },
+  {
+   "say": "Its body turns that yellow into bright red feathers.",
+   "clip_id": 179465,
+   "clip2_id": 32047,
+   "items": [
+    {
+     "emoji": "🟡",
+     "x": 0.22,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    },
+    {
+     "emoji": "🔴",
+     "x": 0.78,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b8905ecbf7265b4c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d301c3fc2a1d5bf1.mp4"
+  },
+  {
+   "say": "In one experiment, a male fed only yellow pigment turned out pale red.",
+   "clip_id": 107995,
+   "clip2_id": 60516,
+   "punch": "PALE",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "items": [
+    {
+     "emoji": "🧪",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/6cec5ee38412ac8a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/805f667bb1897e14.mp4"
+  },
+  {
+   "say": "The reddest males tend to win mates, and in the countryside, they nest earlier in better spots.",
+   "clip_id": 111562,
+   "clip2_id": 209283,
+   "punch": "REDDEST WINS",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 1.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/8445401b3a3a540f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c6ca396b01853190.mp4"
+  },
+  {
+   "say": "Females are mostly brown with a hint of red, and they sing too.",
+   "clip_id": 179896,
+   "clip2_id": 143616,
+   "inset_id": 107996,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.6,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "🎵",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a1ad378e980a3de2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/354d2ad0583ab607.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3508925f392683d0.mp4"
+  },
+  {
+   "say": "In fall, new feathers have gray tips that slowly wear off. By midwinter, they shine brightest. That's why cardinals are so red in winter.",
+   "clip_id": 111568,
+   "clip2_id": 107996,
+   "punch": "MIDWINTER",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 3.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1f18b1baeb410d55.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3508925f392683d0.mp4"
+  }
+ ],
+ "credits": [
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-107996/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-111568/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-108002/",
+  "Hotshoe55 (Pixabay): https://pixabay.com/videos/id-209283/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-120956/",
+  "980xin_ (Pixabay): https://pixabay.com/videos/id-175098/",
+  "Hotshoe55 (Pixabay): https://pixabay.com/videos/id-209283/",
+  "37091182 (Pixabay): https://pixabay.com/videos/id-179465/",
+  "ArtSqb (Pixabay): https://pixabay.com/videos/id-32047/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-107995/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-60516/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-111562/",
+  "Hotshoe55 (Pixabay): https://pixabay.com/videos/id-209283/",
+  "37091182 (Pixabay): https://pixabay.com/videos/id-179896/",
+  "Trek_Jason (Pixabay): https://pixabay.com/videos/id-143616/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-107996/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-111568/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-107996/"
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dog-paws-smell-like-corn-chips",
+ "hook": "Corn chips... on paws?",
+ "title": "Why Dog Paws Smell Like Corn Chips (It's Bacteria) #shorts",
+ "description": "That corn chip smell on your dog's paws comes from harmless microbes, mostly Pseudomonas and Proteus bacteria, living in the warm, damp sweat of the paw pads. Vets say a light snack smell is completely normal.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #dogpaws #shorts",
+ "tags": [
+  "why do dog paws smell like corn chips",
+  "frito feet",
+  "dog paws",
+  "dog facts",
+  "animal facts",
+  "dogs",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do your dog's paws smell like corn chips?",
+   "clip_id": 15305,
+   "clip2_id": 45587,
+   "items": [
+    {
+     "emoji": "🌽",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1571abf611fecd0b.mp4"
+  },
+  {
+   "say": "Blame bacteria. Tiny microbes live on every single paw, all day long.",
+   "clip_id": 98814,
+   "clip2_id": 28336,
+   "inset_id": 9854,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "number": {
+    "value": 4,
+    "prefix": "",
+    "suffix": "",
+    "label": "paws, all covered",
+    "y": 0.44
+   },
+   "punch": "BACTERIA",
+   "punch_y": 0.66,
+   "punch_delay": 0.3,
+   "clip_path": "/root/.cache/shorts_clips/07f21636cf13e777.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3e6525d5605fae55.mp4",
+   "inset_path": "/root/.cache/shorts_clips/7dd462a83f642e28.mp4"
+  },
+  {
+   "say": "Vets point to two kinds, Pseudomonas and Proteus. They give off a yeasty, chippy smell.",
+   "clip_id": 214512,
+   "clip2_id": 166519,
+   "inset_id": 33267,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.5,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "🦠",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9d96fb64361d0f24.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/00fb4ceed89189bd.mp4",
+   "inset_path": "/root/.cache/shorts_clips/5b5ca5d3f87bf51b.mp4"
+  },
+  {
+   "say": "Here's the twist: dogs barely sweat, except through their paw pads.",
+   "clip_id": 157288,
+   "clip2_id": 45587,
+   "punch": "PAW PADS",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "items": [
+    {
+     "emoji": "💦",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/d5898adc6f30b662.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1571abf611fecd0b.mp4"
+  },
+  {
+   "say": "That warm, damp sweat makes a perfect home for the microbes.",
+   "clip_id": 4740,
+   "clip2_id": 77626,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/086b5e02ba5bdfb7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c91290a448618a02.mp4"
+  },
+  {
+   "say": "Some yeast may join the party too, adding to the snack smell.",
+   "clip_id": 98822,
+   "clip2_id": 14869,
+   "inset_id": 214512,
+   "inset_x": 0.72,
+   "inset_y": 0.36,
+   "inset_delay": 1.2,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🍞",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3dcf6b6ab8706a57.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/39be2e0ca5063b24.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9d96fb64361d0f24.mp4"
+  },
+  {
+   "say": "Vets say a light corn chip smell is completely normal.",
+   "clip_id": 47892,
+   "clip2_id": 131824,
+   "punch": "NORMAL",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "items": [
+    {
+     "emoji": "✅",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/c0423a8be6ad2aa5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ba646a9150604067.mp4"
+  },
+  {
+   "say": "It's not dirt, it's a tiny zoo. And that's why your dog's paws smell like corn chips.",
+   "clip_id": 154222,
+   "clip2_id": 15305,
+   "punch": "TINY ZOO",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 1.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/8f354b5f7afb4952.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4"
+  }
+ ],
+ "credits": [
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "WizardWorkLT (Pixabay): https://pixabay.com/videos/id-45587/",
+  "jeffreygustin77 (Pixabay): https://pixabay.com/videos/id-98814/",
+  "BreakDownPictures (Pixabay): https://pixabay.com/videos/id-28336/",
+  "HazarMan (Pixabay): https://pixabay.com/videos/id-9854/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-214512/",
+  "GreenCardShow (Pixabay): https://pixabay.com/videos/id-166519/",
+  "Cassiopeia_Arts (Pixabay): https://pixabay.com/videos/id-33267/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-157288/",
+  "WizardWorkLT (Pixabay): https://pixabay.com/videos/id-45587/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-4740/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77626/",
+  "jeffreygustin77 (Pixabay): https://pixabay.com/videos/id-98822/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-14869/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-214512/",
+  "Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-47892/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-131824/",
+  "u_0mmyo8wwcs (Pixabay): https://pixabay.com/videos/id-154222/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/"
+ ]
+}

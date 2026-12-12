@@ -1,0 +1,206 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-have-leg-whiskers",
+ "hook": "Whiskers... on its legs?",
+ "title": "Why Your Cat Has Whiskers on Its Legs #shorts",
+ "description": "Cats have a tuft of 4 to 6 whiskers on the back of each front leg. Since cats can't focus on things closer than about 10 inches, these touch sensors likely help guide their steps and handle prey right under their nose.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #catwhiskers #shorts",
+ "tags": [
+  "cat leg whiskers",
+  "why do cats have whiskers",
+  "cat whiskers",
+  "cat facts",
+  "animal facts",
+  "cats",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your cat have whiskers on its legs?",
+   "clip_id": 3092,
+   "clip2_id": 179212,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4"
+  },
+  {
+   "say": "Look behind the front paws. There's a tuft of 4 to 6 whiskers.",
+   "clip_id": 35693,
+   "clip2_id": 95541,
+   "number": {
+    "value": 6,
+    "prefix": "4 to ",
+    "suffix": "",
+    "label": "whiskers per front leg",
+    "y": 0.44
+   },
+   "punch": "LEGS",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "clip_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4dcd66ccb4a0dccb.mp4"
+  },
+  {
+   "say": "And on the face, most cats have about 24 whiskers, 12 on each side.",
+   "clip_id": 94323,
+   "clip2_id": 217508,
+   "number": {
+    "value": 24,
+    "prefix": "",
+    "suffix": "",
+    "label": "face whiskers",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/873d603e5dac3db9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/48a256a6b2f20089.mp4"
+  },
+  {
+   "say": "They're thicker than normal hairs, rooted in pockets full of nerves.",
+   "clip_id": 217508,
+   "clip2_id": 167029,
+   "inset_id": 94323,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.5,
+   "inset_tilt": 5,
+   "punch": "NERVES",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/48a256a6b2f20089.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+   "inset_path": "/root/.cache/shorts_clips/873d603e5dac3db9.mp4"
+  },
+  {
+   "say": "They feel the tiniest changes in air, so cats can move even in complete darkness.",
+   "clip_id": 4915,
+   "clip2_id": 104467,
+   "punch": "DARKNESS",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    },
+    {
+     "emoji": "🌑",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 3.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/eb0107d48d7d7202.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/67111abc9ca7e420.mp4"
+  },
+  {
+   "say": "Here's the catch: cats can't focus on things closer than about 10 inches.",
+   "clip_id": 65438,
+   "clip2_id": 2879,
+   "number": {
+    "value": 10,
+    "prefix": "",
+    "suffix": " in",
+    "label": "blurry up close",
+    "y": 0.55
+   },
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.75,
+     "y": 0.28,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4"
+  },
+  {
+   "say": "So the leg whiskers likely guide each step, and handle prey right under their nose.",
+   "clip_id": 170617,
+   "clip2_id": 34993,
+   "inset_id": 179212,
+   "inset_x": 0.28,
+   "inset_y": 0.36,
+   "inset_delay": 0.5,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.8,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/615f463a23ab9768.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d70c4d3e20b8ce72.mp4",
+   "inset_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4"
+  },
+  {
+   "say": "Face whiskers even show mood. Pulled back means scared. And that's why your cat has whiskers on its legs.",
+   "clip_id": 65122,
+   "clip2_id": 130424,
+   "punch": "MOOD",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "items": [
+    {
+     "emoji": "😨",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ddcd74dd440ee8b4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4"
+  }
+ ],
+ "credits": [
+  "Julianza (Pixabay): https://pixabay.com/videos/id-3092/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "kieutruongphoto (Pixabay): https://pixabay.com/videos/id-35693/",
+  "dasmintu8617537726 (Pixabay): https://pixabay.com/videos/id-95541/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-94323/",
+  "xBriantcx (Pixabay): https://pixabay.com/videos/id-217508/",
+  "xBriantcx (Pixabay): https://pixabay.com/videos/id-217508/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-167029/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-94323/",
+  "klimkin (Pixabay): https://pixabay.com/videos/id-4915/",
+  "fh_media_e-motion (Pixabay): https://pixabay.com/videos/id-104467/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/",
+  "gustavo_belemmi (Pixabay): https://pixabay.com/videos/id-2879/",
+  "u_g0anzkkvlg (Pixabay): https://pixabay.com/videos/id-170617/",
+  "VegaPro_electrozapchasti (Pixabay): https://pixabay.com/videos/id-34993/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-65122/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130424/"
+ ]
+}
