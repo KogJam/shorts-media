@@ -1,0 +1,585 @@
+{
+ "id": "long-2026-12-13-gifts",
+ "title": "Why Cats Bring You Dead Animals (+9 More Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "A GIFT… FOR YOU?",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "A reindeer's nose really does glow red. Scientists filmed it with heat cameras.",
+   "q": "reindeer",
+   "q2": "reindeer snow",
+   "clip": "/root/.cache/shorts_clips/2878cf571715ee1d.mp4",
+   "clip_id": 328171,
+   "clip2": "/root/.cache/shorts_clips/8a9f57cdb2461a07.mp4",
+   "clip2_id": 328723
+  },
+  {
+   "say": "A dog paw with a built in heater. A tiny bird that shivers all night at 40 below. And moths that are not attracted to lights at all.",
+   "q": "dog snow",
+   "q2": "chickadee",
+   "clip": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip_id": 251873,
+   "clip2": "/root/.cache/shorts_clips/f0ae316f5f9981ce.mp4",
+   "clip2_id": 189876
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is a gift your cat may have left on your doormat. Stay for it, because the reason is about you.",
+   "q": "cat outdoor",
+   "q2": "cat hunting",
+   "clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+   "clip_id": 2879,
+   "clip2": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+   "clip2_id": 202831
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Why moths fly into lights",
+   "scenes": [
+    {
+     "say": "Moths are not attracted to lights. In 2024, scientists showed they get trapped by them.",
+     "q": "moth",
+     "q2": "moth light",
+     "clip": "/root/.cache/shorts_clips/a1d2c66b69271588.mp4",
+     "clip_id": 172452,
+     "clip2": "/root/.cache/shorts_clips/247faf4252e3faa1.mp4",
+     "clip2_id": 221904
+    },
+    {
+     "say": "A London team filmed insects around lamps, in the lab and in the forests of Costa Rica.",
+     "q": "lamp night",
+     "q2": "rainforest",
+     "clip": "/root/.cache/shorts_clips/0327701e54e292ee.mp4",
+     "clip_id": 11186,
+     "clip2": "/root/.cache/shorts_clips/124e008b69269642.mp4",
+     "clip2_id": 190483
+    },
+    {
+     "say": "For millions of years, the brightest thing at night was the sky above. So flying insects keep their back turned toward the light. That is how they know which way is up.",
+     "q": "dragonfly",
+     "q2": "night sky stars",
+     "clip": "/root/.cache/shorts_clips/b7b07ac111127f67.mp4",
+     "clip_id": 380061,
+     "clip2": "/root/.cache/shorts_clips/284620411a7862b7.mp4",
+     "clip2_id": 370880
+    },
+    {
+     "say": "But a lamp is not the sky. The insect tilts its back toward the bulb, and ends up circling it in an endless orbit.",
+     "q": "street lamp",
+     "q2": "insects light",
+     "clip": "/root/.cache/shorts_clips/e3250e506804567b.mp4",
+     "clip_id": 21116,
+     "clip2": "/root/.cache/shorts_clips/3adfa3093a474fee.mp4",
+     "clip2_id": 123610
+    },
+    {
+     "say": "Some stall. Others flip upside down below the bulb and crash. Their sky compass simply points the wrong way.",
+     "q": "moth",
+     "q2": "light bulb",
+     "clip": "/root/.cache/shorts_clips/b289d53850598434.mp4",
+     "clip_id": 76247,
+     "clip2": "/root/.cache/shorts_clips/a1d2c66b69271588.mp4",
+     "clip2_id": 172452
+    }
+   ]
+  },
+  {
+   "title": "Butterflies taste with their feet",
+   "scenes": [
+    {
+     "say": "Butterflies taste with their feet. The moment one lands, it is already tasting what it stands on.",
+     "q": "butterfly",
+     "q2": "butterfly flower",
+     "clip": "/root/.cache/shorts_clips/4f9867784092d4d0.mp4",
+     "clip_id": 364251,
+     "clip2": "/root/.cache/shorts_clips/4dcdfc3bc4dd7eb2.mp4",
+     "clip2_id": 172451
+    },
+    {
+     "say": "Why? Her caterpillars can only eat certain plants. The wrong leaf means hungry babies.",
+     "q": "caterpillar",
+     "q2": "butterfly leaf",
+     "clip": "/root/.cache/shorts_clips/91740038740d5139.mp4",
+     "clip_id": 2104,
+     "clip2": "/root/.cache/shorts_clips/f707bd367efb36e6.mp4",
+     "clip2_id": 345137
+    },
+    {
+     "say": "So a female monarch drums on a milkweed leaf with her legs. That releases the plant's juices, and she tastes them before she lays a single egg.",
+     "q": "monarch butterfly",
+     "q2": "milkweed",
+     "clip": "/root/.cache/shorts_clips/843d9543b7dd6719.mp4",
+     "clip_id": 102404,
+     "clip2": "/root/.cache/shorts_clips/b1b9bad84c3404bc.mp4",
+     "clip2_id": 366879
+    },
+    {
+     "say": "Females carry far more taste sensors on their feet than males.",
+     "q": "monarch butterfly",
+     "q2": "butterfly closeup",
+     "clip": "/root/.cache/shorts_clips/b1b9bad84c3404bc.mp4",
+     "clip_id": 366879,
+     "clip2": "/root/.cache/shorts_clips/752f448c6dbff6f7.mp4",
+     "clip2_id": 3830
+    },
+    {
+     "say": "If it tastes right, the eggs go down. But the next animal does something even stranger with its food. It wears it.",
+     "q": "butterfly eggs",
+     "q2": "butterfly",
+     "clip": "/root/.cache/shorts_clips/00e36d7ebbe43e49.mp4",
+     "clip_id": 174489,
+     "clip2": "/root/.cache/shorts_clips/7dbfef46586e7d41.mp4",
+     "clip2_id": 83279
+    }
+   ]
+  },
+  {
+   "title": "Why cardinals are so red",
+   "scenes": [
+    {
+     "say": "A male cardinal is the reddest bird at the winter feeder. But a cardinal cannot make red by itself. It eats its color.",
+     "q": "cardinal bird",
+     "q2": "red cardinal",
+     "clip": "/root/.cache/shorts_clips/1f18b1baeb410d55.mp4",
+     "clip_id": 111568,
+     "clip2": "/root/.cache/shorts_clips/8445401b3a3a540f.mp4",
+     "clip2_id": 111562
+    },
+    {
+     "say": "Seeds and fruit contain yellow pigments called carotenoids. The cardinal's body turns that yellow into bright red feathers.",
+     "q": "berries",
+     "q2": "bird seeds",
+     "clip": "/root/.cache/shorts_clips/44eccb99fa5c7963.mp4",
+     "clip_id": 148288,
+     "clip2": "/root/.cache/shorts_clips/ced0513a6b314d7a.mp4",
+     "clip2_id": 202693
+    },
+    {
+     "say": "Cardinals do not migrate, and they do not molt into a dull winter coat. So that red stays on show all winter.",
+     "q": "cardinal snow",
+     "q2": "cardinal winter",
+     "clip": "/root/.cache/shorts_clips/3508925f392683d0.mp4",
+     "clip_id": 107996,
+     "clip2": "/root/.cache/shorts_clips/6cec5ee38412ac8a.mp4",
+     "clip2_id": 107995
+    },
+    {
+     "say": "In fall, new feathers come in with gray tips that slowly wear off. By midwinter, the red shines brightest.",
+     "q": "cardinal",
+     "q2": "female cardinal",
+     "clip": "/root/.cache/shorts_clips/b8905ecbf7265b4c.mp4",
+     "clip_id": 179465,
+     "clip2": "/root/.cache/shorts_clips/fb827a2d0c4e893d.mp4",
+     "clip2_id": 111580
+    },
+    {
+     "say": "And females sing, often while sitting on the nest. Her song may tell the male when to bring food.",
+     "q": "bird singing",
+     "q2": "cardinal window",
+     "clip": "/root/.cache/shorts_clips/84736eadb79ac464.mp4",
+     "clip_id": 357054,
+     "clip2": "/root/.cache/shorts_clips/4648c5363b4d8d24.mp4",
+     "clip2_id": 47001
+    }
+   ]
+  },
+  {
+   "title": "How chickadees survive 40 below",
+   "scenes": [
+    {
+     "say": "A black capped chickadee weighs just 12 grams. Yet it survives northern winter nights of 40 below zero.",
+     "q": "chickadee",
+     "q2": "chickadee snow",
+     "clip": "/root/.cache/shorts_clips/09af77b4c0389830.mp4",
+     "clip_id": 321810,
+     "clip2": "/root/.cache/shorts_clips/75c9a634fc4d4e85.mp4",
+     "clip2_id": 326749
+    },
+    {
+     "say": "Its secret starts with food. Every day it eats enough to gain about 10 percent of its body weight in fat.",
+     "q": "bird feeder",
+     "q2": "chickadee feeder",
+     "clip": "/root/.cache/shorts_clips/7f2f99eef0442df4.mp4",
+     "clip_id": 187970,
+     "clip2": "/root/.cache/shorts_clips/ce4c042de1c16077.mp4",
+     "clip2_id": 110462
+    },
+    {
+     "say": "At dusk, it squeezes into a tree hole about the size of a coin. Then it shivers all night long, turning that fat into heat.",
+     "q": "tree hole",
+     "q2": "snowy forest",
+     "clip": "/root/.cache/shorts_clips/d7432304306d73f6.mp4",
+     "clip_id": 381829,
+     "clip2": "/root/.cache/shorts_clips/2edcc72f4333497b.mp4",
+     "clip2_id": 61992
+    },
+    {
+     "say": "It even turns its body heat down about 15 degrees Fahrenheit to save fuel.",
+     "q": "frost",
+     "q2": "winter sunrise",
+     "clip": "/root/.cache/shorts_clips/fee4e6a5dcfafb3d.mp4",
+     "clip_id": 192357,
+     "clip2": "/root/.cache/shorts_clips/ffd36e602fc88bb1.mp4",
+     "clip2_id": 333819
+    },
+    {
+     "say": "And it plans ahead. Every fall, chickadees hide thousands of seeds and snacks, and remember where they put them.",
+     "q": "chickadee seed",
+     "q2": "small bird branch",
+     "clip": "/root/.cache/shorts_clips/b2a5ae558f232e40.mp4",
+     "clip_id": 326748,
+     "clip2": "/root/.cache/shorts_clips/a05137047adba69b.mp4",
+     "clip2_id": 224355
+    },
+    {
+     "say": "The next animal has a nose that actually glows. Scientists have the pictures.",
+     "q": "snowfall",
+     "q2": "winter forest",
+     "clip": "/root/.cache/shorts_clips/665436ad4b65563b.mp4",
+     "clip_id": 142579,
+     "clip2": "/root/.cache/shorts_clips/ebd69423f0e7c18a.mp4",
+     "clip2_id": 327388
+    }
+   ]
+  },
+  {
+   "title": "Reindeer noses really glow red",
+   "scenes": [
+    {
+     "say": "Can a reindeer's nose really glow red? In 2012, scientists from the Netherlands and Norway pointed infrared cameras at reindeer to find out.",
+     "q": "reindeer",
+     "q2": "reindeer herd",
+     "clip": "/root/.cache/shorts_clips/8a9f57cdb2461a07.mp4",
+     "clip_id": 328723,
+     "clip2": "/root/.cache/shorts_clips/8fa0a1af7dd21b90.mp4",
+     "clip2_id": 60152
+    },
+    {
+     "say": "On the heat images, the noses lit up bright red. Up close, a reindeer nose is packed with tiny blood vessels, about 25 percent denser than in a human nose.",
+     "q": "reindeer face",
+     "q2": "reindeer snow",
+     "clip": "/root/.cache/shorts_clips/addd156da93ef476.mp4",
+     "clip_id": 328172
+    },
+    {
+     "say": "That warm blood keeps the nose from freezing in the Arctic cold. And when reindeer run hard, it helps control the temperature of their brain.",
+     "q": "arctic snow",
+     "q2": "reindeer running",
+     "clip": "/root/.cache/shorts_clips/e7d5030232b1e0de.mp4",
+     "clip_id": 27983,
+     "clip2": "/root/.cache/shorts_clips/9fb3d391f7ec0924.mp4",
+     "clip2_id": 213425
+    },
+    {
+     "say": "Here is another reindeer surprise. They are the only deer where the females also grow antlers.",
+     "q": "reindeer antlers",
+     "q2": "caribou",
+     "clip": "/root/.cache/shorts_clips/3d7fe5fee9249e6c.mp4",
+     "clip_id": 3350,
+     "clip2": "/root/.cache/shorts_clips/2878cf571715ee1d.mp4",
+     "clip2_id": 328171
+    },
+    {
+     "say": "Males drop their antlers in late autumn, after the rut. Females keep theirs through winter until their calves are born in spring.",
+     "q": "reindeer winter",
+     "q2": "reindeer calf",
+     "clip": "/root/.cache/shorts_clips/8a9f57cdb2461a07.mp4",
+     "clip_id": 328723,
+     "clip2": "/root/.cache/shorts_clips/8fa0a1af7dd21b90.mp4",
+     "clip2_id": 60152
+    }
+   ]
+  },
+  {
+   "title": "Why dog paws don't freeze",
+   "scenes": [
+    {
+     "say": "Your dog runs barefoot through snow, and its paws do not freeze. Every paw hides a built in heat exchanger.",
+     "q": "dog snow",
+     "q2": "dog running snow",
+     "clip": "/root/.cache/shorts_clips/32381a329f25ecfd.mp4",
+     "clip_id": 77832,
+     "clip2": "/root/.cache/shorts_clips/a65904232712024a.mp4",
+     "clip2_id": 19572
+    },
+    {
+     "say": "In 2011, Japanese scientists mapped the blood vessels inside dog paw pads. Each warm artery is wrapped in tiny veins carrying cold blood back from the pad.",
+     "q": "dog paw",
+     "q2": "dog paws",
+     "clip": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+     "clip_id": 15305,
+     "clip2": "/root/.cache/shorts_clips/9351d61e23c1233e.mp4",
+     "clip2_id": 4123
+    },
+    {
+     "say": "The artery warms that blood, so heat stays inside the body instead of leaking into the snow.",
+     "q": "snow closeup",
+     "q2": "dog walking snow",
+     "clip": "/root/.cache/shorts_clips/26ba8268fa0c1751.mp4",
+     "clip_id": 7951,
+     "clip2": "/root/.cache/shorts_clips/17c085eeed63bce1.mp4",
+     "clip2_id": 63214
+    },
+    {
+     "say": "The pads are also full of fat, which freezes less easily than other tissue. Penguins and arctic foxes use the same trick.",
+     "q": "arctic fox",
+     "q2": "penguins",
+     "clip": "/root/.cache/shorts_clips/8be30a719a2c1745.mp4",
+     "clip_id": 382171,
+     "clip2": "/root/.cache/shorts_clips/b46c0b70e7e08535.mp4",
+     "clip2_id": 333483
+    },
+    {
+     "say": "Paw pads even hold sweat glands, though dogs cool down mostly by panting. Frostbite can still happen, so watch those paws in deep cold.",
+     "q": "dog panting",
+     "q2": "dog playing",
+     "clip": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4",
+     "clip_id": 111252,
+     "clip2": "/root/.cache/shorts_clips/4ec92cbd34490ced.mp4",
+     "clip2_id": 84757
+    }
+   ]
+  },
+  {
+   "title": "The doggy paddle isn't a trot",
+   "scenes": [
+    {
+     "say": "People assumed a swimming dog just trots through water. Then a biologist named Frank Fish put on scuba gear and filmed dogs from underneath.",
+     "q": "dog swimming",
+     "q2": "dog water",
+     "clip": "/root/.cache/shorts_clips/f14ec04e82ad5a1a.mp4",
+     "clip_id": 77504,
+     "clip2": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+     "clip2_id": 120522
+    },
+    {
+     "say": "He filmed eight dogs from six breeds from a tiny Yorkshire terrier all the way up to a huge Newfoundland.",
+     "q": "newfoundland dog",
+     "q2": "yorkshire terrier",
+     "clip": "/root/.cache/shorts_clips/3e6525d5605fae55.mp4",
+     "clip_id": 28336,
+     "clip2": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+     "clip2_id": 120522
+    },
+    {
+     "say": "Surprise. It is not a normal trot. The legs move faster and further than in any trot on land.",
+     "q": "dog swimming lake",
+     "q2": "labrador swimming",
+     "clip": "/root/.cache/shorts_clips/984d6a082017250f.mp4",
+     "clip_id": 77505,
+     "clip2": "/root/.cache/shorts_clips/a8aafa1cbbb7f4bb.mp4",
+     "clip2_id": 24749
+    },
+    {
+     "say": "Each leg sweeps down and back in a power stroke. Then it slides forward, tucked close to the body, to cut drag. Every breed used almost the same stroke.",
+     "q": "dog swimming pool",
+     "q2": "golden retriever water",
+     "clip": "/root/.cache/shorts_clips/ba263eb12b445cda.mp4",
+     "clip_id": 111253,
+     "clip2": "/root/.cache/shorts_clips/d73a8ec776084ad0.mp4",
+     "clip2_id": 111257
+    },
+    {
+     "say": "But not every dog is built for it. Bulldogs and pugs, with flat faces, barrel chests and short legs, struggle to stay afloat. And the next animal reveals its feelings with its back end.",
+     "q": "bulldog",
+     "q2": "pug",
+     "clip": "/root/.cache/shorts_clips/84811c26f620ac9a.mp4",
+     "clip_id": 77624
+    }
+   ]
+  },
+  {
+   "title": "Why cats love boxes",
+   "scenes": [
+    {
+     "say": "Put a box on the floor and your cat is inside within minutes. And a box really does calm a cat. Scientists tested it.",
+     "q": "cat box",
+     "q2": "cat cardboard box",
+     "clip": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip_id": 65438,
+     "clip2": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+     "clip2_id": 3092
+    },
+    {
+     "say": "In a Dutch animal shelter, 19 newly arrived cats were split into two groups. Only half of them got a hiding box.",
+     "q": "cat shelter",
+     "q2": "cats",
+     "clip": "/root/.cache/shorts_clips/3e51b17d5ec1f17c.mp4",
+     "clip_id": 231874,
+     "clip2": "/root/.cache/shorts_clips/23fd9d8a162bfb6e.mp4",
+     "clip2_id": 293416
+    },
+    {
+     "say": "By day three, the cats with boxes were calmer than the ones without. Cats are ambush hunters. In a box, nothing can sneak up from behind, and they can watch the world unseen.",
+     "q": "cat hiding",
+     "q2": "cat eyes",
+     "clip": "/root/.cache/shorts_clips/40525cacd04d1ed3.mp4",
+     "clip_id": 147960,
+     "clip2": "/root/.cache/shorts_clips/1decc2ebd9b6f281.mp4",
+     "clip2_id": 178740
+    },
+    {
+     "say": "A box also holds warmth. Cats feel most comfortable at around 86 to 97 degrees Fahrenheit, far warmer than most homes.",
+     "q": "cat sleeping",
+     "q2": "cat warm",
+     "clip": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+     "clip_id": 39009,
+     "clip2": "/root/.cache/shorts_clips/8d610349c03340b7.mp4",
+     "clip2_id": 156357
+    },
+    {
+     "say": "In 2021, owners taped fake squares on the floor, just four corners hinting at a shape. Many cats sat in the illusion. Even an imaginary box counts.",
+     "q": "cat floor",
+     "q2": "cat sitting",
+     "clip": "/root/.cache/shorts_clips/28fb77b0a89daeab.mp4",
+     "clip_id": 129459,
+     "clip2": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+     "clip2_id": 3092
+    }
+   ]
+  },
+  {
+   "title": "Why dogs wag their tails",
+   "scenes": [
+    {
+     "say": "A wagging tail means a happy dog, right? Not always. Direction matters.",
+     "q": "dog tail wagging",
+     "q2": "happy dog",
+     "clip": "/root/.cache/shorts_clips/f73a282e5da41be1.mp4",
+     "clip_id": 109817,
+     "clip2": "/root/.cache/shorts_clips/5ff6fbabc5c78285.mp4",
+     "clip2_id": 110228
+    },
+    {
+     "say": "In 2007, Italian scientists filmed 30 pet dogs and tracked every wag. When a dog saw its owner, the tail swung more to the right.",
+     "q": "dog owner",
+     "q2": "dog greeting",
+     "clip": "/root/.cache/shorts_clips/1d80d4af1e35cbcf.mp4",
+     "clip_id": 31100,
+     "clip2": "/root/.cache/shorts_clips/3638d9774cf43cc9.mp4",
+     "clip2_id": 125060
+    },
+    {
+     "say": "But facing a big, unfamiliar dog, the wag shifted to the left. Each half of the brain steers the opposite side, and handles different feelings.",
+     "q": "two dogs",
+     "q2": "dog park",
+     "clip": "/root/.cache/shorts_clips/1fdf0120fdf6e697.mp4",
+     "clip_id": 85562
+    },
+    {
+     "say": "Other dogs can read it too. In 2013, dogs watching a left wag became more stressed, and their heart rates went up.",
+     "q": "dogs playing",
+     "q2": "dog looking",
+     "clip": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+     "clip_id": 156318,
+     "clip2": "/root/.cache/shorts_clips/6461c96523359bd9.mp4",
+     "clip2_id": 24541
+    },
+    {
+     "say": "Puppies do not wag at birth. By about thirty days old, roughly half have started. So a wag is a message. It can mean hello, or back off.",
+     "q": "puppies",
+     "q2": "puppy playing",
+     "clip": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+     "clip_id": 222838,
+     "clip2": "/root/.cache/shorts_clips/9045b7b218535e82.mp4",
+     "clip2_id": 202576
+    },
+    {
+     "say": "Now, our number one. It is about a gift. And you may have been the one receiving it.",
+     "q": "cat outdoor",
+     "q2": "cat walking",
+     "clip": "/root/.cache/shorts_clips/47a043c0d73757a0.mp4",
+     "clip_id": 1297,
+     "clip2": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+     "clip2_id": 179212
+    }
+   ]
+  },
+  {
+   "title": "Why cats bring you dead animals",
+   "scenes": [
+    {
+     "say": "A mouse or a lizard, laid out on your doormat like a present. Why does your cat bring you dead animals?",
+     "q": "cat mouse",
+     "q2": "cat hunting",
+     "clip": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+     "clip_id": 4216,
+     "clip2": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+     "clip2_id": 179212
+    },
+    {
+     "say": "Scientists at the University of Georgia gave 55 pet cats tiny video cameras and let them roam. About 30 percent of the cats caught and killed prey.",
+     "q": "cat walking",
+     "q2": "cat outdoor",
+     "clip": "/root/.cache/shorts_clips/a2707b230fcac043.mp4",
+     "clip_id": 94787,
+     "clip2": "/root/.cache/shorts_clips/044c0f2351459da6.mp4",
+     "clip2_id": 53076
+    },
+    {
+     "say": "Lizards topped the menu, ahead of voles, chipmunks, frogs and birds. But only 23 percent of kills ever made it home. About half were left behind, and 28 percent were eaten.",
+     "q": "lizard",
+     "q2": "chipmunk",
+     "clip": "/root/.cache/shorts_clips/2c20f6c967966561.mp4",
+     "clip_id": 265271,
+     "clip2": "/root/.cache/shorts_clips/f65acf7a099a0043.mp4",
+     "clip2_id": 29966
+    },
+    {
+     "say": "So why carry anything home? Scientists think it is a mother's instinct. Mother cats bring prey to their kittens, to feed them and teach them to hunt.",
+     "q": "mother cat kittens",
+     "q2": "kittens",
+     "clip": "/root/.cache/shorts_clips/d7595007dc8bf94d.mp4",
+     "clip_id": 67397,
+     "clip2": "/root/.cache/shorts_clips/c1c0314cf6bf40fc.mp4",
+     "clip2_id": 78157
+    },
+    {
+     "say": "And that may be what your cat is doing for you. In its eyes, you might be a very large, not so skilled kitten who clearly needs help.",
+     "q": "cat face",
+     "q2": "cat looking",
+     "clip": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+     "clip_id": 180693,
+     "clip2": "/root/.cache/shorts_clips/48a256a6b2f20089.mp4",
+     "clip2_id": 217508
+    },
+    {
+     "say": "Home also feels like a safe place to eat. So your cat is not being gross. It is looking after you.",
+     "q": "cat home",
+     "q2": "cat sleeping",
+     "clip": "/root/.cache/shorts_clips/b73052cc44fa7bd2.mp4",
+     "clip_id": 137614,
+     "clip2": "/root/.cache/shorts_clips/7c9846966e969ed9.mp4",
+     "clip2_id": 46320
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The glowing reindeer nose, the dog paw heater, or the cat that thinks you cannot hunt? Tell me in the comments.",
+   "q": "animals",
+   "q2": "cat and dog",
+   "clip": "/root/.cache/shorts_clips/4e63719b65e22371.mp4",
+   "clip_id": 190144,
+   "clip2": "/root/.cache/shorts_clips/a27954f93b9d46e4.mp4",
+   "clip2_id": 327101
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days. Now go check your doormat.",
+   "q": "kitten",
+   "q2": "cat playing",
+   "clip": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip_id": 131919,
+   "clip2": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+   "clip2_id": 35693
+  }
+ ],
+ "thumb_clip_id": 180693,
+ "thumb_ss": 2,
+ "thumb_clip": "/root/.cache/shorts_clips/c63334446ac116b6.mp4"
+}

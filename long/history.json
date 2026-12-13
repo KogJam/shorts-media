@@ -174,5 +174,27 @@
   "duration_min": 9.6,
   "metricool_id": 460810379,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-13",
+  "id": "long-2026-12-13-gifts",
+  "title": "Why Cats Bring You Dead Animals (+9 More Animal Secrets)",
+  "spec": "long/specs/2026-12-13-gifts.json",
+  "chapters": [
+   "trend-why-moths-fly-into-lights",
+   "trend-butterflies-taste-with-feet",
+   "trend-why-cardinals-are-so-red",
+   "trend-how-chickadees-survive-40-below",
+   "trend-reindeer-red-noses",
+   "trend-why-dog-paws-dont-freeze",
+   "trend-doggy-paddle-not-a-trot",
+   "trend-why-cats-love-boxes",
+   "trend-why-dogs-wag-tails",
+   "trend-why-cats-bring-dead-animals"
+  ],
+  "slot": "2026-12-13T18:07 Europe/Berlin",
+  "duration_min": 9.56,
+  "metricool_id": 466213854,
+  "thumbnail": true
  }
 ]
