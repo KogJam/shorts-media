@@ -1,0 +1,96 @@
+{
+ "id": "jay-ep37-wrong-hug",
+ "title": "When You Hug The Wrong Person",
+ "hook": "POV: you hugged the wrong guy",
+ "engine": "gemini",
+ "music_seed": 37,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just hugged a total stranger from behind.",
+   "img": "out/jay/ep37/a1_hug.png",
+   "key": "stranger",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Same red cap. Same jacket. Different face.",
+   "img": "out/jay/ep37/a2_turn.png",
+   "key": "face",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "That's not Theo. That's Dennis. Holding a baguette like a sword.",
+   "img": "out/jay/ep37/d1_dennis.png",
+   "key": "baguette",
+   "move": "pull"
+  },
+  {
+   "say": "You say: sorry, thought you were my friend.",
+   "img": "out/jay/ep37/a3_awkward.png",
+   "key": "friend",
+   "move": "push"
+  },
+  {
+   "say": "Dennis says: I don't have friends.",
+   "img": "out/jay/ep37/d1_dennis.png",
+   "key": "friends",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Oh hell. Now it's emotional.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "emotional",
+   "move": "push"
+  },
+  {
+   "say": "So you pat his back. Stay strong, king.",
+   "img": "out/jay/ep37/a4_pat.png",
+   "key": "king",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "Dennis hugs back. Like a damn python.",
+   "img": "out/jay/ep37/a5_squeeze.png",
+   "key": "python",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, you just adopted a dad!",
+   "img": "jay/lib/theo_street_film_point.png",
+   "key": "dad",
+   "move": "snap",
+   "who": "theo",
+   "sfx": "impact"
+  },
+  {
+   "say": "Dennis gives you half his baguette. You're family now.",
+   "img": "out/jay/ep37/a6_bread.png",
+   "key": "family",
+   "move": "push"
+  },
+  {
+   "say": "Next morning. Red cap at the bus stop. Finally, Theo.",
+   "img": "out/jay/ep37/a7_busstop.png",
+   "key": "Theo",
+   "move": "pan_l",
+   "gap": 0.3
+  }
+ ]
+}
