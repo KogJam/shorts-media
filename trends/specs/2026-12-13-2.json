@@ -1,0 +1,174 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dog-paws-dont-freeze",
+ "hook": "Bare paws. Snow. No frostbite?",
+ "title": "Why Dog Paws Don't Freeze in Snow (Built-In Heater) #shorts",
+ "description": "Dog paw pads have a counter-current heat exchanger: warm arteries are wrapped in veins, so returning cold blood is reheated and heat stays in the body (Ninomiya et al., Veterinary Dermatology 2011). Fatty pads freeze less easily too, but frostbite is still possible.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #winter #shorts",
+ "tags": [
+  "why dog paws don't freeze",
+  "dog paws snow",
+  "dog facts",
+  "dogs in snow",
+  "animal facts",
+  "winter",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why don't dog paws freeze in the snow?",
+   "clip_id": 197721,
+   "clip2_id": 300839,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/101aa1ced2bdbb94.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/61ab8d2892656def.mp4"
+  },
+  {
+   "say": "Their paws hide a built in heat exchanger.",
+   "clip_id": 63206,
+   "clip2_id": 63216,
+   "punch": "HEATER",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "items": [
+    {
+     "emoji": "🔥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.2,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a091eb0d85817de3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fa5db466df90d310.mp4"
+  },
+  {
+   "say": "In 2011, Japanese scientists mapped the blood vessels in dog paw pads.",
+   "clip_id": 15305,
+   "clip2_id": 45587,
+   "inset_id": 77832,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 1.2,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1571abf611fecd0b.mp4",
+   "inset_path": "/root/.cache/shorts_clips/32381a329f25ecfd.mp4"
+  },
+  {
+   "say": "Each warm artery is wrapped in tiny veins carrying cold blood back from the pad.",
+   "clip_id": 4123,
+   "clip2_id": 63209,
+   "items": [
+    {
+     "emoji": "🔴",
+     "x": 0.3,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    },
+    {
+     "emoji": "🔵",
+     "x": 0.7,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9351d61e23c1233e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c83db6ea64c35c7b.mp4"
+  },
+  {
+   "say": "The artery warms that cold blood, so the heat stays inside the body.",
+   "clip_id": 63212,
+   "clip2_id": 77832,
+   "punch": "RECYCLED",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/67e19c9f3bda93c4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/32381a329f25ecfd.mp4"
+  },
+  {
+   "say": "The pads are also full of fat, which freezes less easily than other tissue.",
+   "clip_id": 251873,
+   "clip2_id": 57849,
+   "punch": "FAT",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f8f9de1b2ec29abd.mp4"
+  },
+  {
+   "say": "Penguins and arctic foxes use the same trick.",
+   "clip_id": 332916,
+   "clip2_id": 153923,
+   "inset_id": 114413,
+   "inset_x": 0.28,
+   "inset_y": 0.34,
+   "inset_delay": 0.4,
+   "inset_tilt": -5,
+   "items": [
+    {
+     "emoji": "🐧",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/caff0b0f72155642.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a677534ac9a8c2ad.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f8b735f3345b3d02.mp4"
+  },
+  {
+   "say": "Frostbite can still happen, so keep an eye on those paws. And that's why dog paws don't freeze in the snow.",
+   "clip_id": 189876,
+   "clip2_id": 19572,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f0ae316f5f9981ce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a65904232712024a.mp4"
+  }
+ ],
+ "credits": []
+}

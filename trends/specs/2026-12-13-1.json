@@ -1,0 +1,180 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-cant-taste-sweet",
+ "hook": "Sugar? Your cat can't tell",
+ "title": "Why Cats Can't Taste Sweet (A Broken Gene) #shorts",
+ "description": "Cats can't taste sugar: their sweet-receptor gene Tas1r2 is missing 247 base pairs (Monell Center, 2005). Tigers and cheetahs share the defect, and a 2012 study found 7 of 12 meat-eating species had lost sweet taste too.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #science #shorts",
+ "tags": [
+  "why cats can't taste sweet",
+  "cat taste",
+  "cat facts",
+  "cats sugar",
+  "animal facts",
+  "science",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why can't your cat taste sugar?",
+   "clip_id": 148947,
+   "clip2_id": 256770,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/99dc44ac67517837.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9146c9821089724b.mp4"
+  },
+  {
+   "say": "In 2005, scientists found why: a broken gene.",
+   "clip_id": 6973,
+   "clip2_id": 174944,
+   "punch": "BROKEN",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "items": [
+    {
+     "emoji": "🧬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c29f8d316949fad.mp4"
+  },
+  {
+   "say": "The sweet sensor gene is missing 247 building blocks, so it never works.",
+   "clip_id": 141412,
+   "clip2_id": 6213,
+   "number": {
+    "value": 247,
+    "prefix": "",
+    "suffix": "",
+    "label": "pieces missing",
+    "y": 0.5
+   },
+   "inset_id": 275052,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 2.6,
+   "inset_tilt": 5,
+   "clip_path": "/root/.cache/shorts_clips/ce0f3fa7bce9850f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/55912adee9b3d663.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ef7043773eb3db3f.mp4"
+  },
+  {
+   "say": "Tigers and cheetahs share the broken gene too.",
+   "clip_id": 102632,
+   "clip2_id": 202278,
+   "inset_id": 94169,
+   "inset_x": 0.28,
+   "inset_y": 0.34,
+   "inset_delay": 1.6,
+   "inset_tilt": -5,
+   "punch": "TIGERS",
+   "punch_y": 0.66,
+   "punch_delay": 0.2,
+   "clip_path": "/root/.cache/shorts_clips/85b74d9d6c1c9741.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b06fd51607d3bb47.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2d1c5eca3cd2e7f3.mp4"
+  },
+  {
+   "say": "Cats eat almost only meat, so sweet taste was useless and faded.",
+   "clip_id": 29044,
+   "clip2_id": 61081,
+   "items": [
+    {
+     "emoji": "🍖",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": false
+    },
+    {
+     "emoji": "🍬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7f72f8fbaffcf7a2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/10ae1fa5aac9ef9f.mp4"
+  },
+  {
+   "say": "In 2012, 7 of 12 meat eaters tested had lost it too, like sea lions.",
+   "clip_id": 132664,
+   "clip2_id": 3342,
+   "number": {
+    "value": 7,
+    "prefix": "",
+    "suffix": " of 12",
+    "label": "meat-eaters lost sweet",
+    "y": 0.5
+   },
+   "clip_path": "/root/.cache/shorts_clips/0d625edb0a79eb4e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/adeffeb6f2eac98a.mp4"
+  },
+  {
+   "say": "Dogs, though, still have a working sweet gene.",
+   "clip_id": 12867,
+   "clip2_id": 65620,
+   "punch": "DOGS",
+   "punch_y": 0.66,
+   "punch_delay": 0.2,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/da409036838c56cb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c5697273d2081d1c.mp4"
+  },
+  {
+   "say": "Cats can taste a molecule that signals meat. So when your cat steals a hot dog, it's for the meat. And that's why your cat can't taste sugar.",
+   "clip_id": 4916,
+   "clip2_id": 133587,
+   "punch": "MEAT",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "items": [
+    {
+     "emoji": "🌭",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/6df417250bf760a8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2bbee0a9745d2ce9.mp4"
+  }
+ ],
+ "credits": []
+}

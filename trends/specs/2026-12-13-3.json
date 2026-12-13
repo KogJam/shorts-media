@@ -1,0 +1,180 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-how-chickadees-survive-40-below",
+ "hook": "12 grams vs. 40 below",
+ "title": "How a 12-Gram Bird Survives 40 Below (It Shivers All Night) #shorts",
+ "description": "Black-capped chickadees weigh about 12 grams, yet survive northern nights of 40 below. They gain about 10% of their body weight in fat every day, roost in tiny tree holes, lower their body temperature by about 15°F and shiver all night (NPS, National Wildlife Federation, Univ. of Alaska Fairbanks).\n\nFollow for what's trending, explained!\n\n#birds #chickadee #animalfacts #winter #shorts",
+ "tags": [
+  "chickadee winter",
+  "how birds survive winter",
+  "chickadee",
+  "bird facts",
+  "animal facts",
+  "winter",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How does a tiny chickadee survive 40 below?",
+   "clip_id": 326749,
+   "clip2_id": 326748,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/75c9a634fc4d4e85.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b2a5ae558f232e40.mp4"
+  },
+  {
+   "say": "It weighs just 12 grams, about as much as a handful of paper clips.",
+   "clip_id": 321810,
+   "clip2_id": 322014,
+   "number": {
+    "value": 12,
+    "prefix": "",
+    "suffix": " g",
+    "label": "body weight",
+    "y": 0.5
+   },
+   "items": [
+    {
+     "emoji": "📎",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/09af77b4c0389830.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d76e3d852a1646c7.mp4"
+  },
+  {
+   "say": "Yet it lives through northern winter nights of 40 below zero.",
+   "clip_id": 142795,
+   "clip2_id": 61818,
+   "inset_id": 79488,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "number": {
+    "value": 40,
+    "prefix": "-",
+    "suffix": "°",
+    "label": "winter nights",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/6447710acde3b594.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1c391ac069b9259a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f231af5ebc2e0c96.mp4"
+  },
+  {
+   "say": "Its secret: every day it eats enough to gain about 10 percent of its body weight in fat.",
+   "clip_id": 241019,
+   "clip2_id": 99891,
+   "number": {
+    "value": 10,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "fat every day",
+    "y": 0.5
+   },
+   "punch": "FAT",
+   "punch_y": 0.66,
+   "punch_delay": 4.0,
+   "clip_path": "/root/.cache/shorts_clips/5916ca692888df74.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8e0121723e0fdf18.mp4"
+  },
+  {
+   "say": "At dusk, it squeezes into a tree hole about the size of a coin.",
+   "clip_id": 143482,
+   "clip2_id": 246391,
+   "items": [
+    {
+     "emoji": "🌳",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0,
+     "cross": false
+    },
+    {
+     "emoji": "🪙",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.6,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f589a6acfa480042.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e2aacc0c9841591c.mp4"
+  },
+  {
+   "say": "Then it shivers all night long, burning that fat for heat.",
+   "clip_id": 132543,
+   "clip2_id": 61992,
+   "punch": "SHIVERS",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "items": [
+    {
+     "emoji": "🔥",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.4,
+     "cross": false
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/c5665bab7b4b9659.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2edcc72f4333497b.mp4"
+  },
+  {
+   "say": "It even turns its body heat down about 15 degrees Fahrenheit to save fuel.",
+   "clip_id": 79488,
+   "clip2_id": 326749,
+   "number": {
+    "value": 15,
+    "prefix": "-",
+    "suffix": "°F",
+    "label": "body temperature",
+    "y": 0.5
+   },
+   "clip_path": "/root/.cache/shorts_clips/f231af5ebc2e0c96.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/75c9a634fc4d4e85.mp4"
+  },
+  {
+   "say": "By morning, most of that fat is gone, so it starts eating again. That's how a tiny chickadee survives 40 below.",
+   "clip_id": 140767,
+   "clip2_id": 326748,
+   "inset_id": 322014,
+   "inset_x": 0.28,
+   "inset_y": 0.34,
+   "inset_delay": 0.6,
+   "inset_tilt": -5,
+   "punch": "AGAIN",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/dfbdc659788f9e9c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b2a5ae558f232e40.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d76e3d852a1646c7.mp4"
+  }
+ ],
+ "credits": []
+}
