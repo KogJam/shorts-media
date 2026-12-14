@@ -1,0 +1,89 @@
+{
+ "id": "jay-ep38-forgot-name",
+ "title": "When You Forget His Name Instantly",
+ "hook": "POV: you forgot his name instantly",
+ "engine": "gemini",
+ "music_seed": 38,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, trying not to laugh"
+  }
+ },
+ "lines": [
+  {
+   "say": "He told you his name two seconds ago. It's gone.",
+   "img": "out/jay/ep38/a1_handshake.png",
+   "key": "gone",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Your brain heard it and just said: nope.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "nope",
+   "move": "push"
+  },
+  {
+   "say": "He says your name every sentence. Jay! Jay, my man!",
+   "img": "out/jay/ep38/k1_point.png",
+   "key": "Jay",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "Who the hell remembers names? Psychopaths.",
+   "img": "jay/lib/jay_party_nervous_nod.png",
+   "key": "Psychopaths",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Yo Jay, introduce me to your new friend!",
+   "img": "out/jay/ep38/t1_theo_grin.png",
+   "key": "introduce",
+   "move": "snap",
+   "who": "theo"
+  },
+  {
+   "say": "Theo, this is... the legend. The guy. My guy.",
+   "img": "out/jay/ep38/a2_present.png",
+   "key": "legend",
+   "move": "pan_l",
+   "sfx": "pop"
+  },
+  {
+   "say": "Genius move: hand him your phone. Put your number in.",
+   "img": "out/jay/ep38/a3_phone.png",
+   "key": "Genius",
+   "move": "push"
+  },
+  {
+   "say": "He saves himself as: You forgot my name, dumbass.",
+   "img": "out/jay/ep38/k2_smirk.png",
+   "key": "dumbass",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "His name is Kevin, by the way. Kevin!",
+   "img": "out/jay/ep38/t2_laugh.png",
+   "key": "Kevin",
+   "move": "snap",
+   "who": "theo"
+  },
+  {
+   "say": "Kevin. Kevin. Kevin. Two seconds later? Gone.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "gone",
+   "move": "pull"
+  }
+ ]
+}
