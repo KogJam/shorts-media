@@ -1,0 +1,178 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-catch-your-yawns",
+ "hook": "You yawn. Your dog yawns?",
+ "title": "Why Your Dog Yawns When You Yawn (72% Did It) #shorts",
+ "description": "In a 2008 Birkbeck, University of London study, 21 of 29 dogs yawned after watching a person yawn, but none did when the person only opened their mouth (Joly-Mascheroni et al., Biology Letters). A 2012 study found dogs catch yawns from sound alone, more from familiar people. Empathy is one explanation; it's still debated.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #yawn #shorts",
+ "tags": [
+  "why does my dog yawn when i yawn",
+  "contagious yawning dogs",
+  "dog facts",
+  "dog behavior",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your dog yawn when you yawn?",
+   "clip_id": 132257,
+   "clip2_id": 108132,
+   "items": [
+    {
+     "emoji": "🥱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Because yawns are contagious, even between species.",
+   "clip_id": 44647,
+   "clip2_id": 109826,
+   "punch": "CONTAGIOUS",
+   "punch_y": 0.66,
+   "punch_delay": 1.0
+  },
+  {
+   "say": "In 2008, scientists in London yawned in front of 29 dogs.",
+   "clip_id": 219661,
+   "clip2_id": 119799,
+   "number": {
+    "value": 29,
+    "label": "dogs tested",
+    "y": 0.52,
+    "delay": 1.6
+   },
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "say": "21 of them yawned back. That's 72 percent.",
+   "clip_id": 341262,
+   "clip2_id": 359708,
+   "number": {
+    "value": 72,
+    "suffix": "%",
+    "label": "yawned back",
+    "y": 0.52,
+    "delay": 1.4
+   }
+  },
+  {
+   "say": "But when the people just opened their mouths, without yawning, not one dog yawned.",
+   "clip_id": 65530,
+   "clip2_id": 233504,
+   "items": [
+    {
+     "emoji": "😮",
+     "x": 0.5,
+     "y": 0.34,
+     "size": 0.18,
+     "anim": "pop",
+     "delay": 0.8,
+     "cross": true
+    }
+   ],
+   "punch": "ZERO",
+   "punch_y": 0.66,
+   "punch_delay": 3.2
+  },
+  {
+   "say": "Later, dogs caught yawns from a sound recording alone, and more from their owner than a stranger.",
+   "clip_id": 171030,
+   "clip2_id": 15305,
+   "inset_id": 44647,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 0.6,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 0.5
+    }
+   ],
+   "punch": "OWNER",
+   "punch_y": 0.66,
+   "punch_delay": 3.4
+  },
+  {
+   "say": "People catch about half the yawns they see. Chimps, about a third.",
+   "clip_id": 134320,
+   "clip2_id": 127591,
+   "bars": [
+    {
+     "label": "Dogs",
+     "value": 72,
+     "show": "72%",
+     "emoji": "🐶"
+    },
+    {
+     "label": "Humans",
+     "value": 50,
+     "show": "~50%",
+     "emoji": "🙂"
+    },
+    {
+     "label": "Chimps",
+     "value": 33,
+     "show": "~33%",
+     "emoji": "🐒"
+    }
+   ],
+   "bars_y": 0.5
+  },
+  {
+   "say": "Scientists think it may be empathy. So yawn at your dog, and see if it yawns back.",
+   "clip_id": 37477,
+   "clip2_id": 37476,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ]
+  }
+ ],
+ "credits": [
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132257/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-108132/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-44647/",
+  "Meditation_hypnosis (Pixabay): https://pixabay.com/videos/id-109826/",
+  "blackstone01 (Pixabay): https://pixabay.com/videos/id-219661/",
+  "27957934 (Pixabay): https://pixabay.com/videos/id-119799/",
+  "los3amigos_Flipado (Pixabay): https://pixabay.com/videos/id-341262/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-359708/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-65530/",
+  "MountainDweller (Pixabay): https://pixabay.com/videos/id-233504/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-171030/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-44647/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-134320/",
+  "Juncala (Pixabay): https://pixabay.com/videos/id-127591/",
+  "ElfinFox (Pixabay): https://pixabay.com/videos/id-37477/",
+  "ElfinFox (Pixabay): https://pixabay.com/videos/id-37476/"
+ ]
+}

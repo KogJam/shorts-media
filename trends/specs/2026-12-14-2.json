@@ -1,0 +1,161 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-goldfish-memory-myth",
+ "hook": "3-second memory? Not even close.",
+ "title": "Goldfish Don't Have a 3-Second Memory (They Can Tell Time) #shorts",
+ "description": "Goldfish can remember for at least three months. At the University of Plymouth, goldfish learned to press a lever for food, and when it only worked for one hour a day they pressed mostly around that hour. In Israel, fish trained to a feeding sound and released still came back to it five months later.\n\nFollow for what's trending, explained!\n\n#goldfish #fish #animalfacts #mythbusting #shorts",
+ "tags": [
+  "goldfish memory",
+  "3 second memory myth",
+  "goldfish facts",
+  "fish facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Goldfish don't have a three second memory.",
+   "clip_id": 173684,
+   "clip2_id": 59941,
+   "items": [
+    {
+     "emoji": "🐠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": false
+    }
+   ]
+  },
+  {
+   "say": "They can remember things for at least three months.",
+   "clip_id": 14094,
+   "clip2_id": 277495,
+   "number": {
+    "value": 3,
+    "suffix": " months",
+    "label": "of memory, at least",
+    "y": 0.52,
+    "delay": 1.4
+   }
+  },
+  {
+   "say": "At the University of Plymouth, goldfish learned to push a lever to get food.",
+   "clip_id": 238415,
+   "clip2_id": 98,
+   "items": [
+    {
+     "emoji": "🕹️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.2
+    }
+   ],
+   "punch": "LEVER",
+   "punch_y": 0.66,
+   "punch_delay": 2.6
+  },
+  {
+   "say": "Then scientists made the lever work for only one hour a day.",
+   "clip_id": 15604,
+   "clip2_id": 7549,
+   "punch": "1 HOUR",
+   "punch_y": 0.66,
+   "punch_delay": 2.0
+  },
+  {
+   "say": "The fish started pressing it mostly around that hour. They can tell time.",
+   "clip_id": 274038,
+   "clip2_id": 5652,
+   "inset_id": 15604,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 1.6,
+   "inset_tilt": 5,
+   "items": [
+    {
+     "emoji": "⏰",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "shake",
+     "delay": 2.6
+    }
+   ],
+   "punch": "TELL TIME",
+   "punch_y": 0.66,
+   "punch_delay": 3.2
+  },
+  {
+   "say": "In Israel, fish were trained to come to a sound at feeding time, then set free.",
+   "clip_id": 165132,
+   "clip2_id": 184799,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Five months later, they still came back when they heard it.",
+   "clip_id": 10531,
+   "clip2_id": 38546,
+   "number": {
+    "value": 5,
+    "suffix": " months",
+    "label": "later, they came back",
+    "y": 0.52,
+    "delay": 0.4
+   }
+  },
+  {
+   "say": "So the only thing that's short here is the myth. Goldfish don't have a three second memory.",
+   "clip_id": 235764,
+   "clip2_id": 173684,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "punch": "MYTH",
+   "punch_y": 0.66,
+   "punch_delay": 2.2
+  }
+ ],
+ "credits": [
+  "sunprince882 (Pixabay): https://pixabay.com/videos/id-173684/",
+  "HuyNgan (Pixabay): https://pixabay.com/videos/id-59941/",
+  "7898250 (Pixabay): https://pixabay.com/videos/id-14094/",
+  "Kanenori (Pixabay): https://pixabay.com/videos/id-277495/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-238415/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-98/",
+  "maraexsoft (Pixabay): https://pixabay.com/videos/id-15604/",
+  "PIRO4D (Pixabay): https://pixabay.com/videos/id-7549/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-274038/",
+  "Dieter_G (Pixabay): https://pixabay.com/videos/id-5652/",
+  "maraexsoft (Pixabay): https://pixabay.com/videos/id-15604/",
+  "rubensukatendel (Pixabay): https://pixabay.com/videos/id-165132/",
+  "hunghq88 (Pixabay): https://pixabay.com/videos/id-184799/",
+  "masbebet (Pixabay): https://pixabay.com/videos/id-10531/",
+  "lainguyen0786 (Pixabay): https://pixabay.com/videos/id-38546/",
+  "baranova_n (Pixabay): https://pixabay.com/videos/id-235764/",
+  "sunprince882 (Pixabay): https://pixabay.com/videos/id-173684/"
+ ]
+}

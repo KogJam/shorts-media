@@ -1,0 +1,155 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-have-slit-pupils",
+ "hook": "Cat pupils aren't round. Why?",
+ "title": "Why Cats Have Slit Pupils (It's a Built-In Rangefinder) #shorts",
+ "description": "A 2015 Berkeley/Durham study (Banks et al., Science Advances) found vertical slit pupils mostly in ambush predators active day and night: 44 of 65 frontal-eyed ambush hunters had them, and 82% of those stand under 42 cm. Slits keep vertical edges sharp and blur horizontal ones, helping short hunters judge distance. A house cat's pupil can change area about 135-fold, ours about 15-fold.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #animalfacts #science #shorts",
+ "tags": [
+  "why do cats have slit pupils",
+  "cat eyes",
+  "cat pupils",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats have slit shaped pupils?",
+   "clip_id": 147960,
+   "clip2_id": 167029,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Those slits work like a built in rangefinder for ambush hunters.",
+   "clip_id": 293713,
+   "clip2_id": 34993,
+   "punch": "RANGEFINDER",
+   "punch_y": 0.66,
+   "punch_delay": 1.2
+  },
+  {
+   "say": "Berkeley scientists found that 44 of 65 ambush predators with forward facing eyes have vertical slits.",
+   "clip_id": 21160,
+   "clip2_id": 28282,
+   "number": {
+    "value": 44,
+    "suffix": " of 65",
+    "label": "ambush hunters had slits",
+    "y": 0.52,
+    "delay": 2.6
+   },
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "say": "A slit keeps upright edges sharp and blurs flat ones, so the cat can judge how far away prey is.",
+   "clip_id": 130424,
+   "clip2_id": 167029,
+   "inset_id": 293713,
+   "inset_x": 0.72,
+   "inset_y": 0.32,
+   "inset_delay": 1.0,
+   "inset_tilt": 5,
+   "punch": "DISTANCE",
+   "punch_y": 0.66,
+   "punch_delay": 3.6
+  },
+  {
+   "say": "It works best low to the ground. 82 percent of slit eyed hunters stand under 42 centimeters.",
+   "clip_id": 273307,
+   "clip2_id": 287503,
+   "items": [
+    {
+     "emoji": "🦊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "number": {
+    "value": 82,
+    "suffix": "%",
+    "label": "are under 42 cm tall",
+    "y": 0.52,
+    "delay": 1.8
+   }
+  },
+  {
+   "say": "Taller cats, like lions, have round pupils.",
+   "clip_id": 9579,
+   "clip2_id": 215846,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "punch": "ROUND",
+   "punch_y": 0.66,
+   "punch_delay": 1.8
+  },
+  {
+   "say": "A cat's pupil area can change 135 times, ours only 15. That's why cats have slit shaped pupils.",
+   "clip_id": 147960,
+   "clip2_id": 65438,
+   "bars": [
+    {
+     "label": "Cat",
+     "value": 135,
+     "show": "135x",
+     "emoji": "🐱"
+    },
+    {
+     "label": "Human",
+     "value": 15,
+     "show": "15x",
+     "emoji": "🙂"
+    }
+   ],
+   "bars_y": 0.5
+  }
+ ],
+ "credits": [
+  "PhamMinhDuy1 (Pixabay): https://pixabay.com/videos/id-147960/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-167029/",
+  "JACLOU-DL (Pixabay): https://pixabay.com/videos/id-293713/",
+  "VegaPro_electrozapchasti (Pixabay): https://pixabay.com/videos/id-34993/",
+  "dmclausen (Pixabay): https://pixabay.com/videos/id-21160/",
+  "pasja1000 (Pixabay): https://pixabay.com/videos/id-28282/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130424/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-167029/",
+  "JACLOU-DL (Pixabay): https://pixabay.com/videos/id-293713/",
+  "MustaKor (Pixabay): https://pixabay.com/videos/id-273307/",
+  "City_at_Night (Pixabay): https://pixabay.com/videos/id-287503/",
+  "Luiz-Jorge-Artista (Pixabay): https://pixabay.com/videos/id-9579/",
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-215846/",
+  "PhamMinhDuy1 (Pixabay): https://pixabay.com/videos/id-147960/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/"
+ ]
+}
