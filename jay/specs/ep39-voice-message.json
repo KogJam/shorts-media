@@ -1,0 +1,105 @@
+{
+ "id": "jay-ep39-voice-message",
+ "title": "When The Voice Message Plays On Speaker",
+ "hook": "POV: his voice message plays on speaker",
+ "engine": "gemini",
+ "music_seed": 39,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy shouting a quick excited voice message to his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "Bro! Did the butt cream work?!",
+   "img": "out/jay/ep39/a1_horror.png",
+   "key": "butt",
+   "move": "snap",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "Theo's voice message. Full volume. Silent waiting room.",
+   "img": "out/jay/ep39/b1_stare.png",
+   "key": "silent",
+   "move": "push"
+  },
+  {
+   "say": "You hit stop. It gets louder.",
+   "img": "out/jay/ep39/a2_thumbs.png",
+   "key": "louder",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "You said it burns like a damn barbecue!",
+   "img": "out/jay/ep39/t1_theo.png",
+   "key": "barbecue",
+   "move": "snap",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "Grandma lowers her magazine. She has questions.",
+   "img": "out/jay/ep39/gr1_magazine.png",
+   "key": "questions",
+   "move": "push"
+  },
+  {
+   "say": "You stuff the phone in your bag. Now the bag is talking.",
+   "img": "out/jay/ep39/a3_bag.png",
+   "key": "talking",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "And stop scratching on the bus, you monkey!",
+   "img": "out/jay/ep39/t2_theo.png",
+   "key": "monkey",
+   "move": "snap",
+   "who": "theo"
+  },
+  {
+   "say": "You blame the old man next to you. Disgusting, sir.",
+   "img": "out/jay/ep39/a4_innocent.png",
+   "key": "Disgusting",
+   "move": "pan_l",
+   "sfx": "pop"
+  },
+  {
+   "say": "Then the nurse walks in. Butt cream guy? You're next.",
+   "img": "out/jay/ep39/n1_nurse.png",
+   "key": "next",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Grandma slips you a green tube. This is the good shit, honey.",
+   "img": "out/jay/ep39/gr2_tube.png",
+   "key": "good",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Next day, new message. You're smart now. Headphones in. Play.",
+   "img": "out/jay/ep39/a5_earbuds.png",
+   "key": "smart",
+   "move": "push"
+  },
+  {
+   "say": "They're not connected.",
+   "img": "out/jay/ep39/b1_stare.png",
+   "key": "connected",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
