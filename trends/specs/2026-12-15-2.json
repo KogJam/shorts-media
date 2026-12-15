@@ -1,0 +1,184 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-kick-belly-scratch",
+ "hook": "Scratch here. Leg goes crazy.",
+ "title": "Why Dogs Kick When You Scratch Their Belly (It's a Reflex) #shorts",
+ "description": "When you hit the right spot, nerves in your dog's skin signal the spinal cord, and the spinal cord makes the leg kick. No decision needed. It's called the scratch reflex, and it helps dogs get rid of fleas and other irritations. Vets even use it when checking for nerve problems.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #funnydog #shorts",
+ "tags": [
+  "why do dogs kick when you scratch them",
+  "dog scratch reflex",
+  "dog leg kicking belly rub",
+  "dog facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do dogs kick when you scratch their belly?",
+   "clip_id": 20608,
+   "clip2_id": 109611,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/bd566056d0718427.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/26e3aef9dc66d98e.mp4"
+  },
+  {
+   "say": "Your dog isn't deciding to do it. The signal doesn't even need its brain.",
+   "clip_id": 15305,
+   "clip2_id": 132355,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.5,
+     "y": 0.34,
+     "size": 0.18,
+     "anim": "pop",
+     "delay": 2.2,
+     "cross": true
+    }
+   ],
+   "punch": "NO BRAIN",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0af119a5cea3e194.mp4"
+  },
+  {
+   "say": "Nerves in the skin message the spinal cord, and the spinal cord tells the leg: kick!",
+   "clip_id": 111252,
+   "clip2_id": 133963,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pulse",
+     "delay": 0.5
+    }
+   ],
+   "punch": "KICK!",
+   "punch_y": 0.66,
+   "punch_delay": 3.9,
+   "clip_path": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e1cba1976aef3d18.mp4"
+  },
+  {
+   "say": "It's called the scratch reflex, and it works best in one saddle-shaped zone around the body.",
+   "clip_id": 3756,
+   "clip2_id": 77623,
+   "inset_id": 109611,
+   "inset_x": 0.72,
+   "inset_y": 0.34,
+   "inset_delay": 0.8,
+   "inset_tilt": 5,
+   "punch": "SADDLE ZONE",
+   "punch_y": 0.66,
+   "punch_delay": 2.9,
+   "clip_path": "/root/.cache/shorts_clips/18aab6665ea011fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+   "inset_path": "/root/.cache/shorts_clips/26e3aef9dc66d98e.mp4"
+  },
+  {
+   "say": "The job? Pest control. To that reflex, your fingers could be a flea.",
+   "clip_id": 222838,
+   "clip2_id": 133963,
+   "items": [
+    {
+     "emoji": "🐜",
+     "x": 0.5,
+     "y": 0.34,
+     "size": 0.17,
+     "anim": "shake",
+     "delay": 2.2
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e1cba1976aef3d18.mp4"
+  },
+  {
+   "say": "Scientists were already studying it in dogs back in 1906.",
+   "clip_id": 109817,
+   "clip2_id": 45934,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "1906",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/f73a282e5da41be1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d1dd2225efe22630.mp4"
+  },
+  {
+   "say": "And vets still use that kick to check for nerve damage.",
+   "clip_id": 111268,
+   "clip2_id": 251873,
+   "items": [
+    {
+     "emoji": "🩺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/adfbc9bd5a7016de.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4"
+  },
+  {
+   "say": "So a kicking leg doesn't prove your dog loves it. But if it rolls over for more, keep scratching.",
+   "clip_id": 219661,
+   "clip2_id": 109611,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 2.9
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a33ca1c1333d0de8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/26e3aef9dc66d98e.mp4"
+  }
+ ],
+ "credits": [
+  "ElenLackner (Pixabay): https://pixabay.com/videos/id-20608/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109611/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132355/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111252/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-133963/",
+  "Myriams-Fotos (Pixabay): https://pixabay.com/videos/id-3756/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77623/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109611/",
+  "goutamdasg6 (Pixabay): https://pixabay.com/videos/id-222838/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-133963/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109817/",
+  "BrendaLanddeck (Pixabay): https://pixabay.com/videos/id-45934/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-111268/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "blackstone01 (Pixabay): https://pixabay.com/videos/id-219661/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-109611/"
+ ]
+}

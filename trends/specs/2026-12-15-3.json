@@ -1,0 +1,172 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-pandas-are-black-and-white",
+ "hook": "Worst camouflage ever? Nope.",
+ "title": "Why Pandas Are Black and White (It's Actually Camouflage) #shorts",
+ "description": "A 2017 study in Behavioral Ecology compared pandas with 195 other carnivore species: white fur matches snow, black arms and legs match shade, and the ears and eye patches probably send signals. A 2021 study of photos of wild pandas found their outline breaks up at a distance.\n\nFollow for what's trending, explained!\n\n#panda #pandas #animalfacts #wildlife #shorts",
+ "tags": [
+  "why are pandas black and white",
+  "panda facts",
+  "panda camouflage",
+  "giant panda",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are pandas black and white?",
+   "clip_id": 81457,
+   "clip2_id": 137015,
+   "items": [
+    {
+     "emoji": "🐼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4"
+  },
+  {
+   "say": "It's to hide. Seriously.",
+   "clip_id": 136771,
+   "clip2_id": 331151,
+   "punch": "TO HIDE",
+   "punch_y": 0.66,
+   "punch_delay": 0.4,
+   "clip_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a14f42cdb2ecc22.mp4"
+  },
+  {
+   "say": "In 2017, scientists compared them with 195 other carnivores.",
+   "clip_id": 137015,
+   "clip2_id": 26930,
+   "number": {
+    "value": 195,
+    "label": "other species",
+    "y": 0.52,
+    "delay": 2.0
+   },
+   "clip_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7db1178d3e72de66.mp4"
+  },
+  {
+   "say": "White fur blends into snow. Black arms and legs melt into the shade.",
+   "clip_id": 142579,
+   "clip2_id": 331151,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "spin",
+     "delay": 0.4
+    }
+   ],
+   "punch": "SNOW + SHADE",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a14f42cdb2ecc22.mp4"
+  },
+  {
+   "say": "Why both? Bamboo never makes them fat enough to sleep through winter. So one coat has to work all year.",
+   "clip_id": 6712,
+   "clip2_id": 136771,
+   "items": [
+    {
+     "emoji": "💤",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "float",
+     "delay": 1.0
+    }
+   ],
+   "punch": "ALL YEAR",
+   "punch_y": 0.66,
+   "punch_delay": 5.2,
+   "clip_path": "/root/.cache/shorts_clips/d7328c9c08256f19.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4"
+  },
+  {
+   "say": "Dark ears may say: I'm fierce. And eye patches may help pandas recognize each other.",
+   "clip_id": 81457,
+   "clip2_id": 137015,
+   "items": [
+    {
+     "emoji": "😠",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.2
+    }
+   ],
+   "punch": "FIERCE",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4"
+  },
+  {
+   "say": "And photos of wild pandas show their outline breaks up from far away.",
+   "clip_id": 272562,
+   "clip2_id": 72924,
+   "items": [
+    {
+     "emoji": "📷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.14,
+     "anim": "pop",
+     "delay": 1.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3486162d5cf1d97a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c756b11fa623cd27.mp4"
+  },
+  {
+   "say": "They only look obvious because we see them up close. In the wild, you might walk right past.",
+   "clip_id": 136771,
+   "clip2_id": 81457,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.75,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.2
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4"
+  }
+ ],
+ "credits": [
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81457/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-137015/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-136771/",
+  "u_0723i9qoo4 (Pixabay): https://pixabay.com/videos/id-331151/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-137015/",
+  "dianakuehn30010 (Pixabay): https://pixabay.com/videos/id-26930/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-142579/",
+  "u_0723i9qoo4 (Pixabay): https://pixabay.com/videos/id-331151/",
+  "nathan-osman (Pixabay): https://pixabay.com/videos/id-6712/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-136771/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81457/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-137015/",
+  "JoshuaWoroniecki (Pixabay): https://pixabay.com/videos/id-272562/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-72924/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-136771/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81457/"
+ ]
+}
