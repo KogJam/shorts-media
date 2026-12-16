@@ -1,0 +1,111 @@
+{
+ "id": "jay-ep40-wrong-car",
+ "title": "When You Get In The Wrong Car",
+ "hook": "POV: this isn't your car",
+ "engine": "gemini",
+ "music_seed": 40,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy yelling at his friend on the phone, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You're in the wrong car.",
+   "img": "out/jay/ep40/a1_wrongcar.png",
+   "key": "wrong",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Nobody says a word. Your seatbelt is already on.",
+   "img": "out/jay/ep40/a2_belt.png",
+   "key": "seatbelt",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "And you opened with: step on it, dumbass.",
+   "img": "out/jay/ep40/a3_stepon.png",
+   "key": "dumbass",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Theo is parked right behind you. Filming.",
+   "img": "out/jay/ep40/t1_a.png",
+   "key": "Filming",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "A normal person gets out. You say: nice car.",
+   "img": "out/jay/ep40/a4_dash.png",
+   "key": "normal",
+   "move": "pan_r"
+  },
+  {
+   "say": "He says: I'm waiting for my wife.",
+   "img": "out/jay/ep40/w1_walter.png",
+   "key": "wife",
+   "move": "push"
+  },
+  {
+   "say": "You pull the handle. Child lock.",
+   "img": "out/jay/ep40/a5_handle.png",
+   "key": "Child",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then the wife shows up. You send her to the back seat.",
+   "img": "out/jay/ep40/wf1_a.png",
+   "key": "back",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Wrong car, you clown! Get out!",
+   "img": "out/jay/ep40/t2_theo.png",
+   "key": "clown",
+   "move": "snap",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "Too late. You live here now.",
+   "img": "out/jay/ep40/a6_shrug.png",
+   "key": "live",
+   "move": "pull"
+  },
+  {
+   "say": "One hour later. Their soup is fucking incredible.",
+   "img": "out/jay/ep40/d1_soup.png",
+   "key": "soup",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "They hug you goodbye. Theo's finally outside.",
+   "img": "out/jay/ep40/h1_bye.png",
+   "key": "finally",
+   "move": "pan_l",
+   "sfx": "pop"
+  },
+  {
+   "say": "You jump in. That's not Theo.",
+   "img": "out/jay/ep40/b1_biker.png",
+   "key": "not",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
