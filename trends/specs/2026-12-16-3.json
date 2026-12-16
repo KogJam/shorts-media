@@ -1,0 +1,188 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-knock-things-over",
+ "hook": "Your cat does it on purpose",
+ "title": "Why Cats Knock Things Off Tables (You Trained Them) #shorts",
+ "description": "Vets and cat behaviorists point to three reasons cats push things off tables: hunting instinct, play, and the reaction they get from you. Picking the item up again can turn it into a game, so stay calm and offer toys instead.\n\nFollow for what's trending, explained!\n\n#cats #catbehavior #catfacts #animalfacts #shorts",
+ "tags": [
+  "why do cats knock things over",
+  "cat behavior",
+  "cats pushing things off tables",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats knock things off tables?",
+   "clip_id": 305341,
+   "clip2_id": 65438,
+   "items": [
+    {
+     "emoji": "🥛",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "drop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/7a697a1cb8262ee8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4"
+  },
+  {
+   "say": "It's not clumsiness. Your cat is running a test.",
+   "clip_id": 65438,
+   "clip2_id": 321925,
+   "punch": "A TEST",
+   "punch_y": 0.66,
+   "punch_delay": 1.9,
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1381141773d4fb80.mp4"
+  },
+  {
+   "say": "To a hunter, that pencil could be a lizard. So: poke it first.",
+   "clip_id": 3779,
+   "clip2_id": 347102,
+   "items": [
+    {
+     "emoji": "✏️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.9
+    }
+   ],
+   "punch": "POKE IT",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/12aaddcba71e2066.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c2fcba56c4a4bddd.mp4"
+  },
+  {
+   "say": "A quick tap shows if it's alive, and if it's safe to hunt.",
+   "clip_id": 293713,
+   "clip2_id": 10819,
+   "items": [
+    {
+     "emoji": "🐾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/50f297d6a50b0439.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7ee6076b0d200ec9.mp4"
+  },
+  {
+   "say": "And when it rolls or falls, the movement switches on the hunting instinct.",
+   "clip_id": 368178,
+   "clip2_id": 179212,
+   "punch": "HUNT MODE",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/349b8c48b5301324.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af8474392d833c02.mp4"
+  },
+  {
+   "say": "But then comes the best part: you.",
+   "clip_id": 321925,
+   "clip2_id": 130789,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "punch": "YOU",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/1381141773d4fb80.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bd9680b768837b9f.mp4"
+  },
+  {
+   "say": "You jump up, you shout, you put it back. For a bored cat, that's a game.",
+   "clip_id": 227102,
+   "clip2_id": 130424,
+   "items": [
+    {
+     "emoji": "🎮",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.2
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/a6754f8f61f005ef.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4"
+  },
+  {
+   "say": "Behavior experts say more attention means more knocking. So stay calm, and offer a toy instead.",
+   "clip_id": 85464,
+   "clip2_id": 368178,
+   "items": [
+    {
+     "emoji": "🧶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.6
+    }
+   ],
+   "punch": "STAY CALM",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/349b8c48b5301324.mp4"
+  },
+  {
+   "say": "Because your cat isn't being mean. It's playing fetch, and you're the dog.",
+   "clip_id": 178913,
+   "clip2_id": 305341,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/fa4c00352660be5e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7a697a1cb8262ee8.mp4"
+  }
+ ],
+ "credits": [
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-305341/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-65438/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-321925/",
+  "InspiredImages (Pixabay): https://pixabay.com/videos/id-3779/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-347102/",
+  "JACLOU-DL (Pixabay): https://pixabay.com/videos/id-293713/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-10819/",
+  "u_x4v4jftaak (Pixabay): https://pixabay.com/videos/id-368178/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-179212/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-321925/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130789/",
+  "FelinosJapan12 (Pixabay): https://pixabay.com/videos/id-227102/",
+  "MabelAmber (Pixabay): https://pixabay.com/videos/id-130424/",
+  "thamnguyen901096 (Pixabay): https://pixabay.com/videos/id-85464/",
+  "u_x4v4jftaak (Pixabay): https://pixabay.com/videos/id-368178/",
+  "jodywhiteley (Pixabay): https://pixabay.com/videos/id-178913/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-305341/"
+ ]
+}

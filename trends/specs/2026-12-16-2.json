@@ -1,0 +1,142 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-baby-elephants-trunk",
+ "hook": "It can't control its own nose",
+ "title": "Why Baby Elephants Suck Their Trunks (Like a Thumb) #shorts",
+ "description": "Newborn elephants have little control over their trunks: more than 50,000 muscle units take months of practice. Until then they drink with their mouths, sometimes step on their own trunk, and suck it for comfort. Even adult bulls do it when they feel unsure.\n\nFollow for what's trending, explained!\n\n#elephant #babyelephant #animalfacts #wildlife #shorts",
+ "tags": [
+  "why do baby elephants suck their trunks",
+  "baby elephant",
+  "elephant trunk",
+  "elephant facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do baby elephants suck their trunks?",
+   "clip_id": 363512,
+   "clip2_id": 126216,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Because they have no idea what else to do with it.",
+   "clip_id": 126216,
+   "clip2_id": 218643,
+   "punch": "NO IDEA",
+   "punch_y": 0.66,
+   "punch_delay": 0.9
+  },
+  {
+   "say": "A trunk has no bones, but more than 50,000 muscle units.",
+   "clip_id": 126213,
+   "clip2_id": 81782,
+   "number": {
+    "value": 50000,
+    "suffix": "+",
+    "label": "muscle units",
+    "y": 0.52,
+    "delay": 1.6
+   }
+  },
+  {
+   "say": "Newborns can barely steer it. It swings around, and sometimes they step on it.",
+   "clip_id": 218643,
+   "clip2_id": 363512,
+   "items": [
+    {
+     "emoji": "🙈",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "punch": "OOPS",
+   "punch_y": 0.66,
+   "punch_delay": 3.4
+  },
+  {
+   "say": "They can't even drink with it. They kneel down and use their mouth.",
+   "clip_id": 126214,
+   "clip2_id": 355721,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "punch": "MOUTH FIRST",
+   "punch_y": 0.66,
+   "punch_delay": 2.8
+  },
+  {
+   "say": "Learning to use it well takes almost a year.",
+   "clip_id": 361057,
+   "clip2_id": 126215,
+   "items": [
+    {
+     "emoji": "📅",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "1 YEAR",
+   "punch_y": 0.66,
+   "punch_delay": 1.8
+  },
+  {
+   "say": "Until then, the trunk is a pretty good pacifier. Sucking it seems to calm them, like a thumb.",
+   "clip_id": 126215,
+   "clip2_id": 244242,
+   "items": [
+    {
+     "emoji": "👶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.2
+    }
+   ],
+   "punch": "LIKE A THUMB",
+   "punch_y": 0.66,
+   "punch_delay": 4.2
+  },
+  {
+   "say": "And they never fully grow out of it. Even huge adult bulls do it when they're nervous.",
+   "clip_id": 376536,
+   "clip2_id": 81782,
+   "items": [
+    {
+     "emoji": "😬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.2
+    }
+   ]
+  }
+ ]
+}
