@@ -1,0 +1,609 @@
+{
+ "id": "long-2026-12-16-meow",
+ "title": "Why Cats Meow at You, Not Each Other (+9 Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "NOT FOR CATS?!",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "Goldfish can tell time. And in 2022, six of them learned to drive.",
+   "q": "goldfish",
+   "q2": "goldfish aquarium",
+   "clip": "/root/.cache/shorts_clips/c325fe622e5670a2.mp4",
+   "clip_id": 173684,
+   "clip2": "/root/.cache/shorts_clips/da6d221d14858781.mp4",
+   "clip2_id": 40287
+  },
+  {
+   "say": "A cat with a broken gene. A dog that changes its pitch to match the music. And a baby elephant that has no idea what its own nose is for.",
+   "q": "baby elephant",
+   "q2": "elephant calf",
+   "clip": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+   "clip_id": 363512,
+   "clip2": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4",
+   "clip2_id": 126216
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is a sound you hear every day. Your cat makes it for you, and almost never for another cat.",
+   "q": "cat meow",
+   "q2": "cat face",
+   "clip": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+   "clip_id": 180693,
+   "clip2": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+   "clip2_id": 202831
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Why dog paws smell like corn chips",
+   "scenes": [
+    {
+     "say": "Sniff your dog's paw, and you may smell corn chips.",
+     "q": "dog paw",
+     "q2": "dog paws",
+     "clip": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+     "clip_id": 15305,
+     "clip2": "/root/.cache/shorts_clips/1571abf611fecd0b.mp4",
+     "clip2_id": 45587
+    },
+    {
+     "say": "Blame bacteria. Vets point to two common kinds that live on the skin, and give off a yeasty, chippy smell.",
+     "q": "bacteria",
+     "q2": "microscope bacteria",
+     "clip": "/root/.cache/shorts_clips/12d199574c262b34.mp4",
+     "clip_id": 262188,
+     "clip2": "/root/.cache/shorts_clips/279f3f76e08f57b4.mp4",
+     "clip2_id": 197486
+    },
+    {
+     "say": "And a paw is the perfect home. Dogs barely sweat, except through their feet. So between those toes it is warm, damp and furry.",
+     "q": "dog feet",
+     "q2": "dog lying down",
+     "clip": "/root/.cache/shorts_clips/c0423a8be6ad2aa5.mp4",
+     "clip_id": 47892,
+     "clip2": "/root/.cache/shorts_clips/ad2d3df107199d81.mp4",
+     "clip2_id": 77623
+    },
+    {
+     "say": "Vets say a light corn chip smell is completely normal. But if the paw looks red or smells really bad, call the vet.",
+     "q": "veterinarian dog",
+     "q2": "dog licking paw",
+     "clip": "/root/.cache/shorts_clips/1ee5430ca382d9b7.mp4",
+     "clip_id": 135025,
+     "clip2": "/root/.cache/shorts_clips/02321a22aaa5b47d.mp4",
+     "clip2_id": 368117
+    },
+    {
+     "say": "So your dog is not dirty. It is just carrying a tiny zoo on every foot.",
+     "q": "dog running grass",
+     "q2": "dog walking",
+     "clip": "/root/.cache/shorts_clips/4ec92cbd34490ced.mp4",
+     "clip_id": 84757,
+     "clip2": "/root/.cache/shorts_clips/02b1a3fba1b79a1c.mp4",
+     "clip2_id": 45144
+    }
+   ]
+  },
+  {
+   "title": "Why cats have whiskers on their legs",
+   "scenes": [
+    {
+     "say": "Look closely at the back of your cat's front legs. There are four to six extra whiskers hiding there.",
+     "q": "cat paws",
+     "q2": "cat paw",
+     "clip": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+     "clip_id": 179212,
+     "clip2": "/root/.cache/shorts_clips/ef8e1b0b5373aa79.mp4",
+     "clip2_id": 3092
+    },
+    {
+     "say": "They are stiffer and several times thicker than normal hair, and every one is rooted in a pocket full of nerves.",
+     "q": "cat fur closeup",
+     "q2": "cat whiskers",
+     "clip": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip_id": 65438,
+     "clip2": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4",
+     "clip2_id": 35693
+    },
+    {
+     "say": "Cats see badly up close. So when prey is pinned under the paws, these whiskers probably feel what the eyes cannot see.",
+     "q": "cat hunting",
+     "q2": "cat playing toy",
+     "clip": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+     "clip_id": 4216,
+     "clip2": "/root/.cache/shorts_clips/50f297d6a50b0439.mp4",
+     "clip2_id": 293713
+    },
+    {
+     "say": "They may also guide each step in a climb. Species that have them tend to grab things with their front legs, or climb trees.",
+     "q": "cat tree",
+     "q2": "cat climbing",
+     "clip": "/root/.cache/shorts_clips/e4778b11a4a3d0e5.mp4",
+     "clip_id": 32033,
+     "clip2": "/root/.cache/shorts_clips/d9a29d8009267c0b.mp4",
+     "clip2_id": 22835
+    },
+    {
+     "say": "Lemurs have them, and so do many rodents. But your dog does not. And the next animal has a reputation that is completely wrong.",
+     "q": "lemur",
+     "q2": "squirrel",
+     "clip": "/root/.cache/shorts_clips/d2d4c82ec8510292.mp4",
+     "clip_id": 205279,
+     "clip2": "/root/.cache/shorts_clips/fde9a9ab2a8aa295.mp4",
+     "clip2_id": 47438
+    }
+   ]
+  },
+  {
+   "title": "Goldfish can tell time",
+   "scenes": [
+    {
+     "say": "You have heard that a goldfish forgets everything after three seconds. Scientists tested that. It is wrong by months.",
+     "q": "goldfish",
+     "q2": "goldfish bowl",
+     "clip": "/root/.cache/shorts_clips/d8bc59eb269f8f07.mp4",
+     "clip_id": 59941,
+     "clip2": "/root/.cache/shorts_clips/c325fe622e5670a2.mp4",
+     "clip2_id": 173684
+    },
+    {
+     "say": "Goldfish trained to tell smells apart still remembered the lesson at least three months later.",
+     "q": "goldfish aquarium",
+     "q2": "goldfish pond",
+     "clip": "/root/.cache/shorts_clips/dfc36844ab7859bf.mp4",
+     "clip_id": 14094,
+     "clip2": "/root/.cache/shorts_clips/379fe026cfeb5597.mp4",
+     "clip2_id": 98
+    },
+    {
+     "say": "In England, eight goldfish learned to push a lever for food. Then the lever only worked for one hour a day. Soon the fish were pressing it mostly around that hour.",
+     "q": "fish feeding",
+     "q2": "clock",
+     "clip": "/root/.cache/shorts_clips/4234561b7a04d059.mp4",
+     "clip_id": 184799,
+     "clip2": "/root/.cache/shorts_clips/606bda76e55c84eb.mp4",
+     "clip2_id": 15604
+    },
+    {
+     "say": "And in 2022, scientists in Israel put a fish tank on wheels. A camera watched the goldfish, and the tank rolled wherever the fish swam.",
+     "q": "fish tank",
+     "q2": "aquarium fish",
+     "clip": "/root/.cache/shorts_clips/4c3b6192f02e1593.mp4",
+     "clip_id": 146034,
+     "clip2": "/root/.cache/shorts_clips/da6d221d14858781.mp4",
+     "clip2_id": 40287
+    },
+    {
+     "say": "Six goldfish learned to drive across a room to a colored target for a snack. Even when they bumped into a wall on the way.",
+     "q": "orange fish",
+     "q2": "goldfish swimming",
+     "clip": "/root/.cache/shorts_clips/c1ad45376714cbe8.mp4",
+     "clip_id": 330530,
+     "clip2": "/root/.cache/shorts_clips/d8bc59eb269f8f07.mp4",
+     "clip2_id": 59941
+    }
+   ]
+  },
+  {
+   "title": "Why dogs kick when you scratch them",
+   "scenes": [
+    {
+     "say": "You scratch your dog's belly, and one back leg starts kicking like a motor. Your dog is not deciding to do that.",
+     "q": "dog belly",
+     "q2": "dog belly rub",
+     "clip": "/root/.cache/shorts_clips/26e3aef9dc66d98e.mp4",
+     "clip_id": 109611,
+     "clip2": "/root/.cache/shorts_clips/a8da571bd5066b13.mp4",
+     "clip2_id": 159753
+    },
+    {
+     "say": "It is a reflex. Nerves in the skin send a message to the spinal cord, and the spinal cord fires back an order to the leg. Kick.",
+     "q": "petting dog",
+     "q2": "dog lying grass",
+     "clip": "/root/.cache/shorts_clips/a77cd300b032d9a8.mp4",
+     "clip_id": 111923,
+     "clip2": "/root/.cache/shorts_clips/04893da3fb6c48a3.mp4",
+     "clip2_id": 111252
+    },
+    {
+     "say": "The trigger zone is shaped like a saddle, around the back, sides and belly.",
+     "q": "dog back",
+     "q2": "dog closeup",
+     "clip": "/root/.cache/shorts_clips/433b9356fe84a1c4.mp4",
+     "clip_id": 116041,
+     "clip2": "/root/.cache/shorts_clips/9080db06c1a23879.mp4",
+     "clip2_id": 47312
+    },
+    {
+     "say": "The reason is pest control. To that reflex, your fingers could be a flea, a tick or a burr.",
+     "q": "dog scratching",
+     "q2": "dog itching",
+     "clip": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+     "clip_id": 222838,
+     "clip2": "/root/.cache/shorts_clips/4bf28f77cd7358ce.mp4",
+     "clip2_id": 378654
+    },
+    {
+     "say": "So does your dog enjoy it? The kick alone does not tell you. If it moves away, stop. If it rolls over for more, you have your answer.",
+     "q": "happy dog",
+     "q2": "dog rolling grass",
+     "clip": "/root/.cache/shorts_clips/1fba2d450c6e1568.mp4",
+     "clip_id": 179190,
+     "clip2": "/root/.cache/shorts_clips/c528b55aecd174bf.mp4",
+     "clip2_id": 110224
+    }
+   ]
+  },
+  {
+   "title": "Why cats cannot taste sugar",
+   "scenes": [
+    {
+     "say": "Give a cat a piece of candy, and it tastes no sweetness at all. Its sweet sensor has been broken for ages.",
+     "q": "cat eating",
+     "q2": "cat licking",
+     "clip": "/root/.cache/shorts_clips/2bbee0a9745d2ce9.mp4",
+     "clip_id": 133587,
+     "clip2": "/root/.cache/shorts_clips/6d59148121ec775d.mp4",
+     "clip2_id": 49505
+    },
+    {
+     "say": "In 2005, scientists found out why. One gene is missing 247 letters of its code. Without it, a cat's tongue cannot build the sensor for sugar.",
+     "q": "dna",
+     "q2": "dna helix",
+     "clip": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+     "clip_id": 6973,
+     "clip2": "/root/.cache/shorts_clips/ce0f3fa7bce9850f.mp4",
+     "clip2_id": 141412
+    },
+    {
+     "say": "Tigers and cheetahs carry the same broken gene. For an animal that lives on meat, sweetness is simply useless information.",
+     "q": "tiger",
+     "q2": "cheetah",
+     "clip": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4",
+     "clip_id": 145320,
+     "clip2": "/root/.cache/shorts_clips/0bdfc8be76fb208a.mp4",
+     "clip2_id": 319746
+    },
+    {
+     "say": "But cats have a superpower we do not. They can taste a molecule called A T P, and to a cat it is a signal for meat.",
+     "q": "cat food",
+     "q2": "cat eating food",
+     "clip": "/root/.cache/shorts_clips/5b8a8c44750e1b6f.mp4",
+     "clip_id": 2360,
+     "clip2": "/root/.cache/shorts_clips/6df417250bf760a8.mp4",
+     "clip2_id": 4916
+    },
+    {
+     "say": "And in 2023, scientists offered 25 cats different bowls of water. The favorite was savory water with the taste of tuna.",
+     "q": "cat drinking water",
+     "q2": "tuna",
+     "clip": "/root/.cache/shorts_clips/83972879e34bf246.mp4",
+     "clip_id": 133585,
+     "clip2": "/root/.cache/shorts_clips/de94ba21ecc646d8.mp4",
+     "clip2_id": 85470
+    }
+   ]
+  },
+  {
+   "title": "Why pandas are black and white",
+   "scenes": [
+    {
+     "say": "Nothing stands out like a panda. Except scientists think that coat is camouflage.",
+     "q": "panda",
+     "q2": "giant panda",
+     "clip": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4",
+     "clip_id": 137015,
+     "clip2": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+     "clip2_id": 81457
+    },
+    {
+     "say": "A team compared the panda with 195 other meat eating mammals, and 39 kinds of bear.",
+     "q": "bear",
+     "q2": "brown bear",
+     "clip": "/root/.cache/shorts_clips/9ec060ff0bda115d.mp4",
+     "clip_id": 251042,
+     "clip2": "/root/.cache/shorts_clips/6c9c79c27d33252c.mp4",
+     "clip2_id": 43106
+    },
+    {
+     "say": "The answer is two coats in one. The white face, neck and belly hide it in snow. The black arms and legs hide it in shade.",
+     "q": "panda snow",
+     "q2": "snow forest",
+     "clip": "/root/.cache/shorts_clips/0a14f42cdb2ecc22.mp4",
+     "clip_id": 331151,
+     "clip2": "/root/.cache/shorts_clips/665436ad4b65563b.mp4",
+     "clip2_id": 142579
+    },
+    {
+     "say": "Why does it need both? Because bamboo is such poor food that a panda can never get fat enough to sleep through winter.",
+     "q": "panda bamboo",
+     "q2": "panda eating",
+     "clip": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+     "clip_id": 136771,
+     "clip2": "/root/.cache/shorts_clips/54718be0cffd3eab.mp4",
+     "clip2_id": 343645
+    },
+    {
+     "say": "The dark ears may be a warning to predators. And the eye patches may help pandas recognize each other, because the patches differ from panda to panda.",
+     "q": "panda face",
+     "q2": "panda closeup",
+     "clip": "/root/.cache/shorts_clips/3486162d5cf1d97a.mp4",
+     "clip_id": 272562,
+     "clip2": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+     "clip2_id": 81457
+    },
+    {
+     "say": "And it all starts pink. A newborn panda is nearly hairless, and about the size of a stick of butter.",
+     "q": "panda cub",
+     "q2": "baby panda",
+     "clip": "/root/.cache/shorts_clips/fde5be737e35bfa7.mp4",
+     "clip_id": 348505,
+     "clip2": "/root/.cache/shorts_clips/0e49d2fbc4159832.mp4",
+     "clip2_id": 334616
+    }
+   ]
+  },
+  {
+   "title": "Why your dog yawns when you yawn",
+   "scenes": [
+    {
+     "say": "Yawn in front of your dog tonight, and watch closely. It may just yawn back.",
+     "q": "dog yawning",
+     "q2": "dog yawn",
+     "clip": "/root/.cache/shorts_clips/428826dad9ab1c56.mp4",
+     "clip_id": 359708,
+     "clip2": "/root/.cache/shorts_clips/3d84fecb16fae7fb.mp4",
+     "clip2_id": 132257
+    },
+    {
+     "say": "In London, a stranger sat down in front of 29 dogs and yawned. 21 of them yawned too. That is 72 percent.",
+     "q": "dog sitting",
+     "q2": "dog looking",
+     "clip": "/root/.cache/shorts_clips/b666c40c16e9745a.mp4",
+     "clip_id": 110225,
+     "clip2": "/root/.cache/shorts_clips/fb38fba7d83de5f3.mp4",
+     "clip2_id": 341262
+    },
+    {
+     "say": "Then the stranger only opened his mouth, without a real yawn. Not one single dog yawned.",
+     "q": "dog face",
+     "q2": "dog head tilt",
+     "clip": "/root/.cache/shorts_clips/c3be7ed167854591.mp4",
+     "clip_id": 109816,
+     "clip2": "/root/.cache/shorts_clips/ee177486ff5c2dc4.mp4",
+     "clip2_id": 302971
+    },
+    {
+     "say": "In 2013, a team in Tokyo checked whether the dogs were just stressed. Their heart rates did not change. But the dogs yawned more for their owner than for a stranger.",
+     "q": "dog owner",
+     "q2": "woman dog",
+     "clip": "/root/.cache/shorts_clips/75a6c303db2276a0.mp4",
+     "clip_id": 77534,
+     "clip2": "/root/.cache/shorts_clips/3eff54d61898fe6a.mp4",
+     "clip2_id": 110229
+    },
+    {
+     "say": "So it may be a simple form of empathy. Scientists still argue about that. But the next animal has a much bigger problem. Its own face.",
+     "q": "sleepy dog",
+     "q2": "dog sleeping",
+     "clip": "/root/.cache/shorts_clips/5abb37958ac61b5f.mp4",
+     "clip_id": 233504,
+     "clip2": "/root/.cache/shorts_clips/08b759cf1c7ad1d2.mp4",
+     "clip2_id": 127622
+    }
+   ]
+  },
+  {
+   "title": "Why baby elephants suck their trunks",
+   "scenes": [
+    {
+     "say": "A baby elephant is born weighing up to 260 pounds, with a trunk it cannot control.",
+     "q": "baby elephant",
+     "q2": "elephant calf",
+     "clip": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+     "clip_id": 363512,
+     "clip2": "/root/.cache/shorts_clips/92b772ead3217adc.mp4",
+     "clip2_id": 361057
+    },
+    {
+     "say": "A trunk has no bones at all, but more than 50,000 tiny muscle units.",
+     "q": "elephant trunk",
+     "q2": "elephant closeup",
+     "clip": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+     "clip_id": 126213,
+     "clip2": "/root/.cache/shorts_clips/3463c312277db95a.mp4",
+     "clip2_id": 81782
+    },
+    {
+     "say": "So the trunk swings around, flops, and gets in the way. Calves sometimes even step on it.",
+     "q": "baby elephant walking",
+     "q2": "elephant baby",
+     "clip": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4",
+     "clip_id": 126216,
+     "clip2": "/root/.cache/shorts_clips/8c71a798bb163cb5.mp4",
+     "clip2_id": 258583
+    },
+    {
+     "say": "They cannot drink with it either. A young calf kneels down, holds the trunk out to the side, and drinks with its mouth.",
+     "q": "elephant drinking",
+     "q2": "elephant water",
+     "clip": "/root/.cache/shorts_clips/cac4c9da181e4607.mp4",
+     "clip_id": 126214,
+     "clip2": "/root/.cache/shorts_clips/4c83bf1dd5dbf9c0.mp4",
+     "clip2_id": 126212
+    },
+    {
+     "say": "And when a calf is not feeding, it may suck its trunk for comfort, just like a human baby sucks its thumb.",
+     "q": "elephant mother",
+     "q2": "elephant family",
+     "clip": "/root/.cache/shorts_clips/dd6b11aff34d1ac1.mp4",
+     "clip_id": 244242,
+     "clip2": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+     "clip2_id": 134765
+    },
+    {
+     "say": "Grown elephants do it too, usually when they feel nervous or unsure. And speaking of feelings, the next animal sings about them.",
+     "q": "elephant",
+     "q2": "elephant herd",
+     "clip": "/root/.cache/shorts_clips/9d3d157e3ac4371c.mp4",
+     "clip_id": 31773,
+     "clip2": "/root/.cache/shorts_clips/0be16ae65430bef1.mp4",
+     "clip2_id": 215845
+    }
+   ]
+  },
+  {
+   "title": "Why dogs howl to music",
+   "scenes": [
+    {
+     "say": "You play a song, and your dog throws back its head and howls. It is probably not a complaint. Your dog may be joining in.",
+     "q": "dog howling",
+     "q2": "husky howling",
+     "clip": "/root/.cache/shorts_clips/d184ad2daa3d2bfb.mp4",
+     "clip_id": 45972,
+     "clip2": "/root/.cache/shorts_clips/b8dbb42966af9ef0.mp4",
+     "clip2_id": 77511
+    },
+    {
+     "say": "In 2026, scientists tested it. They took the songs that dogs already loved to howl to, and played them in higher and lower keys.",
+     "q": "headphones music",
+     "q2": "piano",
+     "clip": "/root/.cache/shorts_clips/6db712d25c48f7b4.mp4",
+     "clip_id": 13042,
+     "clip2": "/root/.cache/shorts_clips/b50b0aa5fffc4ba5.mp4",
+     "clip2_id": 134486
+    },
+    {
+     "say": "Four fluffy Samoyeds changed the pitch of their howls along with the music.",
+     "q": "samoyed",
+     "q2": "white dog",
+     "clip": "/root/.cache/shorts_clips/23fe4e7bde8036fb.mp4",
+     "clip_id": 385617,
+     "clip2": "/root/.cache/shorts_clips/cd4e8b62cf2a0636.mp4",
+     "clip2_id": 377924
+    },
+    {
+     "say": "Two Shiba Inus took the same test. They did not shift their pitch at all.",
+     "q": "shiba inu",
+     "q2": "shiba",
+     "clip": "/root/.cache/shorts_clips/f02cad0bdc3b4a84.mp4",
+     "clip_id": 156317,
+     "clip2": "/root/.cache/shorts_clips/21f45b336063899b.mp4",
+     "clip2_id": 165806
+    },
+    {
+     "say": "The skill may come from wolves. When a pack howls, each wolf can shift its own pitch, perhaps to make the group sound bigger and stronger.",
+     "q": "wolf howling",
+     "q2": "wolves",
+     "clip": "/root/.cache/shorts_clips/2f9d22676f9c313c.mp4",
+     "clip_id": 65300,
+     "clip2": "/root/.cache/shorts_clips/5056f66a68f3b421.mp4",
+     "clip2_id": 118668
+    },
+    {
+     "say": "So you are not playing a song. You are starting a pack. Now, our number one. The sound that your cat invented for you.",
+     "q": "wolf",
+     "q2": "cat looking camera",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/35c89f787bf5689d.mp4",
+     "clip2_id": 18284
+    }
+   ]
+  },
+  {
+   "title": "Why cats meow at you",
+   "scenes": [
+    {
+     "say": "Your cat meows at you all day long. But put two grown cats together, and they almost never meow at each other.",
+     "q": "cat meowing",
+     "q2": "cat meow",
+     "clip": "/root/.cache/shorts_clips/0624bd4938c5ae46.mp4",
+     "clip_id": 94581,
+     "clip2": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+     "clip2_id": 167029
+    },
+    {
+     "say": "With other cats, they mostly talk through smell and body language.",
+     "q": "two cats",
+     "q2": "cats together",
+     "clip": "/root/.cache/shorts_clips/91149d3f1a80edaf.mp4",
+     "clip_id": 141714,
+     "clip2": "/root/.cache/shorts_clips/c84019a4eba8c9a2.mp4",
+     "clip2_id": 85467
+    },
+    {
+     "say": "Meowing starts with kittens. They mew to call their mother. Then most of them grow out of it.",
+     "q": "kitten",
+     "q2": "mother cat kittens",
+     "clip": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+     "clip_id": 131919,
+     "clip2": "/root/.cache/shorts_clips/411c7b6cadb6c303.mp4",
+     "clip2_id": 15911
+    },
+    {
+     "say": "Unless there is a human around. Wild ancestors of cats met people roughly ten thousand years ago. And a cat that got our attention could get food and shelter.",
+     "q": "cat outdoor",
+     "q2": "cat farm",
+     "clip": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+     "clip_id": 202831,
+     "clip2": "/root/.cache/shorts_clips/7c9846966e969ed9.mp4",
+     "clip2_id": 46320
+    },
+    {
+     "say": "At Cornell University, people rated a hundred cat sounds. Short meows sounded pleasant. Long, low ones sounded urgent. And the calls of African wild cats? The scientist said they sounded permanently angry.",
+     "q": "wildcat",
+     "q2": "cat window",
+     "clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+     "clip_id": 2879,
+     "clip2": "/root/.cache/shorts_clips/e5292af9f0a67ca0.mp4",
+     "clip2_id": 64547
+    },
+    {
+     "say": "And here is the best part. In a 2025 study, 31 cats were filmed as their owner came home. In the first 100 seconds, they meowed about four times at men, and only about twice at women.",
+     "q": "cat owner",
+     "q2": "man cat",
+     "clip": "/root/.cache/shorts_clips/da7df0939ea71208.mp4",
+     "clip_id": 85464,
+     "clip2": "/root/.cache/shorts_clips/b517a64835600e1f.mp4",
+     "clip2_id": 16095
+    },
+    {
+     "say": "Nobody knows exactly why. One idea is that men need to be told more often. So that meow is not cat language. It is a language your cat built for you.",
+     "q": "cat petting",
+     "q2": "cat face",
+     "clip": "/root/.cache/shorts_clips/a66d689a1fa8e098.mp4",
+     "clip_id": 130139,
+     "clip2": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+     "clip2_id": 130424
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The driving goldfish, the singing dogs, or the cat that talks only to you? Tell me in the comments.",
+   "q": "cat and dog",
+   "q2": "animals",
+   "clip": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+   "clip_id": 156318,
+   "clip2": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+   "clip2_id": 202831
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days. Now go and answer your cat.",
+   "q": "kitten playing",
+   "q2": "cat home",
+   "clip": "/root/.cache/shorts_clips/d9e2b5ff8ae879fa.mp4",
+   "clip_id": 278893,
+   "clip2": "/root/.cache/shorts_clips/8b9897cd3b979b38.mp4",
+   "clip2_id": 241180
+  }
+ ],
+ "thumb_clip_id": 2879,
+ "thumb_clip": "/root/.cache/shorts_clips/b19e1ecc27e73947.mp4",
+ "thumb_ss": 2
+}

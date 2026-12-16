@@ -196,5 +196,27 @@
   "duration_min": 9.56,
   "metricool_id": 466213854,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-16",
+  "id": "long-2026-12-16-meow",
+  "title": "Why Cats Meow at You, Not Each Other (+9 Animal Secrets)",
+  "spec": "long/specs/2026-12-16-meow.json",
+  "chapters": [
+   "trend-why-dog-paws-smell-like-corn-chips",
+   "trend-why-cats-have-leg-whiskers",
+   "trend-goldfish-memory-myth",
+   "trend-why-dogs-kick-belly-scratch",
+   "trend-why-cats-cant-taste-sweet",
+   "trend-why-pandas-are-black-and-white",
+   "trend-why-dogs-catch-your-yawns",
+   "trend-baby-elephants-trunk",
+   "trend-why-dogs-howl-to-music",
+   "trend-why-cats-meow-at-humans"
+  ],
+  "slot": "2026-12-16T18:07 Europe/Berlin",
+  "duration_min": 9.42,
+  "metricool_id": 471141722,
+  "thumbnail": true
  }
 ]
