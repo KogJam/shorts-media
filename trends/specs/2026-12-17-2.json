@@ -1,0 +1,211 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-cats-attack-christmas-trees",
+ "hook": "Why do cats attack Christmas trees?",
+ "title": "Why Cats Attack Christmas Trees (It's a Giant Cat Toy) #shorts",
+ "description": "To a cat, a Christmas tree is a brand new lookout tower that smells like the outdoors and is covered in things to bat. Skip the tinsel, it is dangerous if swallowed, and try giving your cat a little tree of its own.\n\nFollow for what's trending, explained!\n\n#cats #christmastree #catfacts #christmas #shorts",
+ "tags": [
+  "why do cats attack christmas trees",
+  "cat christmas tree",
+  "cats and christmas trees",
+  "cat behavior",
+  "cat facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats attack Christmas trees?",
+   "clip_id": 137613,
+   "clip2_id": 137614,
+   "items": [
+    {
+     "emoji": "🎄",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_start": 5.5,
+   "clip_path": "/root/.cache/shorts_clips/cc073009524765a3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b73052cc44fa7bd2.mp4"
+  },
+  {
+   "say": "Because to a cat, you just built a giant toy in the middle of its territory.",
+   "clip_id": 3565,
+   "clip2_id": 94093,
+   "items": [
+    {
+     "emoji": "🧶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.4
+    }
+   ],
+   "punch": "GIANT CAT TOY",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_start": 9,
+   "clip_path": "/root/.cache/shorts_clips/20331a946df2c71f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/356195f72b5db511.mp4"
+  },
+  {
+   "say": "Cats are natural climbers, and they love to look down on everything.",
+   "clip_id": 310094,
+   "clip2_id": 133962,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.2
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/35807d2b0633b4cc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d2ed7c369418d4b3.mp4"
+  },
+  {
+   "say": "And that tree may be the tallest lookout in the whole house.",
+   "clip_id": 137614,
+   "clip2_id": 310094,
+   "items": [
+    {
+     "emoji": "👑",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "TALLEST LOOKOUT",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip2_start": 5,
+   "clip_path": "/root/.cache/shorts_clips/b73052cc44fa7bd2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/35807d2b0633b4cc.mp4"
+  },
+  {
+   "say": "It even smells like the outdoors, with real bark for sharpening claws.",
+   "clip_id": 132065,
+   "clip2_id": 226630,
+   "items": [
+    {
+     "emoji": "🌲",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/89c9a40b5322cddc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4d40b1d3bacc5179.mp4"
+  },
+  {
+   "say": "Then come the shiny ornaments. They swing, so they must be batted!",
+   "clip_id": 141964,
+   "clip2_id": 133585,
+   "items": [
+    {
+     "emoji": "✨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "BAT IT!",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/6aaffca4663bbf91.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/83972879e34bf246.mp4"
+  },
+  {
+   "say": "Just skip the tinsel. It's dangerous if your cat swallows it.",
+   "clip_id": 137615,
+   "clip2_id": 137613,
+   "items": [
+    {
+     "emoji": "🚫",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "NO TINSEL",
+   "punch_y": 0.66,
+   "punch_delay": 0.8,
+   "clip2_start": 5,
+   "clip_path": "/root/.cache/shorts_clips/cf3e893c0fc0dc55.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc073009524765a3.mp4"
+  },
+  {
+   "say": "One expert trick: give your cat its own cheap little tree.",
+   "clip_id": 94580,
+   "clip2_id": 278893,
+   "items": [
+    {
+     "emoji": "🎄",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.2
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/462608bf5fdf1811.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d9e2b5ff8ae879fa.mp4"
+  },
+  {
+   "say": "Then it has its own tree to attack. Yours might even survive.",
+   "clip_id": 90193,
+   "clip2_id": 137613,
+   "items": [
+    {
+     "emoji": "😹",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "clip2_start": 3,
+   "clip_path": "/root/.cache/shorts_clips/af583b003d85ff5f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc073009524765a3.mp4"
+  }
+ ],
+ "credits": [
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137613/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137614/",
+  "Skylent (Pixabay): https://pixabay.com/videos/id-3565/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-94093/",
+  "tekin777 (Pixabay): https://pixabay.com/videos/id-310094/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-133962/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137614/",
+  "tekin777 (Pixabay): https://pixabay.com/videos/id-310094/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132065/",
+  "sergey_tarasov (Pixabay): https://pixabay.com/videos/id-226630/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-141964/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-133585/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137615/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137613/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-94580/",
+  "fspikcat (Pixabay): https://pixabay.com/videos/id-278893/",
+  "My_movie (Pixabay): https://pixabay.com/videos/id-90193/",
+  "mariya_m (Pixabay): https://pixabay.com/videos/id-137613/"
+ ]
+}

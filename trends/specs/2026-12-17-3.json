@@ -1,0 +1,195 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-hyenas-laugh",
+ "hook": "Why do hyenas laugh?",
+ "title": "Why Hyenas Laugh (It's Not Because They're Happy) #shorts",
+ "description": "A hyena's giggle is usually a sign of stress or frustration, often in a fight over food. UC Berkeley researchers recorded 17 spotted hyenas and found that the pitch of the laugh reveals the animal's age.\n\nFollow for what's trending, explained!\n\n#hyena #wildlife #animalfacts #africa #shorts",
+ "tags": [
+  "why do hyenas laugh",
+  "hyena laugh",
+  "hyena facts",
+  "spotted hyena",
+  "wildlife",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do hyenas laugh?",
+   "clip_id": 258584,
+   "clip2_id": 85691,
+   "items": [
+    {
+     "emoji": "😂",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/0d499ca3624eaf00.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5c06d519105c38a4.mp4"
+  },
+  {
+   "say": "Not because they're happy. That giggle usually means: I'm not getting what I want!",
+   "clip_id": 85691,
+   "clip2_id": 85693,
+   "items": [
+    {
+     "emoji": "😤",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.6
+    }
+   ],
+   "punch": "NOT HAPPY",
+   "punch_y": 0.66,
+   "punch_delay": 0.9,
+   "clip_path": "/root/.cache/shorts_clips/5c06d519105c38a4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4"
+  },
+  {
+   "say": "It often starts at dinner, when a stronger hyena pushes a weaker one off the food.",
+   "clip_id": 85692,
+   "clip2_id": 85693,
+   "items": [
+    {
+     "emoji": "🍖",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "clip2_start": 9,
+   "clip_path": "/root/.cache/shorts_clips/1d3b395f8d9fe0c7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4"
+  },
+  {
+   "say": "Or when lions show up, and chase the hyenas away from their meal.",
+   "clip_id": 94169,
+   "clip2_id": 179657,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.8
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2d1c5eca3cd2e7f3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/657602ebed50a628.mp4"
+  },
+  {
+   "say": "Scientists recorded 17 hyenas, and found the laugh works like an ID card.",
+   "clip_id": 81456,
+   "clip2_id": 258584,
+   "items": [
+    {
+     "emoji": "🪪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.0
+    }
+   ],
+   "punch": "ID CARD",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "clip_start": 4,
+   "clip2_start": 7,
+   "clip_path": "/root/.cache/shorts_clips/aa6da8db4151e7d5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0d499ca3624eaf00.mp4"
+  },
+  {
+   "say": "The deeper the giggle, the older the hyena.",
+   "clip_id": 85693,
+   "clip2_id": 85692,
+   "items": [
+    {
+     "emoji": "👵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.4
+    }
+   ],
+   "punch": "DEEPER = OLDER",
+   "punch_y": 0.66,
+   "punch_delay": 0.8,
+   "clip_start": 15,
+   "clip2_start": 7,
+   "clip_path": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1d3b395f8d9fe0c7.mp4"
+  },
+  {
+   "say": "So other hyenas may hear who's in trouble, and decide whether to help.",
+   "clip_id": 81456,
+   "clip2_id": 85692,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "HELP OR NOT?",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_start": 6,
+   "clip2_start": 3,
+   "clip_path": "/root/.cache/shorts_clips/aa6da8db4151e7d5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1d3b395f8d9fe0c7.mp4"
+  },
+  {
+   "say": "So if a hyena laughs, nothing is funny. It's probably just frustrated.",
+   "clip_id": 258584,
+   "clip2_id": 85693,
+   "items": [
+    {
+     "emoji": "😅",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "clip_start": 4,
+   "clip_path": "/root/.cache/shorts_clips/0d499ca3624eaf00.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4"
+  }
+ ],
+ "credits": [
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-258584/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85691/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85691/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85693/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85692/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85693/",
+  "prescott10 (Pixabay): https://pixabay.com/videos/id-94169/",
+  "ELBASRI (Pixabay): https://pixabay.com/videos/id-179657/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81456/",
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-258584/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85693/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85692/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81456/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85692/",
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-258584/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85693/"
+ ]
+}
