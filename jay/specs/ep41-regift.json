@@ -1,0 +1,105 @@
+{
+ "id": "jay-ep41-regift",
+ "title": "When You Regift It To The Same Guy",
+ "hook": "POV: you regifted it to the same guy",
+ "engine": "gemini",
+ "music_seed": 41,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend at a party, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just gave Theo his own gift back.",
+   "img": "out/jay/ep41/a1_regift.png",
+   "key": "own",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The ugly frog lamp. From last year.",
+   "img": "out/jay/ep41/f1_frog.png",
+   "key": "ugly",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Wow. This looks familiar, clown.",
+   "img": "out/jay/ep41/t1_theo.png",
+   "key": "familiar",
+   "move": "push",
+   "who": "theo"
+  },
+  {
+   "say": "You say: crazy. They must be twins.",
+   "img": "out/jay/ep41/a2_twins.png",
+   "key": "twins",
+   "move": "pan_r"
+  },
+  {
+   "say": "Then he finds the card. His card. Still in the box.",
+   "img": "out/jay/ep41/t2_card.png",
+   "key": "card",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "It says: to Jay, you dumbass!",
+   "img": "out/jay/ep41/t3_yell.png",
+   "key": "dumbass",
+   "move": "shake",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "The whole party stares. Even the frog is disappointed.",
+   "img": "out/jay/ep41/p1_guests.png",
+   "key": "frog",
+   "move": "push"
+  },
+  {
+   "say": "So you panic. You tell everyone it's a sacred tradition.",
+   "img": "out/jay/ep41/a3_speech.png",
+   "key": "sacred",
+   "move": "pull",
+   "sfx": "impact"
+  },
+  {
+   "say": "And this idiot starts crying. He's so damn proud.",
+   "img": "out/jay/ep41/h1_cry.png",
+   "key": "crying",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Next year, he hands you a bigger box. The fucking frog got married.",
+   "img": "out/jay/ep41/n1_wife.png",
+   "key": "married",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Easy. You regift it to Kevin.",
+   "img": "out/jay/ep41/a4_wrap.png",
+   "key": "Kevin",
+   "move": "pan_l",
+   "sfx": "pop"
+  },
+  {
+   "say": "Kevin made it.",
+   "img": "out/jay/ep41/k1_kevin.png",
+   "key": "made",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
