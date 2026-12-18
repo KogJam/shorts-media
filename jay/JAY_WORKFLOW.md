@@ -54,7 +54,8 @@ Channel: **jay.vs.life** – YouTube channel + Instagram @jayvslife2026, both on
    Per line: `say`, `img`, `key` (1 word to highlight), optional `who:"theo"`, `move` (push/pull/pan_l/pan_r/snap/shake),
    `sfx` (impact on punchlines, pop), `gap`.
 5. Render: `python3 jay/story.py jay/specs/<spec>.json out/jay/<id>.mp4` (Gemini TTS may hit a rate limit – the
-   script waits and retries). Duration **25–35 s** (cut lines if longer, do not speed up the voice). Grab 9 frames into a contact sheet and LOOK at it.
+   script waits and retries). If every line fails with "tts too long" (~15–20 s: gemini-3.8-flash-tts reads the
+   director's notes aloud, seen 2026-12-18), render with `TTS_MODEL=gemini-3.1-flash-tts-preview`. Duration **25–35 s** (cut lines if longer, do not speed up the voice). Grab 9 frames into a contact sheet and LOOK at it.
 6. Publish: `VIDEOS_BRANCH=videos-jay python3 publish.py out/jay/<id1>.mp4 [out/jay/<id2>.mp4]` – pass ALL of the run's videos in ONE call (each call force-replaces the branch, so a second call deletes the first video). raw URL may 404 for ~1 min after the push.
 7. Schedule (Metricool, blogId 7781434): first `getScheduledPosts` for today … +3 days. Slot = **21:13** YouTube,
    **21:43** Instagram on the first day (today, else the next days) where no jay post exists yet; if today's 21:13 is

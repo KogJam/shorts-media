@@ -1,0 +1,97 @@
+{
+ "id": "jay-ep42-nobody-listening",
+ "title": "When Nobody Listens To Your Story",
+ "hook": "POV: nobody's listening to your story",
+ "engine": "gemini",
+ "music_seed": 42,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky loud young guy hijacking the conversation at dinner, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You're mid-story. And nobody is listening.",
+   "img": "jay/lib/jay_dinner_ignored_story.png",
+   "key": "nobody",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then Theo starts talking. Right over you.",
+   "img": "jay/lib/theo_dinner_interrupt.png",
+   "key": "over",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "So a pigeon stole my whole damn bagel!",
+   "img": "jay/lib/theo_dinner_dramatic.png",
+   "key": "pigeon",
+   "move": "shake",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "Everyone gasps. For a bagel.",
+   "img": "jay/lib/friends_dinner_gasp.png",
+   "key": "bagel",
+   "move": "pan_r"
+  },
+  {
+   "say": "You keep talking. Quieter. Like a podcast nobody subscribed to.",
+   "img": "jay/lib/jay_dinner_quiet_sad.png",
+   "key": "podcast",
+   "move": "push"
+  },
+  {
+   "say": "You finish your story to the salt shaker.",
+   "img": "jay/lib/jay_dinner_salt_shaker.png",
+   "key": "salt",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You laugh at your own ending. Alone. Like a dumbass.",
+   "img": "jay/lib/jay_dinner_laugh_alone.png",
+   "key": "Alone",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "The fucking pigeon gets a standing ovation.",
+   "img": "jay/lib/theo_dinner_ovation.png",
+   "key": "ovation",
+   "move": "pull",
+   "sfx": "pop"
+  },
+  {
+   "say": "Later, Theo asks: so what was your story?",
+   "img": "jay/lib/theo_dinner_lean_interested.png",
+   "key": "your",
+   "move": "push"
+  },
+  {
+   "say": "Finally. Your moment. Deep breath.",
+   "img": "jay/lib/jay_dinner_hopeful.png",
+   "key": "moment",
+   "move": "push"
+  },
+  {
+   "say": "Oh wait, that reminds me. The pigeon came back.",
+   "img": "jay/lib/theo_dinner_dramatic.png",
+   "key": "pigeon",
+   "move": "snap",
+   "sfx": "impact",
+   "who": "theo"
+  }
+ ]
+}
