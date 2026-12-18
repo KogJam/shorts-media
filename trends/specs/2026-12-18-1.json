@@ -1,0 +1,189 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-crocodiles-cry-while-eating",
+ "hook": "Real crocodile tears?",
+ "title": "Crocodiles Really Do Cry While Eating (But Not From Sadness) #shorts",
+ "description": "Do crocodiles really cry while they eat? A 2007 study filmed alligators and caimans at a Florida zoo park, and 5 of the 7 teared up while feeding. The best guess: hissing and huffing push air through their sinuses.\n\nFollow for what's trending, explained!\n\n#crocodile #alligator #crocodiletears #animalfacts #shorts",
+ "tags": [
+  "crocodile tears",
+  "do crocodiles cry",
+  "alligator",
+  "caiman",
+  "animal facts",
+  "crocodile facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Do crocodiles really cry while they eat?",
+   "clip_id": 386837,
+   "clip2_id": 111289,
+   "items": [
+    {
+     "emoji": "😢",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/893abf709b6167b1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9149e7f88439fa0e.mp4"
+  },
+  {
+   "say": "They really do. And scientists have it on video.",
+   "clip_id": 173059,
+   "clip2_id": 210587,
+   "items": [
+    {
+     "emoji": "🎥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.2
+    }
+   ],
+   "punch": "ON VIDEO",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/ce01834adfd5b0a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d4caa3c133e679d3.mp4"
+  },
+  {
+   "say": "In Florida, they filmed 7 alligators and caimans eating on dry land.",
+   "clip_id": 64743,
+   "clip2_id": 83831,
+   "items": [
+    {
+     "emoji": "🐊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.6
+    }
+   ],
+   "number": {
+    "value": 7,
+    "label": "alligators & caimans",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "inset_id": 10796,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/dec790516eab2d88.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/26522b65134fe4ca.mp4",
+   "inset_path": "/root/.cache/shorts_clips/81918ffc478680a2.mp4"
+  },
+  {
+   "say": "5 of the 7 got teary eyes while they chewed.",
+   "clip_id": 267731,
+   "clip2_id": 34564,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "number": {
+    "value": 5,
+    "suffix": " of 7",
+    "label": "teared up",
+    "y": 0.52,
+    "delay": 0.3
+   },
+   "punch": "TEARY EYES",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/2d9fde86fdbffd92.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9b0a7fcf8584e0e7.mp4"
+  },
+  {
+   "say": "So is it fake sadness? No. When a crocodile bites, it means it.",
+   "clip_id": 136331,
+   "clip2_id": 83832,
+   "items": [
+    {
+     "emoji": "🙅",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.4
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/dfd57a5c275f7d08.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d45733a102d07543.mp4"
+  },
+  {
+   "say": "The best guess? All that hissing and huffing while they eat pushes air through their sinuses.",
+   "clip_id": 10796,
+   "clip2_id": 109357,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.5
+    }
+   ],
+   "punch": "HISSING & HUFFING",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/81918ffc478680a2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e96af84800a198b0.mp4"
+  },
+  {
+   "say": "That air may squeeze the tear glands, so the tears spill out.",
+   "clip_id": 208424,
+   "clip2_id": 13989,
+   "items": [
+    {
+     "emoji": "💦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.6
+    }
+   ],
+   "inset_id": 381586,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/7ca39631475c9b29.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d65d0b21f536f5bc.mp4",
+   "inset_path": "/root/.cache/shorts_clips/453d46c0dc64c034.mp4"
+  },
+  {
+   "say": "A book from the 1400s even said they eat men while weeping. Turns out, crocodiles really cry. They're just not sad.",
+   "clip_id": 207982,
+   "clip2_id": 111280,
+   "items": [
+    {
+     "emoji": "📖",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "NOT SAD",
+   "punch_y": 0.66,
+   "punch_delay": 5.6,
+   "clip_path": "/root/.cache/shorts_clips/307a814ec8c232a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9aa3481eefc06867.mp4"
+  }
+ ],
+ "credits": []
+}

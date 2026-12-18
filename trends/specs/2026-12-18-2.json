@@ -1,0 +1,186 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-how-great-gray-owls-hunt-under-snow",
+ "hook": "It hunts what it can't see",
+ "title": "How This Owl Catches Prey It Can't See (Under 2 Feet of Snow) #shorts",
+ "description": "The great gray owl can catch voles hidden under deep snow, just by listening. Its huge facial disc collects sound, its ears sit at different heights, and it hovers right above its target to beat the snow's 'acoustic mirage'.\n\nFollow for what's trending, explained!\n\n#owl #greatgrayowl #snow #animalfacts #shorts",
+ "tags": [
+  "great gray owl",
+  "owl hunting in snow",
+  "owl hearing",
+  "owl facts",
+  "winter animals",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How does this owl catch prey it can't even see?",
+   "clip_id": 49532,
+   "clip2_id": 173436,
+   "items": [
+    {
+     "emoji": "🦉",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/60f677a486e8e223.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a71cf360ac93fe8.mp4"
+  },
+  {
+   "say": "The great gray owl can hear a vole moving under deep snow.",
+   "clip_id": 385021,
+   "clip2_id": 142579,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "UNDER THE SNOW",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/9b51332541da793b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/665436ad4b65563b.mp4"
+  },
+  {
+   "say": "Scientists found it can find them under as much as 2 feet of snow.",
+   "clip_id": 61818,
+   "clip2_id": 336603,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "number": {
+    "value": 2,
+    "suffix": " FEET",
+    "label": "of snow",
+    "y": 0.52,
+    "delay": 2.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/1c391ac069b9259a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f35243e0fe0e8c2a.mp4"
+  },
+  {
+   "say": "The secret is its face. It has the biggest facial disc of any owl.",
+   "clip_id": 95059,
+   "clip2_id": 161402,
+   "items": [
+    {
+     "emoji": "😮",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.8
+    }
+   ],
+   "punch": "BIGGEST",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/5f56ef70e3fc1fd7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18ae972590c2589d.mp4"
+  },
+  {
+   "say": "That disc works like a satellite dish, funneling sound to its ears.",
+   "clip_id": 40041,
+   "clip2_id": 241936,
+   "items": [
+    {
+     "emoji": "📡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.6
+    }
+   ],
+   "inset_id": 95059,
+   "inset_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/2b1055e1dbed9944.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6554240d6bb0cccc.mp4",
+   "inset_path": "/root/.cache/shorts_clips/5f56ef70e3fc1fd7.mp4"
+  },
+  {
+   "say": "And its ears sit at different heights, so it can pinpoint exactly where a sound comes from.",
+   "clip_id": 18244,
+   "clip2_id": 80290,
+   "items": [
+    {
+     "emoji": "🎯",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.8
+    }
+   ],
+   "punch": "UNEVEN EARS",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/34fe858fc434950a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3cdcc1dd9e6ffc46.mp4"
+  },
+  {
+   "say": "But snow bends sound, like a mirage. So the owl hovers right above its target.",
+   "clip_id": 192649,
+   "clip2_id": 102626,
+   "items": [
+    {
+     "emoji": "🌀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "MIRAGE",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 116657,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/fa72e97fe3f981ce.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f8eebfc7d0918d5e.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c31a6699fa45402f.mp4"
+  },
+  {
+   "say": "Then it plunges talons first through the snow, and grabs the prey it never even saw.",
+   "clip_id": 56136,
+   "clip2_id": 25477,
+   "items": [
+    {
+     "emoji": "💥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.0
+    }
+   ],
+   "punch": "TALONS FIRST",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/f46832c5990c2c3e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8ab0d80f377ba688.mp4"
+  }
+ ],
+ "credits": []
+}
