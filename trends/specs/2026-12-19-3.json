@@ -1,0 +1,186 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-flamingos-are-pink",
+ "hook": "Why are flamingos pink?",
+ "title": "Why Flamingos Are Pink (They Hatch Grey!) #shorts",
+ "description": "Flamingos aren't born pink: chicks hatch with grey and white feathers. The pink comes from carotenoid pigments in the algae and brine shrimp they eat, which end up in their new feathers, skin and even egg yolks.\n\nFollow for what's trending, explained!\n\n#flamingo #flamingos #birds #animalfacts #shorts",
+ "tags": [
+  "flamingo",
+  "why are flamingos pink",
+  "flamingos",
+  "flamingo chick",
+  "bird facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are flamingos pink? They're not born that way.",
+   "clip_id": 80024,
+   "clip2_id": 109017,
+   "items": [
+    {
+     "emoji": "🦩",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b4190c368a4ea777.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6f90c1262b9d38a8.mp4"
+  },
+  {
+   "say": "Baby flamingos hatch with grey and white feathers.",
+   "clip_id": 15922,
+   "clip2_id": 79749,
+   "items": [
+    {
+     "emoji": "🐣",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "GREY",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 26816,
+   "inset_delay": 0.3,
+   "clip_path": "/root/.cache/shorts_clips/201d3a872a86a913.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/53127c8a4a9194e7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/0c5c08a22a25bf53.mp4",
+   "inset_start": 6
+  },
+  {
+   "say": "The pink comes from their food: algae and tiny brine shrimp.",
+   "clip_id": 119127,
+   "clip2_id": 49459,
+   "items": [
+    {
+     "emoji": "🦐",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.6
+    }
+   ],
+   "punch": "THEIR FOOD",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/590113625e8263a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/aba9f07cebf56489.mp4"
+  },
+  {
+   "say": "Those are packed with carotenoids, the same kind of pigment that makes carrots orange.",
+   "clip_id": 61678,
+   "clip2_id": 10646,
+   "items": [
+    {
+     "emoji": "🥕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.8
+    }
+   ],
+   "punch": "CAROTENOIDS",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/f2d9a7d69efd2cf9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d8227b9bd22a4c82.mp4"
+  },
+  {
+   "say": "Their liver breaks the pigment down, and it ends up in every new feather.",
+   "clip_id": 172579,
+   "clip2_id": 79749,
+   "items": [
+    {
+     "emoji": "🪶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.6
+    }
+   ],
+   "inset_id": 49458,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/0b139900d5a8995c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/53127c8a4a9194e7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/6ff4a67474ba7127.mp4"
+  },
+  {
+   "say": "It even stains their skin, their fat, and their egg yolks pink.",
+   "clip_id": 120394,
+   "clip2_id": 80438,
+   "items": [
+    {
+     "emoji": "🥚",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 2.4
+    }
+   ],
+   "punch": "EGG YOLKS",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/bc744a5d42f09b25.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e6d41a2b72d35f56.mp4"
+  },
+  {
+   "say": "That's why flamingos in the Caribbean glow red-orange, while others stay pale pink.",
+   "clip_id": 109017,
+   "clip2_id": 109018,
+   "items": [
+    {
+     "emoji": "🌴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.6
+    }
+   ],
+   "punch": "RED-ORANGE",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "inset_id": 15922,
+   "inset_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/6f90c1262b9d38a8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e074453725d93cbc.mp4",
+   "inset_path": "/root/.cache/shorts_clips/201d3a872a86a913.mp4"
+  },
+  {
+   "say": "They can even fade outside breeding season. So a flamingo is only as pink as its dinner.",
+   "clip_id": 49458,
+   "clip2_id": 115000,
+   "items": [
+    {
+     "emoji": "🍽️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 3.6
+    }
+   ],
+   "punch": "PINK DINNER",
+   "punch_y": 0.66,
+   "punch_delay": 4.0,
+   "clip_path": "/root/.cache/shorts_clips/6ff4a67474ba7127.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bfba48008fd2ff58.mp4"
+  }
+ ],
+ "credits": []
+}

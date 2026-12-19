@@ -1,0 +1,198 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-kittens-have-blue-eyes",
+ "hook": "Why are kitten eyes blue?",
+ "title": "Why Almost All Kittens Have Blue Eyes (No Blue in Them) #shorts",
+ "description": "Why do kittens start out with blue eyes? There is no blue pigment at all: the melanin cells in the iris aren't working yet, so light scattering makes them look blue. From about 6 to 7 weeks the real color starts showing.\n\nFollow for what's trending, explained!\n\n#kitten #kittens #cats #catfacts #shorts",
+ "tags": [
+  "kitten",
+  "kittens blue eyes",
+  "why do kittens have blue eyes",
+  "kitten eye color",
+  "cat facts",
+  "cats",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do almost all kittens have blue eyes?",
+   "clip_id": 278895,
+   "clip2_id": 90193,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2d8b2e3295f7e9f8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af583b003d85ff5f.mp4"
+  },
+  {
+   "say": "Here's the twist: there's no blue in them at all.",
+   "clip_id": 150872,
+   "clip2_id": 278893,
+   "items": [
+    {
+     "emoji": "🔵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "NO BLUE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/43d572a54ff8ef48.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d9e2b5ff8ae879fa.mp4"
+  },
+  {
+   "say": "Kittens open their eyes at around 10 to 14 days old.",
+   "clip_id": 221207,
+   "clip2_id": 35693,
+   "items": [
+    {
+     "emoji": "🍼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "number": {
+    "value": 14,
+    "prefix": "10-",
+    "suffix": " days",
+    "label": "until eyes open",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/53134eb1f60ff8c5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3da8cf51f3b7310f.mp4"
+  },
+  {
+   "say": "At that age, the cells that make the pigment melanin are barely working yet.",
+   "clip_id": 131919,
+   "clip2_id": 277120,
+   "items": [
+    {
+     "emoji": "🎨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "MELANIN",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "inset_id": 150872,
+   "inset_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/31a03c107a363501.mp4",
+   "inset_path": "/root/.cache/shorts_clips/43d572a54ff8ef48.mp4"
+  },
+  {
+   "say": "So the blue comes from light scattering inside the eye, a bit like the blue sky.",
+   "clip_id": 158384,
+   "clip2_id": 2142,
+   "items": [
+    {
+     "emoji": "🌤️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "LIGHT TRICK",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 278895,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/de8df2d1ac38782b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a88f690529e94ec3.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2d8b2e3295f7e9f8.mp4"
+  },
+  {
+   "say": "Around 6 or 7 weeks, melanin starts to show up.",
+   "clip_id": 64547,
+   "clip2_id": 4216,
+   "items": [
+    {
+     "emoji": "📅",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "number": {
+    "value": 7,
+    "prefix": "6-",
+    "suffix": " weeks",
+    "label": "color starts",
+    "y": 0.52,
+    "delay": 0.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/e5292af9f0a67ca0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4"
+  },
+  {
+   "say": "By 12 to 16 weeks, most have their adult color: green, yellow, orange or brown.",
+   "clip_id": 167029,
+   "clip2_id": 130424,
+   "items": [
+    {
+     "emoji": "🟢",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.6
+    }
+   ],
+   "punch": "ADULT COLOR",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "inset_id": 65438,
+   "inset_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+   "inset_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4"
+  },
+  {
+   "say": "Some keep darkening for a whole year. So those baby blues? They were never really blue.",
+   "clip_id": 65282,
+   "clip2_id": 94580,
+   "items": [
+    {
+     "emoji": "😼",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "NEVER BLUE",
+   "punch_y": 0.66,
+   "punch_delay": 4.2,
+   "clip_path": "/root/.cache/shorts_clips/7992a7871c1379b0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/462608bf5fdf1811.mp4"
+  }
+ ],
+ "credits": []
+}

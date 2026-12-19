@@ -1,0 +1,191 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-elephants-call-each-other-by-name",
+ "hook": "Elephants use names?",
+ "title": "Wild Elephants Call Each Other by Name (They Tested It) #shorts",
+ "description": "Do elephants have names? A 2024 study of wild elephants in Kenya found that their deep rumbles seem to include a unique call for the one being addressed, and elephants reacted more strongly when they heard their own.\n\nFollow for what's trending, explained!\n\n#elephant #elephants #animalfacts #wildlife #shorts",
+ "tags": [
+  "elephants",
+  "elephant names",
+  "do elephants have names",
+  "elephant rumble",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Do elephants really call each other by name?",
+   "clip_id": 363512,
+   "clip2_id": 219323,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4"
+  },
+  {
+   "say": "A 2024 study says yes. Each elephant seems to have its own name call.",
+   "clip_id": 244242,
+   "clip2_id": 126215,
+   "items": [
+    {
+     "emoji": "📛",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 1.4
+    }
+   ],
+   "punch": "NAME CALL",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/dd6b11aff34d1ac1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4"
+  },
+  {
+   "say": "Researchers in Kenya recorded 469 deep rumbles from wild herds.",
+   "clip_id": 180699,
+   "clip2_id": 31773,
+   "items": [
+    {
+     "emoji": "🎙️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "number": {
+    "value": 469,
+    "label": "rumbles recorded",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "inset_id": 167124,
+   "inset_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/f8e20a5f12ed92fc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9d3d157e3ac4371c.mp4",
+   "inset_path": "/root/.cache/shorts_clips/7c809732391cf090.mp4"
+  },
+  {
+   "say": "A computer program learned to guess who each rumble was meant for.",
+   "clip_id": 27706,
+   "clip2_id": 1625,
+   "items": [
+    {
+     "emoji": "💻",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "WHO IT'S FOR",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/eba3949585d58724.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0e5d9ccc40d799ed.mp4"
+  },
+  {
+   "say": "Then they played the calls back to 17 elephants.",
+   "clip_id": 81760,
+   "clip2_id": 126210,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "number": {
+    "value": 17,
+    "label": "elephants tested",
+    "y": 0.52,
+    "delay": 1.4
+   },
+   "inset_id": 142815,
+   "inset_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/168989c4516c13e0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c66da06eb853f5f9.mp4"
+  },
+  {
+   "say": "Hearing their own name, elephants walked over faster and called back more.",
+   "clip_id": 134761,
+   "clip2_id": 361057,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "CALLED BACK",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/92b772ead3217adc.mp4"
+  },
+  {
+   "say": "Unlike dolphins, they don't seem to copy each other's sounds. It's more like a real name.",
+   "clip_id": 342735,
+   "clip2_id": 126216,
+   "items": [
+    {
+     "emoji": "🐬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "REAL NAME",
+   "punch_y": 0.66,
+   "punch_delay": 3.8,
+   "clip_path": "/root/.cache/shorts_clips/f7782c6130adec50.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4"
+  },
+  {
+   "say": "Part of these rumbles is too deep for us to hear. So yes, elephants call each other by name.",
+   "clip_id": 167124,
+   "clip2_id": 134765,
+   "items": [
+    {
+     "emoji": "🔇",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.6
+    }
+   ],
+   "punch": "BY NAME",
+   "punch_y": 0.66,
+   "punch_delay": 4.4,
+   "clip_path": "/root/.cache/shorts_clips/7c809732391cf090.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4"
+  }
+ ],
+ "credits": []
+}
