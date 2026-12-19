@@ -1,0 +1,90 @@
+{
+ "id": "jay-ep43-pinky-toe",
+ "title": "When Your Pinky Toe Finds The Bed Frame",
+ "hook": "POV: pinky toe vs. bed frame",
+ "engine": "gemini",
+ "music_seed": 43,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just smashed your pinky toe into the bed frame.",
+   "img": "jay/lib/jay_toe_bedframe_pain.png",
+   "key": "pinky",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Silent scream. Zero sound. Like a haunted painting.",
+   "img": "jay/lib/jay_silent_scream.png",
+   "key": "Silent",
+   "move": "push"
+  },
+  {
+   "say": "You hop on one foot. Straight into the door frame.",
+   "img": "jay/lib/jay_hop_doorframe.png",
+   "key": "door",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Did you just headbutt the door, dumbass?",
+   "img": "jay/lib/theo_doorway_laugh_night.png",
+   "key": "headbutt",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You lie on the floor. Negotiating with the ceiling.",
+   "img": "jay/lib/jay_floor_hold_toe.png",
+   "key": "ceiling",
+   "move": "pull"
+  },
+  {
+   "say": "Bro. Your toe is a grape now.",
+   "img": "jay/lib/theo_inspect_toe.png",
+   "key": "grape",
+   "move": "push",
+   "sfx": "impact",
+   "who": "theo"
+  },
+  {
+   "say": "You glare at the bed. The bed does not care.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "care",
+   "move": "push"
+  },
+  {
+   "say": "So you move the whole damn bed. Two inches. Revenge.",
+   "img": "jay/lib/jay_push_bed.png",
+   "key": "Revenge",
+   "move": "shake",
+   "sfx": "pop"
+  },
+  {
+   "say": "You walk away like a champion.",
+   "img": "jay/lib/jay_desk_kick_toe.png",
+   "key": "champion",
+   "move": "pull"
+  },
+  {
+   "say": "And smash the other fucking pinky into the desk.",
+   "img": "jay/lib/jay_desk_kick_toe.png",
+   "key": "other",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
