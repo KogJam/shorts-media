@@ -1,0 +1,604 @@
+{
+ "id": "long-2026-12-20-laugh",
+ "title": "Why Hyenas Really Laugh (+9 Wilder Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "NOT A JOKE?!",
+ "thumb_emoji": "🐾",
+ "intro": [
+  {
+   "say": "Wild elephants call each other by name. Scientists played the calls back, and the elephants answered.",
+   "q": "elephant herd",
+   "q2": "elephants walking",
+   "clip": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+   "clip_id": 134765,
+   "clip2": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_id": 219323
+  },
+  {
+   "say": "An owl that catches prey it cannot even see. A crocodile that really cries at dinner. And a cat that is secretly testing you.",
+   "q": "owl flying",
+   "q2": "crocodile",
+   "clip": "/root/.cache/shorts_clips/3cdcc1dd9e6ffc46.mp4",
+   "clip_id": 80290
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is a sound that seems like laughter. But for the animal making it, nothing is funny.",
+   "q": "hyena",
+   "q2": "hyenas",
+   "clip": "/root/.cache/shorts_clips/0d499ca3624eaf00.mp4",
+   "clip_id": 258584,
+   "clip2": "/root/.cache/shorts_clips/aa6da8db4151e7d5.mp4",
+   "clip2_id": 81456
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Why kittens have blue eyes",
+   "scenes": [
+    {
+     "say": "Almost every kitten opens its eyes to the world in blue. But here is the twist. There is no blue in those eyes at all.",
+     "q": "kitten",
+     "q2": "kitten face",
+     "clip": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+     "clip_id": 4216,
+     "clip2": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip2_id": 65438
+    },
+    {
+     "say": "Kittens open their eyes at around ten to fourteen days old. At that age, the cells that make the pigment melanin are barely working yet.",
+     "q": "newborn kittens",
+     "q2": "kittens sleeping",
+     "clip": "/root/.cache/shorts_clips/2d8b2e3295f7e9f8.mp4",
+     "clip_id": 278895,
+     "clip2": "/root/.cache/shorts_clips/7d2e2bcb2dfb34e3.mp4",
+     "clip2_id": 305342
+    },
+    {
+     "say": "So the blue comes from light scattering inside the eye, the same trick that makes the sky look blue.",
+     "q": "blue sky",
+     "q2": "sky clouds",
+     "clip": "/root/.cache/shorts_clips/de8df2d1ac38782b.mp4",
+     "clip_id": 158384,
+     "clip2": "/root/.cache/shorts_clips/a88f690529e94ec3.mp4",
+     "clip2_id": 2142
+    },
+    {
+     "say": "Around six or seven weeks, melanin starts to show up. By twelve to sixteen weeks, most cats have their adult color: green, yellow, orange or brown.",
+     "q": "cat eyes",
+     "q2": "cat green eyes",
+     "clip": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+     "clip_id": 167029,
+     "clip2": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+     "clip2_id": 130424
+    },
+    {
+     "say": "Some keep darkening for a whole year. So those baby blues were never really blue.",
+     "q": "kitten playing",
+     "q2": "young cat",
+     "clip": "/root/.cache/shorts_clips/af583b003d85ff5f.mp4",
+     "clip_id": 90193,
+     "clip2": "/root/.cache/shorts_clips/ff569a37fdc60e84.mp4",
+     "clip2_id": 141480
+    }
+   ]
+  },
+  {
+   "title": "Why most orange cats are male",
+   "scenes": [
+    {
+     "say": "If you meet an orange cat, it is probably a boy. About eighty percent of orange cats are male. And the reason is one chromosome.",
+     "q": "orange cat",
+     "q2": "ginger cat",
+     "clip": "/root/.cache/shorts_clips/af8474392d833c02.mp4",
+     "clip_id": 179212,
+     "clip2": "/root/.cache/shorts_clips/1bad4cb10ee00ad8.mp4",
+     "clip2_id": 195704
+    },
+    {
+     "say": "The orange color sits on the X chromosome. Males have one X, so one copy is enough to color the whole cat orange.",
+     "q": "ginger kitten",
+     "q2": "orange tabby",
+     "clip": "/root/.cache/shorts_clips/18fccd69a836e71b.mp4",
+     "clip_id": 2449,
+     "clip2": "/root/.cache/shorts_clips/7bf045d73e13902c.mp4",
+     "clip2_id": 78165
+    },
+    {
+     "say": "Females have two X chromosomes, so they need the orange version twice. That is much rarer. With just one copy, you get a patchwork cat.",
+     "q": "calico cat",
+     "q2": "tortoiseshell cat",
+     "clip": "/root/.cache/shorts_clips/b023161f2f677ca8.mp4",
+     "clip_id": 37131,
+     "clip2": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+     "clip2_id": 202831
+    },
+    {
+     "say": "That is why calico cats are nearly always female. A male calico needs an extra X chromosome, so he is extra rare.",
+     "q": "cat lying",
+     "q2": "cat portrait",
+     "clip": "/root/.cache/shorts_clips/4dcd66ccb4a0dccb.mp4",
+     "clip_id": 95541,
+     "clip2": "/root/.cache/shorts_clips/28fb77b0a89daeab.mp4",
+     "clip2_id": 129459
+    },
+    {
+     "say": "In 2025, two teams finally found the cause: a tiny missing piece of DNA. One team in Japan even paid for the research with money raised from cat lovers.",
+     "q": "laboratory",
+     "q2": "dna",
+     "clip": "/root/.cache/shorts_clips/279f3f76e08f57b4.mp4",
+     "clip_id": 197486,
+     "clip2": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+     "clip2_id": 6973
+    },
+    {
+     "say": "This change has not been found in any other mammal. Not even tigers. And the wild orange cat personality? There is no proof for that.",
+     "q": "tiger",
+     "q2": "orange cat playing",
+     "clip": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4",
+     "clip_id": 145320,
+     "clip2": "/root/.cache/shorts_clips/614ac4f50524c04f.mp4",
+     "clip2_id": 129992
+    }
+   ]
+  },
+  {
+   "title": "Why cats knock things off tables",
+   "scenes": [
+    {
+     "say": "Your cat looks you in the eye, and slowly pushes your pen off the table. It is not clumsiness. Your cat is running a test.",
+     "q": "cat table",
+     "q2": "cat paw",
+     "clip": "/root/.cache/shorts_clips/9fdc74a4c7891438.mp4",
+     "clip_id": 94319,
+     "clip2": "/root/.cache/shorts_clips/462608bf5fdf1811.mp4",
+     "clip2_id": 94580
+    },
+    {
+     "say": "To a hunter, that pen could be a lizard. So the first step is a poke. A quick tap shows if the thing is alive, and if it is safe to hunt.",
+     "q": "lizard",
+     "q2": "cat hunting",
+     "clip": "/root/.cache/shorts_clips/2c20f6c967966561.mp4",
+     "clip_id": 265271,
+     "clip2": "/root/.cache/shorts_clips/12aaddcba71e2066.mp4",
+     "clip2_id": 3779
+    },
+    {
+     "say": "And when it rolls or falls, the movement switches on the hunting instinct.",
+     "q": "cat playing",
+     "q2": "cat pounce",
+     "clip": "/root/.cache/shorts_clips/cf3e893c0fc0dc55.mp4",
+     "clip_id": 137615,
+     "clip2": "/root/.cache/shorts_clips/2f75a7dde1205c11.mp4",
+     "clip2_id": 372725
+    },
+    {
+     "say": "But then comes the best part: you. You jump up, you shout, you put it back. For a bored cat, that is a great game.",
+     "q": "cat looking",
+     "q2": "cat home",
+     "clip": "/root/.cache/shorts_clips/a2707b230fcac043.mp4",
+     "clip_id": 94787,
+     "clip2": "/root/.cache/shorts_clips/997c9f7ed4a9a3ac.mp4",
+     "clip2_id": 165303
+    },
+    {
+     "say": "Behavior experts say more attention means more knocking. So stay calm, and offer a toy instead. Your cat is playing fetch, and you are the dog.",
+     "q": "cat toy",
+     "q2": "cat playing toy",
+     "clip": "/root/.cache/shorts_clips/a6754f8f61f005ef.mp4",
+     "clip_id": 227102,
+     "clip2": "/root/.cache/shorts_clips/28fb77b0a89daeab.mp4",
+     "clip2_id": 129459
+    },
+    {
+     "say": "And those hunter's eyes doing the testing? Their strange shape is our next secret.",
+     "q": "cat eye close up",
+     "q2": "cat eyes",
+     "clip": "/root/.cache/shorts_clips/678d9cae025698ba.mp4",
+     "clip_id": 131987,
+     "clip2": "/root/.cache/shorts_clips/356195f72b5db511.mp4",
+     "clip2_id": 94093
+    }
+   ]
+  },
+  {
+   "title": "Why cats have slit pupils",
+   "scenes": [
+    {
+     "say": "Why do cats have pupils shaped like thin slits? Because those slits work like a built in rangefinder for ambush hunters.",
+     "q": "cat eye",
+     "q2": "cat eyes close",
+     "clip": "/root/.cache/shorts_clips/fd4782be8d387b87.mp4",
+     "clip_id": 65437,
+     "clip2": "/root/.cache/shorts_clips/a448ca33c8c0599f.mp4",
+     "clip2_id": 141630
+    },
+    {
+     "say": "Berkeley scientists compared the eyes of land animals. They found that 44 of 65 ambush predators with forward facing eyes have vertical slits.",
+     "q": "fox",
+     "q2": "wild cat",
+     "clip": "/root/.cache/shorts_clips/9ea614d9874c825e.mp4",
+     "clip_id": 287503,
+     "clip2": "/root/.cache/shorts_clips/3697d0f2944e7118.mp4",
+     "clip2_id": 319743
+    },
+    {
+     "say": "A slit keeps upright edges sharp and blurs flat ones. That blur helps the hunter judge how far away its prey is.",
+     "q": "cat stalking",
+     "q2": "cat hunting",
+     "clip": "/root/.cache/shorts_clips/fbc4b2fa18d7bdf5.mp4",
+     "clip_id": 114145,
+     "clip2": "/root/.cache/shorts_clips/fba03d85897ee097.mp4",
+     "clip2_id": 287504
+    },
+    {
+     "say": "The trick works best low to the ground. Eighty two percent of slit eyed hunters stand under 42 centimeters tall. Taller cats, like lions, have round pupils.",
+     "q": "lion",
+     "q2": "lion face",
+     "clip": "/root/.cache/shorts_clips/5a99c92103d8555f.mp4",
+     "clip_id": 99890,
+     "clip2": "/root/.cache/shorts_clips/a3a90180fab6bda2.mp4",
+     "clip2_id": 94831
+    },
+    {
+     "say": "And a cat's pupil can change its area 135 times. Ours changes only about 15 times.",
+     "q": "cat night",
+     "q2": "cat eyes dark",
+     "clip": "/root/.cache/shorts_clips/48a256a6b2f20089.mp4",
+     "clip_id": 217508
+    }
+   ]
+  },
+  {
+   "title": "Why flamingos are pink",
+   "scenes": [
+    {
+     "say": "Flamingos are not born pink. Baby flamingos hatch with grey and white feathers.",
+     "q": "flamingo",
+     "q2": "flamingo chick",
+     "clip": "/root/.cache/shorts_clips/201d3a872a86a913.mp4",
+     "clip_id": 15922,
+     "clip2": "/root/.cache/shorts_clips/bc744a5d42f09b25.mp4",
+     "clip2_id": 120394
+    },
+    {
+     "say": "The pink comes from their food: algae and tiny brine shrimp. Those are packed with carotenoids, the same kind of pigment that makes carrots orange.",
+     "q": "flamingos feeding",
+     "q2": "carrots",
+     "clip": "/root/.cache/shorts_clips/aba9f07cebf56489.mp4",
+     "clip_id": 49459,
+     "clip2": "/root/.cache/shorts_clips/1ef884a016021b05.mp4",
+     "clip2_id": 107290
+    },
+    {
+     "say": "Their liver breaks the pigment down, and it ends up in every new feather. It even stains their skin, their fat, and their egg yolks.",
+     "q": "flamingo feathers",
+     "q2": "flamingo close up",
+     "clip": "/root/.cache/shorts_clips/0b139900d5a8995c.mp4",
+     "clip_id": 172579,
+     "clip2": "/root/.cache/shorts_clips/57f9fcea02b3a6bf.mp4",
+     "clip2_id": 190954
+    },
+    {
+     "say": "Both parents can feed their chick a special crop milk from their own throat, until it is old enough to eat on its own.",
+     "q": "flamingo flock",
+     "q2": "flamingos water",
+     "clip": "/root/.cache/shorts_clips/6f90c1262b9d38a8.mp4",
+     "clip_id": 109017,
+     "clip2": "/root/.cache/shorts_clips/bfba48008fd2ff58.mp4",
+     "clip2_id": 115000
+    },
+    {
+     "say": "That is why Caribbean flamingos glow red orange, while others stay pale pink. A flamingo is only as pink as its dinner.",
+     "q": "pink flamingos",
+     "q2": "flamingo flying",
+     "clip": "/root/.cache/shorts_clips/0c5c08a22a25bf53.mp4",
+     "clip_id": 26816,
+     "clip2": "/root/.cache/shorts_clips/53127c8a4a9194e7.mp4",
+     "clip2_id": 79749
+    },
+    {
+     "say": "Our next bird has a different superpower. It hunts animals it cannot see at all.",
+     "q": "owl",
+     "q2": "owl face",
+     "clip": "/root/.cache/shorts_clips/34fe858fc434950a.mp4",
+     "clip_id": 18244,
+     "clip2": "/root/.cache/shorts_clips/cdf8fe133fef91c7.mp4",
+     "clip2_id": 358929
+    }
+   ]
+  },
+  {
+   "title": "How the great gray owl hunts under snow",
+   "scenes": [
+    {
+     "say": "The great gray owl can hear a vole, a small rodent, moving under as much as two feet of snow.",
+     "q": "great grey owl",
+     "q2": "owl snow",
+     "clip": "/root/.cache/shorts_clips/5f56ef70e3fc1fd7.mp4",
+     "clip_id": 95059,
+     "clip2": "/root/.cache/shorts_clips/87cdd8862127e6a1.mp4",
+     "clip2_id": 343004
+    },
+    {
+     "say": "It is the tallest owl in North America, about 22 inches tall. But it is not heavy. Most of its bulk is just feathers.",
+     "q": "owl perched",
+     "q2": "grey owl",
+     "clip": "/root/.cache/shorts_clips/fd488c9be5abd541.mp4",
+     "clip_id": 363944,
+     "clip2": "/root/.cache/shorts_clips/18ae972590c2589d.mp4",
+     "clip2_id": 161402
+    },
+    {
+     "say": "The secret is its face. It has the biggest facial disc of any owl. That disc works like a satellite dish, funneling sound to its ears.",
+     "q": "owl face close up",
+     "q2": "owl eyes",
+     "clip": "/root/.cache/shorts_clips/e082dfaffa1578df.mp4",
+     "clip_id": 134476,
+     "clip2": "/root/.cache/shorts_clips/653a02b839d348c1.mp4",
+     "clip2_id": 93235
+    },
+    {
+     "say": "Its ears sit at different heights, so it can pinpoint exactly where a sound comes from, even up and down.",
+     "q": "owl head turn",
+     "q2": "owl looking",
+     "clip": "/root/.cache/shorts_clips/f8eebfc7d0918d5e.mp4",
+     "clip_id": 102626,
+     "clip2": "/root/.cache/shorts_clips/bc3bc6e18a8fa1c3.mp4",
+     "clip2_id": 146699
+    },
+    {
+     "say": "But snow bends sound, like a mirage. So the owl hovers right above its target. Then it plunges talons first through the snow, and grabs prey it never even saw.",
+     "q": "owl hunting",
+     "q2": "snow forest",
+     "clip": "/root/.cache/shorts_clips/c31a6699fa45402f.mp4",
+     "clip_id": 116657,
+     "clip2": "/root/.cache/shorts_clips/f46832c5990c2c3e.mp4",
+     "clip2_id": 56136
+    }
+   ]
+  },
+  {
+   "title": "Why crocodiles cry while eating",
+   "scenes": [
+    {
+     "say": "You have heard of crocodile tears, fake sadness. But do crocodiles really cry while they eat? They really do, and scientists have it on video.",
+     "q": "crocodile",
+     "q2": "crocodile eye",
+     "clip": "/root/.cache/shorts_clips/dec790516eab2d88.mp4",
+     "clip_id": 64743
+    },
+    {
+     "say": "In Florida, researchers filmed seven alligators and caimans eating on dry land. Five of the seven got teary eyes while they chewed.",
+     "q": "alligator",
+     "q2": "caiman",
+     "clip": "/root/.cache/shorts_clips/e96af84800a198b0.mp4",
+     "clip_id": 109357
+    },
+    {
+     "say": "So is it fake sadness? No. The tears have nothing to do with feelings.",
+     "q": "crocodile mouth",
+     "q2": "crocodile water",
+     "clip": "/root/.cache/shorts_clips/893abf709b6167b1.mp4",
+     "clip_id": 386837
+    },
+    {
+     "say": "The best guess? All that hissing and huffing while they eat pushes air through their sinuses. That air may squeeze the tear glands, so the tears spill out.",
+     "q": "alligator swimming",
+     "q2": "crocodile swimming",
+     "clip": "/root/.cache/shorts_clips/dfd57a5c275f7d08.mp4",
+     "clip_id": 136331,
+     "clip2": "/root/.cache/shorts_clips/ce01834adfd5b0a0.mp4",
+     "clip2_id": 173059
+    },
+    {
+     "say": "A medieval travel book even claimed crocodiles weep while they eat. It was right about the tears. Just wrong about the feelings.",
+     "q": "old book",
+     "q2": "crocodile river",
+     "clip": "/root/.cache/shorts_clips/307a814ec8c232a0.mp4",
+     "clip_id": 207982,
+     "clip2": "/root/.cache/shorts_clips/724533ec977b1d25.mp4",
+     "clip2_id": 111281
+    },
+    {
+     "say": "And the next animal changed its whole look, without anyone ever choosing for looks.",
+     "q": "puppy",
+     "q2": "dog ears",
+     "clip": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+     "clip_id": 222838,
+     "clip2": "/root/.cache/shorts_clips/9045b7b218535e82.mp4",
+     "clip2_id": 202576
+    }
+   ]
+  },
+  {
+   "title": "Why dogs have floppy ears",
+   "scenes": [
+    {
+     "say": "Why do so many dogs have floppy ears? Almost no wild animal does. A wolf's ears stand straight up.",
+     "q": "dog floppy ears",
+     "q2": "dog ears",
+     "clip": "/root/.cache/shorts_clips/7b9dc2cda34d0554.mp4",
+     "clip_id": 237988,
+     "clip2": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+     "clip2_id": 185938
+    },
+    {
+     "say": "But tame pigs, goats and rabbits can have droopy ears too. Even Charles Darwin noticed.",
+     "q": "goat",
+     "q2": "rabbit",
+     "clip": "/root/.cache/shorts_clips/49076ef5d2a30399.mp4",
+     "clip_id": 171641,
+     "clip2": "/root/.cache/shorts_clips/50b49ffde884b628.mp4",
+     "clip2_id": 113681
+    },
+    {
+     "say": "Then in 1959, scientists in Siberia began breeding only the friendliest foxes. They never picked for looks.",
+     "q": "fox",
+     "q2": "fox forest",
+     "clip": "/root/.cache/shorts_clips/054aa77832b28e47.mp4",
+     "clip_id": 31978
+    },
+    {
+     "say": "But after a few dozen generations, the ears got floppier. The tame foxes started to look more like dogs.",
+     "q": "fox snow",
+     "q2": "fox walking",
+     "clip": "/root/.cache/shorts_clips/b1728e6f639cc839.mp4",
+     "clip_id": 321914
+    },
+    {
+     "say": "The best known idea? The same early cells help build the ears, and the glands behind fear. It is not proven yet. But your dog may have floppy ears because it is friendly.",
+     "q": "dog happy",
+     "q2": "beagle",
+     "clip": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+     "clip_id": 156318,
+     "clip2": "/root/.cache/shorts_clips/a65904232712024a.mp4",
+     "clip2_id": 19572
+    },
+    {
+     "say": "Friendly animals talk to each other, too. And the next ones use something we thought only humans had.",
+     "q": "elephants",
+     "q2": "elephant family",
+     "clip": "/root/.cache/shorts_clips/0be16ae65430bef1.mp4",
+     "clip_id": 215845,
+     "clip2": "/root/.cache/shorts_clips/7c809732391cf090.mp4",
+     "clip2_id": 167124
+    }
+   ]
+  },
+  {
+   "title": "Elephants call each other by name",
+   "scenes": [
+    {
+     "say": "Do elephants really call each other by name? A 2024 study says yes. Each elephant seems to have its own name call.",
+     "q": "elephant",
+     "q2": "elephant herd",
+     "clip": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+     "clip_id": 126213,
+     "clip2": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+     "clip2_id": 134761
+    },
+    {
+     "say": "Researchers in Kenya recorded 469 deep rumbles from wild herds. Then a computer program learned to guess who each rumble was meant for.",
+     "q": "african elephants",
+     "q2": "savanna elephants",
+     "clip": "/root/.cache/shorts_clips/f8e20a5f12ed92fc.mp4",
+     "clip_id": 180699,
+     "clip2": "/root/.cache/shorts_clips/fd167d5817b5c581.mp4",
+     "clip2_id": 126211
+    },
+    {
+     "say": "Next, they played the calls back to 17 elephants. Hearing their own name, elephants walked over faster and called back more.",
+     "q": "elephant walking",
+     "q2": "elephant ears",
+     "clip": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4",
+     "clip_id": 126215,
+     "clip2": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4",
+     "clip2_id": 126210
+    },
+    {
+     "say": "Unlike dolphins, they do not seem to copy each other's sounds. It is more like a real name.",
+     "q": "dolphins",
+     "q2": "baby elephant",
+     "clip": "/root/.cache/shorts_clips/7df6cac0d3daef4a.mp4",
+     "clip_id": 30968,
+     "clip2": "/root/.cache/shorts_clips/2bd6e217566a4c32.mp4",
+     "clip2_id": 74891
+    },
+    {
+     "say": "Part of these rumbles is too deep for us to hear. In good conditions, these low sounds can carry several kilometers across the savanna.",
+     "q": "savanna",
+     "q2": "elephants sunset",
+     "clip": "/root/.cache/shorts_clips/2d1c5eca3cd2e7f3.mp4",
+     "clip_id": 94169,
+     "clip2": "/root/.cache/shorts_clips/168989c4516c13e0.mp4",
+     "clip2_id": 81760
+    },
+    {
+     "say": "So yes, elephants call each other by name. And now for number one, a sound you have surely heard, and almost certainly misunderstood.",
+     "q": "elephant trunk",
+     "q2": "hyena",
+     "clip": "/root/.cache/shorts_clips/5ea979a47732c8aa.mp4",
+     "clip_id": 217512,
+     "clip2": "/root/.cache/shorts_clips/bc3a78d6461c61a1.mp4",
+     "clip2_id": 119596
+    }
+   ]
+  },
+  {
+   "title": "Why hyenas laugh",
+   "scenes": [
+    {
+     "say": "Why do hyenas laugh? Not because they are happy. That famous giggle usually means: I am not getting what I want.",
+     "q": "hyena",
+     "q2": "spotted hyena",
+     "clip": "/root/.cache/shorts_clips/5c06d519105c38a4.mp4",
+     "clip_id": 85691,
+     "clip2": "/root/.cache/shorts_clips/fd706324b04b1fa4.mp4",
+     "clip2_id": 360351
+    },
+    {
+     "say": "Spotted hyenas live in family groups called clans, with up to 90 members, and females are in charge.",
+     "q": "hyenas",
+     "q2": "hyena group",
+     "clip": "/root/.cache/shorts_clips/1d3b395f8d9fe0c7.mp4",
+     "clip_id": 85692,
+     "clip2": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4",
+     "clip2_id": 85693
+    },
+    {
+     "say": "The laughing often starts at dinner, when a stronger hyena pushes a weaker one off the food. Or when lions show up and chase the hyenas away from their meal.",
+     "q": "hyenas eating",
+     "q2": "hyena pack",
+     "clip": "/root/.cache/shorts_clips/fd706324b04b1fa4.mp4",
+     "clip_id": 360351,
+     "clip2": "/root/.cache/shorts_clips/f09fe5638b3a11df.mp4",
+     "clip2_id": 26815
+    },
+    {
+     "say": "Scientists recorded 17 hyenas, and found the giggle works like an ID card. The deeper the giggle, the older the hyena. So others may hear who is in trouble, and decide whether to help.",
+     "q": "hyena close up",
+     "q2": "hyena africa",
+     "clip": "/root/.cache/shorts_clips/cc048d9bad3085a0.mp4",
+     "clip_id": 85693,
+     "clip2": "/root/.cache/shorts_clips/7ed197115a8f5f50.mp4",
+     "clip2_id": 323906
+    },
+    {
+     "say": "So if you ever hear a hyena laugh, nothing is funny. It is probably just frustrated, and telling the whole clan about it.",
+     "q": "hyena savanna",
+     "q2": "hyena pup",
+     "clip": "/root/.cache/shorts_clips/283205a2281ff84b.mp4",
+     "clip_id": 342942,
+     "clip2": "/root/.cache/shorts_clips/7ed197115a8f5f50.mp4",
+     "clip2_id": 323906
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The elephants with names, the owl that hunts blind, or the annoyed hyena? Tell me in the comments.",
+   "q": "animals wildlife",
+   "q2": "elephants",
+   "clip": "/root/.cache/shorts_clips/9c5523d633172451.mp4",
+   "clip_id": 120739,
+   "clip2": "/root/.cache/shorts_clips/a27954f93b9d46e4.mp4",
+   "clip2_id": 327101
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days. Thanks for watching.",
+   "q": "cat",
+   "q2": "kitten",
+   "clip": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip_id": 65438,
+   "clip2": "/root/.cache/shorts_clips/a6822374d1f960ca.mp4",
+   "clip2_id": 131919
+  }
+ ],
+ "thumb_clip": "/root/.cache/shorts_clips/7ed197115a8f5f50.mp4",
+ "thumb_clip_id": 323906,
+ "thumb_ss": 1
+}

@@ -218,5 +218,27 @@
   "duration_min": 9.42,
   "metricool_id": 471141722,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-20",
+  "id": "long-2026-12-20-laugh",
+  "title": "Why Hyenas Really Laugh (+9 Wilder Animal Secrets)",
+  "spec": "long/specs/2026-12-20-laugh.json",
+  "chapters": [
+   "trend-why-kittens-have-blue-eyes",
+   "trend-why-most-orange-cats-are-male",
+   "trend-why-cats-knock-things-over",
+   "trend-why-cats-have-slit-pupils",
+   "trend-why-flamingos-are-pink",
+   "trend-how-great-gray-owls-hunt-under-snow",
+   "trend-why-crocodiles-cry-while-eating",
+   "trend-why-dogs-have-floppy-ears",
+   "trend-elephants-call-each-other-by-name",
+   "trend-why-hyenas-laugh"
+  ],
+  "slot": "2026-12-20T18:07 Europe/Berlin",
+  "duration_min": 9.93,
+  "metricool_id": 476993213,
+  "thumbnail": true
  }
 ]
