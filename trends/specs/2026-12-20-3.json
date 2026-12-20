@@ -1,0 +1,182 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-zoo-banned-bananas-for-monkeys",
+ "hook": "Monkeys love bananas?",
+ "title": "Why a Zoo Banned Bananas for Its Monkeys #shorts",
+ "description": "Monkeys love bananas, right? In 2014 Paignton Zoo in England took them off the menu: bananas grown for people are far sweeter and lower in fiber than wild fruit. On a vegetable diet, the monkeys' fur got thicker and the smaller ones calmed down.\n\nFollow for what's trending, explained!\n\n#monkey #monkeys #animalfacts #zoo #shorts",
+ "tags": [
+  "monkeys",
+  "monkeys bananas",
+  "do monkeys eat bananas",
+  "zoo banana ban",
+  "animal facts",
+  "zoo",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Monkeys love bananas, right? One zoo banned them.",
+   "clip_id": 42614,
+   "clip2_id": 8216,
+   "items": [
+    {
+     "emoji": "🍌",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BANNED",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/0a142535bc10fbc1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5830c2ccf8119f7f.mp4"
+  },
+  {
+   "say": "In 2014, an English zoo stopped giving its monkeys bananas.",
+   "clip_id": 211115,
+   "clip2_id": 146124,
+   "items": [
+    {
+     "emoji": "🚫",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5a7fb6a6904af0e6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/53a1ef3461652511.mp4"
+  },
+  {
+   "say": "The keepers said it was like giving them cake and chocolate.",
+   "clip_id": 103205,
+   "clip2_id": 1019,
+   "items": [
+    {
+     "emoji": "🍰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "CAKE",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/ec30f184e302417f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9378deb44f70feed.mp4"
+  },
+  {
+   "say": "Our bananas are grown for people, much sweeter than wild fruit, with less fiber.",
+   "clip_id": 136466,
+   "clip2_id": 69917,
+   "items": [
+    {
+     "emoji": "🍬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "SWEETER",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/f5e656e90a92045f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/be6f25e8f8530c71.mp4"
+  },
+  {
+   "say": "Monkey stomachs are built for tough, leafy food.",
+   "clip_id": 2076,
+   "clip2_id": 47437,
+   "items": [
+    {
+     "emoji": "🌿",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "inset_id": 130226,
+   "inset_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/8ae4ae2291e6627d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/045970c95c9246a8.mp4",
+   "inset_path": "/root/.cache/shorts_clips/304cf37d48221df5.mp4"
+  },
+  {
+   "say": "Too much sugar is bad for their teeth and can lead to diabetes.",
+   "clip_id": 117749,
+   "clip2_id": 2728,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "TOO MUCH SUGAR",
+   "punch_y": 0.66,
+   "punch_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/61e745c0f731e889.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0097a66a616d1ac0.mp4"
+  },
+  {
+   "say": "So they switched to vegetables. Their fur got thicker, and smaller monkeys calmed down.",
+   "clip_id": 130226,
+   "clip2_id": 108836,
+   "items": [
+    {
+     "emoji": "🥬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "THICKER FUR",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "inset_id": 3510,
+   "inset_delay": 0.6,
+   "clip_path": "/root/.cache/shorts_clips/304cf37d48221df5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/97ff66aad99548ef.mp4",
+   "inset_path": "/root/.cache/shorts_clips/390aa8b490d5c6a7.mp4"
+  },
+  {
+   "say": "Bananas are now saved for sick monkeys and hiding medicine. So, do monkeys love bananas? Sure. Should they eat them? No.",
+   "clip_id": 258867,
+   "clip2_id": 145303,
+   "items": [
+    {
+     "emoji": "💊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "NO",
+   "punch_y": 0.66,
+   "punch_delay": 6.0,
+   "clip_path": "/root/.cache/shorts_clips/a1991439298bd284.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9cdcb64953427936.mp4"
+  }
+ ],
+ "credits": []
+}

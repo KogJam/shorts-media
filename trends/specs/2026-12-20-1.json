@@ -1,0 +1,190 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-elephants-cant-jump",
+ "hook": "Elephants can't jump?",
+ "title": "Why Elephants Can't Jump (Not Even a Little) #shorts",
+ "description": "Elephants can swim, charge and run at about 15 mph, but they can never jump. Their leg bones point straight down like pillars, their ankles are stiff and their lower-leg muscles are weak, so at least one foot always stays on the ground.\n\nFollow for what's trending, explained!\n\n#elephant #elephants #animalfacts #wildlife #shorts",
+ "tags": [
+  "elephants",
+  "can elephants jump",
+  "why can't elephants jump",
+  "elephant facts",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Elephants can't jump. Not even a little.",
+   "clip_id": 126213,
+   "clip2_id": 363512,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4"
+  },
+  {
+   "say": "An average elephant weighs about 8,000 pounds.",
+   "clip_id": 244242,
+   "clip2_id": 258583,
+   "items": [
+    {
+     "emoji": "⚖️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "number": {
+    "value": 8000,
+    "suffix": " lb",
+    "label": "average elephant",
+    "y": 0.52,
+    "delay": 1.0
+   },
+   "clip_path": "/root/.cache/shorts_clips/dd6b11aff34d1ac1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8c71a798bb163cb5.mp4"
+  },
+  {
+   "say": "And they stand on tiptoe, with every leg bone pointing straight down.",
+   "clip_id": 248835,
+   "clip2_id": 128561,
+   "items": [
+    {
+     "emoji": "🦶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "TIPTOE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 126216,
+   "inset_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/748f0621ca8300c0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7063443e01767b24.mp4",
+   "inset_path": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4"
+  },
+  {
+   "say": "That makes four stiff pillars, with no spring to push off.",
+   "clip_id": 219323,
+   "clip2_id": 126215,
+   "items": [
+    {
+     "emoji": "🏛️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "NO SPRING",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4"
+  },
+  {
+   "say": "Jumpers like kangaroos need bendy ankles and strong calf muscles. Elephants have stiff ankles and weak lower legs.",
+   "clip_id": 174688,
+   "clip2_id": 361057,
+   "items": [
+    {
+     "emoji": "🦘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "STIFF ANKLES",
+   "punch_y": 0.66,
+   "punch_delay": 4.6,
+   "clip_path": "/root/.cache/shorts_clips/452b59e9dd00a6c1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/92b772ead3217adc.mp4"
+  },
+  {
+   "say": "Even at their top speed of about 15 miles per hour, one foot always stays on the ground.",
+   "clip_id": 134765,
+   "clip2_id": 126210,
+   "items": [
+    {
+     "emoji": "🏃",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "number": {
+    "value": 15,
+    "suffix": " mph",
+    "label": "top speed",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4"
+  },
+  {
+   "say": "A jump could mean a crippling injury. And they don't need one.",
+   "clip_id": 310623,
+   "clip2_id": 134761,
+   "items": [
+    {
+     "emoji": "🤕",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "INJURY",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/d6d4d1340f2bdfc2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4"
+  },
+  {
+   "say": "When you're this big, nothing makes you jump. That's why elephants can't jump.",
+   "clip_id": 167124,
+   "clip2_id": 131517,
+   "items": [
+    {
+     "emoji": "💪",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.5
+    }
+   ],
+   "punch": "TOO BIG",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/7c809732391cf090.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/07b7bf9746e3803c.mp4"
+  }
+ ],
+ "credits": []
+}
