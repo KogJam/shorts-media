@@ -1,0 +1,89 @@
+{
+ "id": "jay-ep44-bus-drool",
+ "title": "When You Wake Up On A Stranger's Shoulder",
+ "hook": "POV: you drooled on a stranger",
+ "engine": "gemini",
+ "music_seed": 44,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You just woke up drooling on a stranger's shoulder.",
+   "img": "jay/lib/jay_bus_drool_shoulder.png",
+   "key": "drooling",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "A puddle. On his good coat.",
+   "img": "jay/lib/stranger_wet_shoulder.png",
+   "key": "puddle",
+   "move": "push"
+  },
+  {
+   "say": "He's staring. You fake sleep. Genius.",
+   "img": "jay/lib/jay_bus_fake_sleep.png",
+   "key": "Genius",
+   "move": "pull"
+  },
+  {
+   "say": "Bro, you snored like a broken blender, you clown.",
+   "img": "jay/lib/theo_bus_film_laugh.png",
+   "key": "blender",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "Fake wake up. Big yawn. Oscar-worthy.",
+   "img": "jay/lib/jay_bus_fake_yawn.png",
+   "key": "Oscar",
+   "move": "pan_r"
+  },
+  {
+   "say": "You wipe his shoulder with your sleeve. Now it's fucking worse.",
+   "img": "jay/lib/jay_bus_wipe_shoulder.png",
+   "key": "worse",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You look outside. Last stop. Middle of nowhere. Shit.",
+   "img": "jay/lib/jay_bus_window_endline.png",
+   "key": "nowhere",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "He lives here. He hands you a tissue. For your face.",
+   "img": "jay/lib/stranger_tissue_busstop.png",
+   "key": "face",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Next bus back. Warm seat. Soft rocking.",
+   "img": "jay/lib/jay_bus_sleepy_seat.png",
+   "key": "Warm",
+   "move": "pull"
+  },
+  {
+   "say": "You just woke up drooling on a stranger's shoulder. Same guy.",
+   "img": "jay/lib/jay_bus_drool_shoulder.png",
+   "key": "Same",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
