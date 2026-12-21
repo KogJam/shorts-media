@@ -1,0 +1,181 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-baby-monkeys-never-let-go",
+ "hook": "Baby monkeys never let go?",
+ "title": "Why Baby Monkeys Never Let Go of Mom (You Had This Grip Too) #shorts",
+ "description": "Baby monkeys are born with a strong grasp reflex. After birth the mother holds her baby to her chest, later it rides on her back, holding on to her fur so she can climb and find food. Human newborns still have the same grasp reflex, and it fades by about 6 months.\n\nFollow for what's trending, explained!\n\n#monkey #babymonkey #animalfacts #wildlife #shorts",
+ "tags": [
+  "baby monkey",
+  "monkey mother",
+  "why do baby monkeys cling",
+  "grasp reflex",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do baby monkeys never let go of mom?",
+   "clip_id": 207829,
+   "items": [
+    {
+     "emoji": "🐒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip2_id": 258867,
+   "clip_path": "/root/.cache/shorts_clips/ad317d457c6f49b0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a1991439298bd284.mp4"
+  },
+  {
+   "say": "Because they're born with a grip built for fur.",
+   "clip_id": 137485,
+   "items": [
+    {
+     "emoji": "✊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 130687,
+   "punch": "BUILT-IN GRIP",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/3c8c93c6d5a8f26b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bb741cc61375d698.mp4"
+  },
+  {
+   "say": "Right after birth, the mother holds her baby to her chest.",
+   "clip_id": 127476,
+   "items": [
+    {
+     "emoji": "🤱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 145303,
+   "inset_id": 258867,
+   "inset_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/371f7e96f5ab6969.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9cdcb64953427936.mp4",
+   "inset_path": "/root/.cache/shorts_clips/a1991439298bd284.mp4"
+  },
+  {
+   "say": "Later, the baby moves to her back and rides along through the trees.",
+   "clip_id": 282232,
+   "items": [
+    {
+     "emoji": "🌳",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 180674,
+   "punch": "PIGGYBACK",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/21e5eb94893a2c8f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f620051e7b7b569c.mp4"
+  },
+  {
+   "say": "Its tiny hands hold on to her fur, so mom can climb and find food.",
+   "clip_id": 146124,
+   "items": [
+    {
+     "emoji": "🍌",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 204985,
+   "punch": "HANDS FREE",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/53a1ef3461652511.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0c9fc5a5e0835235.mp4"
+  },
+  {
+   "say": "Scientists say this grasp reflex shows up most in primates that carry their babies in their fur.",
+   "clip_id": 180553,
+   "items": [
+    {
+     "emoji": "🧬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 211115,
+   "inset_id": 137485,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/1a11e3fcbb4e36c9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5a7fb6a6904af0e6.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3c8c93c6d5a8f26b.mp4"
+  },
+  {
+   "say": "And you had it too. Touch a newborn's palm, and it grabs your finger.",
+   "clip_id": 170134,
+   "items": [
+    {
+     "emoji": "👶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "punch": "YOU TOO",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/e0eb5eab73ee801b.mp4"
+  },
+  {
+   "say": "It fades by about 6 months. A leftover from our primate past, and that's why baby monkeys never let go.",
+   "clip_id": 221336,
+   "items": [
+    {
+     "emoji": "🐵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 2323,
+   "number": {
+    "value": 6,
+    "suffix": " months",
+    "label": "reflex fades",
+    "y": 0.52,
+    "delay": 0.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/02ef03ea9a68daec.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f54b0463c9a36f71.mp4"
+  }
+ ]
+}

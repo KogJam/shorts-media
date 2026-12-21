@@ -1,0 +1,206 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-elephants-pregnant-2-years",
+ "hook": "Pregnant for 2 years?",
+ "title": "Why Elephants Are Pregnant for Almost 2 Years #shorts",
+ "description": "African elephants are pregnant for about 22 months, the longest pregnancy of any mammal. The calf weighs around 200 pounds, its brain needs time to develop, and it can stand within about 20 minutes and walk within an hour of birth.\n\nFollow for what's trending, explained!\n\n#elephant #babyelephant #animalfacts #wildlife #shorts",
+ "tags": [
+  "elephant pregnancy",
+  "baby elephant",
+  "how long are elephants pregnant",
+  "elephant facts",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Elephant moms are pregnant for almost 2 years.",
+   "clip_id": 126216,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip2_id": 363512,
+   "clip_path": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4"
+  },
+  {
+   "say": "22 months. The longest pregnancy of any mammal.",
+   "clip_id": 219323,
+   "items": [
+    {
+     "emoji": "🏆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 126215,
+   "number": {
+    "value": 22,
+    "suffix": " months",
+    "label": "pregnancy",
+    "y": 0.52,
+    "delay": 0.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4"
+  },
+  {
+   "say": "That's more than twice as long as a human pregnancy.",
+   "clip_id": 126210,
+   "items": [
+    {
+     "emoji": "🤰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 215845,
+   "bars": [
+    {
+     "label": "Human",
+     "value": 9,
+     "show": "9 mo",
+     "emoji": "👶"
+    },
+    {
+     "label": "Elephant",
+     "value": 22,
+     "show": "22 mo",
+     "emoji": "🐘"
+    }
+   ],
+   "bars_y": 0.5,
+   "clip_path": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0be16ae65430bef1.mp4"
+  },
+  {
+   "say": "Part of the reason is size. A newborn calf weighs about 200 pounds.",
+   "clip_id": 134765,
+   "items": [
+    {
+     "emoji": "⚖️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 76607,
+   "number": {
+    "value": 200,
+    "suffix": " lb",
+    "label": "newborn calf",
+    "y": 0.52,
+    "delay": 1.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af85074a36fe8de9.mp4"
+  },
+  {
+   "say": "But the bigger reason is the brain. It needs time to grow before birth.",
+   "clip_id": 126213,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 119596,
+   "punch": "THE BRAIN",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 363512,
+   "inset_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bc3a78d6461c61a1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4"
+  },
+  {
+   "say": "An elephant brain has about 3 times as many neurons as yours.",
+   "clip_id": 134761,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 219323,
+   "number": {
+    "value": 3,
+    "suffix": "x",
+    "label": "neurons vs. humans",
+    "y": 0.52,
+    "delay": 1.0
+   },
+   "clip_path": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4"
+  },
+  {
+   "say": "So the calf is born ready. It stands within about 20 minutes and walks within an hour.",
+   "clip_id": 361057,
+   "items": [
+    {
+     "emoji": "🦵",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 126216,
+   "punch": "BORN READY",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/92b772ead3217adc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8e158e5f66850a15.mp4"
+  },
+  {
+   "say": "Moms have a calf only about every 4 years. Big brain, long wait. That's why elephant moms are pregnant for almost 2 years.",
+   "clip_id": 363512,
+   "items": [
+    {
+     "emoji": "⏳",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 126215,
+   "punch": "LONG WAIT",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "clip_path": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-sheep-follow-the-crowd",
+ "hook": "Sheep follow the crowd?",
+ "title": "Why Sheep Follow the Crowd (It's Not Because They're Dumb) #shorts",
+ "description": "When one sheep moves, the rest follow. In a study, scientists put GPS backpacks on 46 sheep and sent in a herding dog: every time, the sheep ran toward the middle of the flock, the 'selfish herd'. And sheep can remember about 50 sheep faces for up to 2 years.\n\nFollow for what's trending, explained!\n\n#sheep #animalfacts #animalbehavior #wildlife #shorts",
+ "tags": [
+  "sheep",
+  "why do sheep follow each other",
+  "selfish herd",
+  "sheep facts",
+  "animal behavior",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do sheep always follow the crowd?",
+   "clip_id": 156962,
+   "items": [
+    {
+     "emoji": "🐑",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip2_id": 79168,
+   "clip_path": "/root/.cache/shorts_clips/40af42263af0644e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e336398012e3dcdf.mp4"
+  },
+  {
+   "say": "When one sheep moves, the rest follow, even when it's a bad idea.",
+   "clip_id": 2678,
+   "items": [
+    {
+     "emoji": "➡️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 2676,
+   "punch": "FOLLOW",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/454f8ea51b3328ed.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/920259a17d98228b.mp4"
+  },
+  {
+   "say": "But it's not because they're dumb. It's a survival trick.",
+   "clip_id": 156967,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 204414,
+   "punch": "NOT DUMB",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/96760742ade3a8a0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3096693d9641b986.mp4"
+  },
+  {
+   "say": "Scientists put GPS backpacks on 46 sheep and sent in a herding dog.",
+   "clip_id": 131872,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 7259,
+   "number": {
+    "value": 46,
+    "suffix": " sheep",
+    "label": "with GPS backpacks",
+    "y": 0.52,
+    "delay": 1.4
+   },
+   "inset_id": 156962,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/49a264e15d5c5942.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9fba754f91b055ae.mp4",
+   "inset_path": "/root/.cache/shorts_clips/40af42263af0644e.mp4"
+  },
+  {
+   "say": "Every time, the sheep ran toward the middle of the flock.",
+   "clip_id": 116406,
+   "items": [
+    {
+     "emoji": "🎯",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 50706,
+   "punch": "THE MIDDLE",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/e4845d077e62541e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3256f12f1bfc9b33.mp4"
+  },
+  {
+   "say": "In the middle, a neighbor is more likely to get caught than you. It's called the selfish herd.",
+   "clip_id": 156969,
+   "items": [
+    {
+     "emoji": "😬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 116415,
+   "punch": "SELFISH HERD",
+   "punch_y": 0.66,
+   "punch_delay": 4.0,
+   "clip_path": "/root/.cache/shorts_clips/27759f15a93b0684.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0180ffdefe03cbf9.mp4"
+  },
+  {
+   "say": "And they're smart. Sheep can remember about 50 sheep faces for up to 2 years.",
+   "clip_id": 156929,
+   "items": [
+    {
+     "emoji": "🤓",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 104499,
+   "number": {
+    "value": 50,
+    "suffix": " faces",
+    "label": "remembered",
+    "y": 0.52,
+    "delay": 1.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/7a09bad74b8ba841.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bb4f776d387fbd08.mp4"
+  },
+  {
+   "say": "Lambs learn to follow older sheep from birth. Staying close keeps them safe, and that's why sheep always follow the crowd.",
+   "clip_id": 121744,
+   "items": [
+    {
+     "emoji": "🐑",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.4
+    }
+   ],
+   "clip2_id": 47621,
+   "punch": "SAFE",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "inset_id": 145897,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/e074975ff8bb998b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0c153bd48a9c54da.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2c21ea7c254b0c2d.mp4"
+  }
+ ]
+}
