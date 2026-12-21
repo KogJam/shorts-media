@@ -1,0 +1,97 @@
+{
+ "id": "jay-ep45-spinach-teeth",
+ "title": "When You Had Spinach In Your Teeth All Day",
+ "hook": "POV: spinach in your teeth. All day.",
+ "engine": "gemini",
+ "music_seed": 45,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You smiled all day with spinach in your teeth.",
+   "img": "jay/lib/jay_mirror_spinach_horror.png",
+   "key": "spinach",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The barista smiled back. Out of pity.",
+   "img": "jay/lib/barista_counter_smile.png",
+   "key": "pity",
+   "move": "pull"
+  },
+  {
+   "say": "Big meeting. You laughed like a lawnmower.",
+   "img": "jay/lib/jay_meeting_laugh_spinach.png",
+   "key": "lawnmower",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Saw it at lunch. Stayed quiet, you salad goblin.",
+   "img": "jay/lib/theo_lunch_smirk.png",
+   "key": "goblin",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "Nobody told you. Not one bastard.",
+   "img": "jay/lib/coworkers_meeting_stare.png",
+   "key": "bastard",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Company website photo? Today.",
+   "img": "jay/lib/jay_photoshoot_smile.png",
+   "key": "photo",
+   "move": "pan_r",
+   "sfx": "impact"
+  },
+  {
+   "say": "Theo printed it. Framed it. Asshole.",
+   "img": "jay/lib/theo_framed_photo.png",
+   "key": "Framed",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Next morning you brush four times.",
+   "img": "jay/lib/jay_bathroom_brush_frantic.png",
+   "key": "four",
+   "move": "shake"
+  },
+  {
+   "say": "You smile like a damn toothpaste ad.",
+   "img": "jay/lib/jay_street_proud_smile.png",
+   "key": "toothpaste",
+   "move": "pan_l"
+  },
+  {
+   "say": "Theo points at your teeth. Dies.",
+   "img": "jay/lib/theo_street_film_point.png",
+   "key": "Dies",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Poppy seed. You smiled all day with a poppy seed in your teeth.",
+   "img": "jay/lib/jay_mirror_spinach_horror.png",
+   "key": "Poppy",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
