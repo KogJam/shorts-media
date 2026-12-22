@@ -1,0 +1,207 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "oleg_golovin (Pixabay): https://pixabay.com/videos/id-141017/",
+  "oleg_golovin (Pixabay): https://pixabay.com/videos/id-147035/",
+  "needvid (Pixabay): https://pixabay.com/videos/id-16122/",
+  "oleg_golovin (Pixabay): https://pixabay.com/videos/id-141017/",
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180699/",
+  "davidfoxx (Pixabay): https://pixabay.com/videos/id-167124/",
+  "Apay2xMeditationChannel (Pixabay): https://pixabay.com/videos/id-128477/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-138307/",
+  "alexman89 (Pixabay): https://pixabay.com/videos/id-119596/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-138307/",
+  "Teshy (Pixabay): https://pixabay.com/videos/id-134761/",
+  "u_134iwnc6v7 (Pixabay): https://pixabay.com/videos/id-219323/",
+  "gavinllo (Pixabay): https://pixabay.com/videos/id-126213/",
+  "oleg_golovin (Pixabay): https://pixabay.com/videos/id-131517/",
+  "ucuzucuyorum (Pixabay): https://pixabay.com/videos/id-135035/",
+  "needvid (Pixabay): https://pixabay.com/videos/id-16122/",
+  "oleg_golovin (Pixabay): https://pixabay.com/videos/id-147035/",
+  "gavinllo (Pixabay): https://pixabay.com/videos/id-126213/"
+ ],
+ "id": "trend-why-elephant-skin-is-cracked",
+ "hook": "Why is elephant skin cracked?",
+ "title": "Why Elephant Skin Is Covered in Cracks (It's a Cooling System) #shorts",
+ "description": "African elephants have no sweat glands. The tiny cracks in their skin are real fractures that hold 5 to 10 times more water than flat skin, so they stay cool longer, and the mud stuck in them protects against sun and parasites (University of Geneva, Nature Communications 2018).\n\nFollow for what's trending, explained!\n\n#elephant #animalfacts #wildlife #africa #shorts",
+ "tags": [
+  "elephant",
+  "elephant skin",
+  "why is elephant skin wrinkled",
+  "elephant mud bath",
+  "african elephant",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why is elephant skin covered in cracks?",
+   "clip_id": 141017,
+   "clip2_id": 147035,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/03746fd73cccb050.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ff0a0184d03d6f02.mp4"
+  },
+  {
+   "say": "Those lines aren't just wrinkles. They're real fractures in the skin.",
+   "clip_id": 16122,
+   "clip2_id": 141017,
+   "items": [
+    {
+     "emoji": "🔍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "REAL CRACKS",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/ae895e200eb40fc7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/03746fd73cccb050.mp4"
+  },
+  {
+   "say": "African elephants have no sweat glands, so they can't cool off by sweating.",
+   "clip_id": 180699,
+   "clip2_id": 167124,
+   "items": [
+    {
+     "emoji": "💦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO SWEAT",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/f8e20a5f12ed92fc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c809732391cf090.mp4"
+  },
+  {
+   "say": "Instead, they spray themselves with water and roll in mud.",
+   "clip_id": 128477,
+   "clip2_id": 138307,
+   "items": [
+    {
+     "emoji": "🚿",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 119596,
+   "inset_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/d75404caa93701bf.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d6ee2f8c5198123f.mp4",
+   "inset_path": "/root/.cache/shorts_clips/bc3a78d6461c61a1.mp4"
+  },
+  {
+   "say": "And the tiny cracks soak it up, holding 5 to 10 times more water than flat skin.",
+   "clip_id": 138307,
+   "clip2_id": 134761,
+   "items": [
+    {
+     "emoji": "🧽",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 10,
+    "prefix": "UP TO ",
+    "suffix": "x",
+    "label": "more water than flat skin",
+    "y": 0.52,
+    "delay": 1.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/d6ee2f8c5198123f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4"
+  },
+  {
+   "say": "As that water slowly dries, it cools the elephant down, just like sweat.",
+   "clip_id": 219323,
+   "clip2_id": 126213,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BUILT-IN AC",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4"
+  },
+  {
+   "say": "Mud stuck in the cracks works like sunscreen and bug spray.",
+   "clip_id": 131517,
+   "clip2_id": 135035,
+   "items": [
+    {
+     "emoji": "☀️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SUNSCREEN",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 16122,
+   "inset_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/07b7bf9746e3803c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2afd455baf8f98c4.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ae895e200eb40fc7.mp4"
+  },
+  {
+   "say": "The skin is too thick to shed, so it bends until it breaks. And that's why elephant skin is covered in cracks.",
+   "clip_id": 147035,
+   "clip2_id": 126213,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO THICK",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/ff0a0184d03d6f02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "Kanenori (Pixabay): https://pixabay.com/videos/id-167329/",
+  "DavidClode (Pixabay): https://pixabay.com/videos/id-259546/",
+  "DavidClode (Pixabay): https://pixabay.com/videos/id-259546/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218733/",
+  "SkyScapeDrone (Pixabay): https://pixabay.com/videos/id-207757/",
+  "trilemedia (Pixabay): https://pixabay.com/videos/id-59301/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218731/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218734/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218732/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218733/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218731/",
+  "MrTatheer (Pixabay): https://pixabay.com/videos/id-391482/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-82213/",
+  "Natures_Embrace (Pixabay): https://pixabay.com/videos/id-135360/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-172336/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218735/",
+  "NguyenGianga2 (Pixabay): https://pixabay.com/videos/id-218735/",
+  "Kanenori (Pixabay): https://pixabay.com/videos/id-167329/"
+ ],
+ "id": "trend-why-monkeys-wash-their-food",
+ "hook": "Why do monkeys wash food?",
+ "title": "Why These Monkeys Wash Their Food (One Monkey Started It) #shorts",
+ "description": "In 1953 a young Japanese macaque named Imo on Koshima island started washing sweet potatoes in a stream. Her playmates copied her, then their mothers, and by 1962 about 3 in 4 monkeys did it. Later they dipped potatoes in the sea between bites, and their descendants still do.\n\nFollow for what's trending, explained!\n\n#monkey #japanesemacaque #animalfacts #wildlife #shorts",
+ "tags": [
+  "monkey",
+  "japanese macaque",
+  "monkeys washing food",
+  "imo monkey",
+  "koshima",
+  "animal culture",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do these monkeys wash their food?",
+   "clip_id": 167329,
+   "clip2_id": 259546,
+   "items": [
+    {
+     "emoji": "🐒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/95cd2f8f7c8c47be.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cc0bb4e62ecb5498.mp4"
+  },
+  {
+   "say": "It started with one young monkey named Imo, in Japan, in 1953.",
+   "clip_id": 259546,
+   "clip2_id": 218733,
+   "items": [
+    {
+     "emoji": "🇯🇵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "1953",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/cc0bb4e62ecb5498.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/99974f8a340c0ce7.mp4"
+  },
+  {
+   "say": "Scientists were feeding the monkeys on Koshima island sweet potatoes.",
+   "clip_id": 207757,
+   "clip2_id": 59301,
+   "items": [
+    {
+     "emoji": "🍠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/625b639d602bb95f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/70353b08ce261739.mp4"
+  },
+  {
+   "say": "Imo, only 18 months old, washed hers in a stream.",
+   "clip_id": 218731,
+   "clip2_id": 218734,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IMO'S IDEA",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/9c95aff8da9122bb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/88d999f67278509e.mp4"
+  },
+  {
+   "say": "Her playmates copied her, then their mothers. Old males rarely learned.",
+   "clip_id": 218732,
+   "clip2_id": 218733,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "COPYCATS",
+   "punch_y": 0.66,
+   "punch_delay": 0.9,
+   "inset_id": 218731,
+   "inset_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/5f51e14aa9097bd9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/99974f8a340c0ce7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9c95aff8da9122bb.mp4"
+  },
+  {
+   "say": "Within 9 years, about 3 out of 4 monkeys were washing.",
+   "clip_id": 391482,
+   "clip2_id": 82213,
+   "items": [
+    {
+     "emoji": "📈",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 73,
+    "suffix": "%",
+    "label": "washing by 1962",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/1ec15d7201b46238.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/df39aa1368224120.mp4"
+  },
+  {
+   "say": "Later they switched to sea water, dipping between bites, like adding salt.",
+   "clip_id": 135360,
+   "clip2_id": 172336,
+   "items": [
+    {
+     "emoji": "🧂",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SALTY SNACK",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 218735,
+   "inset_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/b18b8d0184d4339a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1941344db7f9dc5a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4"
+  },
+  {
+   "say": "Imo is long gone, but her troop's descendants still dip potatoes in the sea. That's why these monkeys wash their food.",
+   "clip_id": 218735,
+   "clip2_id": 167329,
+   "items": [
+    {
+     "emoji": "🐵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STILL TODAY",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/3433b4224f3fae08.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/95cd2f8f7c8c47be.mp4"
+  }
+ ]
+}
