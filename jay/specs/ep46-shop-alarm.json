@@ -1,0 +1,99 @@
+{
+ "id": "jay-ep46-shop-alarm",
+ "title": "When The Shop Alarm Beeps And You Bought Nothing",
+ "hook": "POV: the shop alarm beeps. You bought nothing.",
+ "engine": "gemini",
+ "music_seed": 46,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "The shop alarm screams. You bought nothing.",
+   "img": "jay/lib/jay_shop_alarm_frozen.png",
+   "key": "nothing",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You walk back in. Walk out. Beep. Again.",
+   "img": "jay/lib/jay_shop_gates_walk_back.png",
+   "key": "Beep",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "You look guilty as hell, you sweaty raccoon.",
+   "img": "jay/lib/theo_market_queue_laugh.png",
+   "key": "raccoon",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You empty your pockets. Gum. A receipt. One sock.",
+   "img": "jay/lib/jay_empty_pockets_sock.png",
+   "key": "sock",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "You raise your hands. Nobody asked, dumbass.",
+   "img": "jay/lib/jay_hands_up_store.png",
+   "key": "dumbass",
+   "move": "pull",
+   "sfx": "pop"
+  },
+  {
+   "say": "Security scans your hood. Beep.",
+   "img": "jay/lib/guard_wand_jay_hood.png",
+   "key": "hood",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "A security tag. From three weeks ago.",
+   "img": "jay/lib/guard_tag_closeup.png",
+   "key": "weeks",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you've been beeping everywhere, you damn criminal?",
+   "img": "jay/lib/theo_street_film_point.png",
+   "key": "beeping",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "That's why the library hated you.",
+   "img": "jay/lib/library_readers_stare.png",
+   "key": "library",
+   "move": "pan_l"
+  },
+  {
+   "say": "Next day. New shop. Fresh hoodie.",
+   "img": "jay/lib/jay_shop_exit_confident.png",
+   "key": "Fresh",
+   "move": "push"
+  },
+  {
+   "say": "The shop alarm screams. You bought nothing.",
+   "img": "jay/lib/jay_shop_alarm_frozen.png",
+   "key": "nothing",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
