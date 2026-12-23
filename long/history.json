@@ -240,5 +240,27 @@
   "duration_min": 9.93,
   "metricool_id": 476993213,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-23",
+  "id": "long-2026-12-23-hiss",
+  "title": "Why Cats Hiss Like Snakes (+9 Wilder Animal Secrets)",
+  "spec": "long/specs/2026-12-23-hiss.json",
+  "chapters": [
+   "trend-zoo-banned-bananas-for-monkeys",
+   "trend-why-cats-attack-christmas-trees",
+   "trend-why-reindeer-click-when-they-walk",
+   "trend-why-sheep-follow-the-crowd",
+   "trend-why-monkeys-wash-their-food",
+   "trend-why-baby-monkeys-never-let-go",
+   "trend-why-wild-goats-climb-a-dam",
+   "trend-crocodile-bite-rubber-band",
+   "trend-why-elephants-cant-jump",
+   "trend-why-cats-hiss-like-snakes"
+  ],
+  "slot": "2026-12-23T18:07 Europe/Berlin",
+  "duration_min": 9.6,
+  "metricool_id": 482387987,
+  "thumbnail": true
  }
 ]
