@@ -1,0 +1,204 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-wild-goats-climb-a-dam",
+ "hook": "Goats on a vertical wall?",
+ "title": "Why Wild Goats Climb a 160-Foot Dam Wall (It's for Salt) #shorts",
+ "description": "Alpine ibex climb the near-vertical, 160-foot Cingino Dam in northern Italy to lick salt off the stones: plants don't give grazing animals enough of it. Gaps in the rough masonry act as footholds, and their split hooves have a hard outer wall with soft, rubbery insides for grip.\n\nFollow for what's trending, explained!\n\n#ibex #goats #animalfacts #wildlife #shorts",
+ "tags": [
+  "ibex",
+  "alpine ibex",
+  "goats climbing dam",
+  "cingino dam",
+  "mountain goat",
+  "why do goats climb",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do wild goats climb a dam wall in Italy?",
+   "clip_id": 145152,
+   "clip2_id": 84543,
+   "items": [
+    {
+     "emoji": "🐐",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b9bf344bb4f3e112.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/34ea9179084b2d10.mp4"
+  },
+  {
+   "say": "These are Alpine ibex, and the wall is a dam about 160 feet tall.",
+   "clip_id": 143215,
+   "clip2_id": 203928,
+   "items": [
+    {
+     "emoji": "🇮🇹",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 160,
+    "prefix": "",
+    "suffix": " FT",
+    "label": "tall dam wall",
+    "y": 0.52,
+    "delay": 1.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/e7f79a40b82e69db.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/910285f7858aecb3.mp4"
+  },
+  {
+   "say": "It's almost vertical, and they still walk right up it.",
+   "clip_id": 28054,
+   "clip2_id": 47838,
+   "items": [
+    {
+     "emoji": "😱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NEAR VERTICAL",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "inset_id": 367160,
+   "inset_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/057623eff06990fe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fdeceaa2678ca4e8.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f8e55b120f37abc3.mp4"
+  },
+  {
+   "say": "They're not climbing for fun. They're licking salt off the stones.",
+   "clip_id": 82190,
+   "clip2_id": 128114,
+   "items": [
+    {
+     "emoji": "🧂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SALT",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/f0d613dee58befc0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bbd561c43ab71a28.mp4"
+  },
+  {
+   "say": "Plants are low in salt, so grazing animals crave it.",
+   "clip_id": 136469,
+   "clip2_id": 171641,
+   "items": [
+    {
+     "emoji": "🌿",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/80880a0082849317.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/49076ef5d2a30399.mp4"
+  },
+  {
+   "say": "The rough old stone blocks leave gaps that work as tiny footholds.",
+   "clip_id": 87735,
+   "clip2_id": 85106,
+   "items": [
+    {
+     "emoji": "🧱",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 203928,
+   "inset_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/47a32be30e02094b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d1cf2e0ba966c5e0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/910285f7858aecb3.mp4"
+  },
+  {
+   "say": "Their hooves help too: a hard outer edge, with soft, rubbery pads inside.",
+   "clip_id": 85109,
+   "clip2_id": 102422,
+   "items": [
+    {
+     "emoji": "🧗",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "GRIP PADS",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/e6a37ee5b110864e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ef858da5cf44c099.mp4"
+  },
+  {
+   "say": "And the two halves of each hoof pinch like pliers. That's why wild goats climb a dam wall.",
+   "clip_id": 94392,
+   "clip2_id": 112562,
+   "items": [
+    {
+     "emoji": "🐐",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LIKE PLIERS",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/f06374b8b7ae9bf3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/20b49acbdb924b50.mp4"
+  }
+ ],
+ "credits": [
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-145152/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-84543/",
+  "Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-143215/",
+  "AHAHase (Pixabay): https://pixabay.com/videos/id-203928/",
+  "TheMarcKnight (Pixabay): https://pixabay.com/videos/id-28054/",
+  "Kilofon (Pixabay): https://pixabay.com/videos/id-47838/",
+  "Yocchi09 (Pixabay): https://pixabay.com/videos/id-367160/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-82190/",
+  "antonlukin (Pixabay): https://pixabay.com/videos/id-128114/",
+  "micegreens (Pixabay): https://pixabay.com/videos/id-136469/",
+  "Nightwolfone (Pixabay): https://pixabay.com/videos/id-171641/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-87735/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-85106/",
+  "AHAHase (Pixabay): https://pixabay.com/videos/id-203928/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-85109/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-102422/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-94392/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-112562/"
+ ]
+}

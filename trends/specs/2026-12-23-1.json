@@ -1,0 +1,202 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-does-a-ducks-quack-echo",
+ "hook": "The quack that 'can't' echo",
+ "title": "A Duck's Quack Really Does Echo (Here's Why You Can't Hear It) #shorts",
+ "description": "An old myth says a duck's quack doesn't echo. In 2003 acoustic scientists at the University of Salford tested a duck named Daisy in an echo chamber and on a simulated cliff: the quack echoes like any sound, but it is quiet and fades slowly, so the echo blends into it.\n\nFollow for what's trending, explained!\n\n#duck #animalfacts #mythbusting #science #shorts",
+ "tags": [
+  "duck",
+  "duck quack echo",
+  "does a ducks quack echo",
+  "duck myth",
+  "mallard",
+  "animal facts",
+  "science",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "People say a duck's quack can't echo. That's wrong.",
+   "clip_id": 199205,
+   "clip2_id": 17870,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "WRONG",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/7680cbbdc465830d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/cbea2c7adfcdd475.mp4"
+  },
+  {
+   "say": "In 2003, scientists in England tested a duck named Daisy.",
+   "clip_id": 258302,
+   "clip2_id": 252018,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IN 2003",
+   "punch_y": 0.66,
+   "punch_delay": 0.3,
+   "clip_path": "/root/.cache/shorts_clips/c10359c040720685.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ad89b6f7fad1a404.mp4"
+  },
+  {
+   "say": "They recorded her quack in an echo chamber, and on a fake cliff.",
+   "clip_id": 363550,
+   "clip2_id": 173739,
+   "items": [
+    {
+     "emoji": "🎙️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 180517,
+   "inset_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/bfdfaab4c798dfc7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/63516ab52215c812.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e8d40df569db01d7.mp4"
+  },
+  {
+   "say": "The result? The quack echoes, just like any other sound.",
+   "clip_id": 199382,
+   "clip2_id": 156076,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IT ECHOES",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/2fd3fe0788c68321.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e25b4393f8d2f3de.mp4"
+  },
+  {
+   "say": "So why can't we hear it? A quack is quiet, so the echo comes back weak.",
+   "clip_id": 248080,
+   "clip2_id": 79865,
+   "items": [
+    {
+     "emoji": "🤫",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO QUIET",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/1dda77c3bb478046.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/371fd6df42d7c29e.mp4"
+  },
+  {
+   "say": "And a quack fades out slowly, so the echo blends right into it.",
+   "clip_id": 219124,
+   "clip2_id": 112776,
+   "items": [
+    {
+     "emoji": "🌊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BLENDS IN",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/24b35df3c5c7e259.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d01fa0a1b9418914.mp4"
+  },
+  {
+   "say": "Plus, ducks live on open water, far from cliffs and walls that bounce sound back.",
+   "clip_id": 351458,
+   "clip2_id": 271435,
+   "items": [
+    {
+     "emoji": "🏞️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 192576,
+   "inset_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/efa351b1e6815b3f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bdbc2f881dd542b9.mp4",
+   "inset_path": "/root/.cache/shorts_clips/b3b145127454dded.mp4"
+  },
+  {
+   "say": "In mallards, the loud quack comes from the females. So yes, it echoes. People just say it can't.",
+   "clip_id": 297988,
+   "clip2_id": 180517,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LOUD FEMALES",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/6914d5e3ef5f37f2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e8d40df569db01d7.mp4"
+  }
+ ],
+ "credits": [
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-199205/",
+  "adege (Pixabay): https://pixabay.com/videos/id-17870/",
+  "baranova_n (Pixabay): https://pixabay.com/videos/id-258302/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-252018/",
+  "Hoangbuifilms (Pixabay): https://pixabay.com/videos/id-363550/",
+  "Quankawa (Pixabay): https://pixabay.com/videos/id-173739/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-180517/",
+  "LadislavBur (Pixabay): https://pixabay.com/videos/id-199382/",
+  "olenchic (Pixabay): https://pixabay.com/videos/id-156076/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-248080/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-79865/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-219124/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-112776/",
+  "baranova_n (Pixabay): https://pixabay.com/videos/id-351458/",
+  "artosuraj (Pixabay): https://pixabay.com/videos/id-271435/",
+  "u_bse9ar2d4i (Pixabay): https://pixabay.com/videos/id-192576/",
+  "apl-001459be6dcb99c98 (Pixabay): https://pixabay.com/videos/id-297988/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-180517/"
+ ]
+}

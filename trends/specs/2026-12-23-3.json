@@ -1,0 +1,210 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-lick-your-face",
+ "hook": "Why dogs lick your face",
+ "title": "Why Dogs Lick Your Face (It Started as Begging for Food) #shorts",
+ "description": "Wolf pups lick their mother's muzzle when she returns from a hunt so she brings up food for them. Dogs kept the habit as a greeting and a polite 'I'm no threat'. And the salty-skin idea? In one small test with 20 dogs, a salted knee got licked no longer than a plain one.\n\nFollow for what's trending, explained!\n\n#dogs #dogfacts #animalfacts #puppy #shorts",
+ "tags": [
+  "dogs",
+  "why do dogs lick",
+  "dog licking face",
+  "dog behavior",
+  "wolf pups",
+  "dog facts",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your dog lick your face? It started as begging.",
+   "clip_id": 329142,
+   "clip2_id": 302971,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BEGGING",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/338f27a21eef9e8c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ee177486ff5c2dc4.mp4"
+  },
+  {
+   "say": "Wolf pups lick their mother's mouth when she comes back from a hunt.",
+   "clip_id": 65299,
+   "clip2_id": 65300,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/32f46aecb098e8d0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2f9d22676f9c313c.mp4"
+  },
+  {
+   "say": "That gets her to bring up food for them. Yes, really.",
+   "clip_id": 294351,
+   "clip2_id": 223595,
+   "items": [
+    {
+     "emoji": "🍖",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FOOD DELIVERY",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "inset_id": 309216,
+   "inset_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/daf2969ea248edf7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c77d6f9618cf9976.mp4",
+   "inset_path": "/root/.cache/shorts_clips/b0b1d82d71548a14.mp4"
+  },
+  {
+   "say": "Dogs kept the habit, and today it's mostly a way to say hello.",
+   "clip_id": 31100,
+   "clip2_id": 77624,
+   "items": [
+    {
+     "emoji": "👋",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "HELLO!",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/1d80d4af1e35cbcf.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/84811c26f620ac9a.mp4"
+  },
+  {
+   "say": "Puppies also lick older dogs, to say: relax, I'm no threat.",
+   "clip_id": 178030,
+   "clip2_id": 213195,
+   "items": [
+    {
+     "emoji": "🕊️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO THREAT",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "inset_id": 149350,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/557197d2bdadff92.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/43eb00978705bbb3.mp4",
+   "inset_path": "/root/.cache/shorts_clips/0252cd5f0badbb8c.mp4"
+  },
+  {
+   "say": "But isn't it just your salty skin? One test salted a knee for 20 dogs.",
+   "clip_id": 229565,
+   "clip2_id": 132355,
+   "items": [
+    {
+     "emoji": "🧂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 20,
+    "prefix": "",
+    "suffix": " DOGS",
+    "label": "salty knee test",
+    "y": 0.52,
+    "delay": 2.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/dd7f69e3bcd88bc7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0af119a5cea3e194.mp4"
+  },
+  {
+   "say": "They licked the salty knee no longer than the plain one.",
+   "clip_id": 111268,
+   "clip2_id": 154222,
+   "items": [
+    {
+     "emoji": "🤷",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO DIFFERENCE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/adfbc9bd5a7016de.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8f354b5f7afb4952.mp4"
+  },
+  {
+   "say": "Experts think our happy squeals reward it too. So that face lick still says hello, and maybe, feed me.",
+   "clip_id": 332799,
+   "clip2_id": 132660,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FEED ME",
+   "punch_y": 0.66,
+   "punch_delay": 4.2,
+   "clip_path": "/root/.cache/shorts_clips/419002f051183114.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/eb4fe8df4da96be6.mp4"
+  }
+ ],
+ "credits": [
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-329142/",
+  "u_1zokwtmo43 (Pixabay): https://pixabay.com/videos/id-302971/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65299/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65300/",
+  "NathalieBurblis (Pixabay): https://pixabay.com/videos/id-294351/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-223595/",
+  "Zethian (Pixabay): https://pixabay.com/videos/id-309216/",
+  "seanlee95 (Pixabay): https://pixabay.com/videos/id-31100/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77624/",
+  "Peavesh_Lb (Pixabay): https://pixabay.com/videos/id-178030/",
+  "Melody-Motion-Market (Pixabay): https://pixabay.com/videos/id-213195/",
+  "BeeyaM (Pixabay): https://pixabay.com/videos/id-149350/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-229565/",
+  "Marsel_beijing (Pixabay): https://pixabay.com/videos/id-132355/",
+  "RuslanSikunov (Pixabay): https://pixabay.com/videos/id-111268/",
+  "u_0mmyo8wwcs (Pixabay): https://pixabay.com/videos/id-154222/",
+  "u_ole5hac88z (Pixabay): https://pixabay.com/videos/id-332799/",
+  "Eduardo_Mo (Pixabay): https://pixabay.com/videos/id-132660/"
+ ]
+}
