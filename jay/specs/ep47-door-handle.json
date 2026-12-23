@@ -1,0 +1,99 @@
+{
+ "id": "jay-ep47-door-handle",
+ "title": "When The Door Handle Grabs Your Hoodie",
+ "hook": "POV: the door handle grabbed your hoodie",
+ "engine": "gemini",
+ "music_seed": 47,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "The door handle grabs your hoodie. You fly backwards.",
+   "img": "jay/lib/jay_door_handle_yank_hoodie.png",
+   "key": "backwards",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The whole café saw it.",
+   "img": "jay/lib/cafe_customers_stare.png",
+   "key": "café",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "Bro just got dumped by a door.",
+   "img": "jay/lib/theo_cafe_queue_laugh.png",
+   "key": "dumped",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You do a casual stretch. Like you meant it.",
+   "img": "jay/lib/jay_cafe_door_fake_stretch.png",
+   "key": "stretch",
+   "move": "pull"
+  },
+  {
+   "say": "You walk again. It grabs the other pocket.",
+   "img": "jay/lib/jay_door_handle_pocket_snag.png",
+   "key": "other",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "Now you're wrestling a door in public. And losing, dumbass.",
+   "img": "jay/lib/jay_wrestle_cafe_door.png",
+   "key": "losing",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Should I call the door's lawyer, you damn clown?",
+   "img": "jay/lib/theo_cafe_sip_smug.png",
+   "key": "lawyer",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You rip free. Your sleeve doesn't.",
+   "img": "jay/lib/jay_ripped_sleeve_shock.png",
+   "key": "sleeve",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "The door keeps it. Like a hunting trophy.",
+   "img": "jay/lib/jay_sleeve_on_door_handle.png",
+   "key": "trophy",
+   "move": "push"
+  },
+  {
+   "say": "Next day. Black jacket. No pockets. No strings. Hell yeah.",
+   "img": "jay/lib/jay_black_jacket_confident.png",
+   "key": "jacket",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "The door handle grabs your backpack. You fly backwards.",
+   "img": "jay/lib/jay_backpack_door_yank.png",
+   "key": "backpack",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
