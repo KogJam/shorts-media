@@ -1,0 +1,84 @@
+{
+ "id": "jay-ep48-glass-door",
+ "title": "When You Walk Into A Glass Door",
+ "hook": "POV: you walked into a glass door",
+ "engine": "gemini",
+ "music_seed": 48,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You walk face-first into a glass door. Full speed.",
+   "img": "jay/lib/jay_glass_door_face_smash.png",
+   "key": "glass",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro tried to walk into another dimension.",
+   "img": "jay/lib/theo_cafe_queue_laugh.png",
+   "key": "dimension",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You rub the glass. Just checking if it's clean.",
+   "img": "jay/lib/jay_glass_door_sleeve_rub.png",
+   "key": "clean",
+   "move": "pull"
+  },
+  {
+   "say": "Your face print is on it now. In HD.",
+   "img": "jay/lib/glass_door_face_print.png",
+   "key": "HD",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "An employee walks over with glass cleaner. Very. Slowly.",
+   "img": "jay/lib/barista_spray_bottle_walk.png",
+   "key": "slowly",
+   "move": "push"
+  },
+  {
+   "say": "Frame it, dumbass. That's your best photo ever.",
+   "img": "jay/lib/theo_cafe_sip_smug.png",
+   "key": "frame",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "The real door? Two meters left. Wide open, damn it.",
+   "img": "jay/lib/jay_glass_front_open_door.png",
+   "key": "open",
+   "move": "pan_l",
+   "sfx": "impact"
+  },
+  {
+   "say": "On the way out, somebody closes the open door.",
+   "img": "jay/lib/jay_cafe_exit_door_closing.png",
+   "key": "closed",
+   "move": "push"
+  },
+  {
+   "say": "You walk face-first into a glass door. Full speed.",
+   "img": "jay/lib/jay_glass_door_face_smash.png",
+   "key": "glass",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
