@@ -1,0 +1,184 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-rabbits-eat-their-poop",
+ "hook": "Why do rabbits eat poop?",
+ "title": "Why Rabbits Eat Their Own Poop (It's a Second Meal) #shorts",
+ "description": "Rabbits make two kinds of droppings: hard dry pellets and soft cecotropes. Bacteria in the cecum turn tough grass into cecotropes full of protein and B vitamins, and the rabbit eats them to digest its food a second time – a bit like a cow chewing cud.\n\nFollow for what's trending, explained!\n\n#rabbits #bunny #pets #animalfacts #shorts",
+ "tags": [
+  "rabbits",
+  "why do rabbits eat their poop",
+  "cecotropes",
+  "bunny facts",
+  "rabbit care",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do rabbits eat their own poop? It's a second meal.",
+   "clip_id": 81204,
+   "clip2_id": 142888,
+   "items": [
+    {
+     "emoji": "🐰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "2ND MEAL",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/6c6125f5aeb8ab8a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d45187ab65ed2f7f.mp4"
+  },
+  {
+   "say": "Rabbits make two kinds of droppings. Hard, dry pellets, and soft ones.",
+   "clip_id": 120231,
+   "clip2_id": 141719,
+   "items": [
+    {
+     "emoji": "💩",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "2 KINDS",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1215c6d735107e8f.mp4"
+  },
+  {
+   "say": "They only eat the soft ones, called cecotropes, as they come out.",
+   "clip_id": 175382,
+   "clip2_id": 4542,
+   "items": [
+    {
+     "emoji": "😳",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "CECOTROPES",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/cbaa3c28fd32f551.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a7ce776c42215bf0.mp4"
+  },
+  {
+   "say": "Grass is tough, so bacteria in a pouch called the cecum ferment it first.",
+   "clip_id": 150423,
+   "clip2_id": 74844,
+   "items": [
+    {
+     "emoji": "🦠",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 72194,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/2a29580b0d0028df.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6976fcca2709b99a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/85427013672dd79a.mp4"
+  },
+  {
+   "say": "That makes the soft droppings full of protein and B vitamins.",
+   "clip_id": 204409,
+   "clip2_id": 200154,
+   "items": [
+    {
+     "emoji": "💪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "B VITAMINS",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/0225fd599a4ceb47.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7298d455b10d7236.mp4"
+  },
+  {
+   "say": "Eating them sends the food through the gut a second time, like a cow chewing cud.",
+   "clip_id": 64189,
+   "clip2_id": 131551,
+   "items": [
+    {
+     "emoji": "🐄",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": "X",
+    "label": "digested twice",
+    "y": 0.52,
+    "delay": 1.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/59cbff9c3512fa2e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/17e2858f79a19a13.mp4"
+  },
+  {
+   "say": "It often happens late at night or early in the morning.",
+   "clip_id": 205681,
+   "clip2_id": 263845,
+   "items": [
+    {
+     "emoji": "🌙",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2d4b5a944777c0c6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f7331479eeb32e7e.mp4"
+  },
+  {
+   "say": "Stop a rabbit doing it, and it can get sick. That poop really is a second meal.",
+   "clip_id": 172613,
+   "clip2_id": 210384,
+   "items": [
+    {
+     "emoji": "🥕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "2ND MEAL",
+   "punch_y": 0.66,
+   "punch_delay": 4.0,
+   "clip_path": "/root/.cache/shorts_clips/674a0ab27641104f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dd2df252dd9d86fa.mp4"
+  }
+ ],
+ "credits": []
+}

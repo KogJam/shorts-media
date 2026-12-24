@@ -1,0 +1,223 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-sea-turtles-cry",
+ "hook": "Why do sea turtles cry?",
+ "title": "Why Sea Turtles Cry (Their Tears Are Saltier Than the Sea) #shorts",
+ "description": "Sea turtles drink seawater, but their kidneys can't get rid of that much salt. So a salt gland at the corner of each eye pushes it out as thick 'tears' – for a leatherback almost twice as salty as the ocean, around 8 liters an hour.\n\nFollow for what's trending, explained!\n\n#seaturtle #turtles #oceanlife #animalfacts #shorts",
+ "tags": [
+  "sea turtles",
+  "why do sea turtles cry",
+  "turtle tears",
+  "salt gland",
+  "leatherback",
+  "ocean animals",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do sea turtles cry? They're not sad.",
+   "clip_id": 223713,
+   "clip2_id": 185711,
+   "items": [
+    {
+     "emoji": "🐢",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NOT SAD",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/93963cb2f54cfbca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b8c8a16c210bb5a2.mp4"
+  },
+  {
+   "say": "Those tears are salt. Sea turtles drink sea water to stay hydrated.",
+   "clip_id": 273312,
+   "clip2_id": 244755,
+   "items": [
+    {
+     "emoji": "🧂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SALT",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/af8909746558268b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e5c88f6b67db91b6.mp4"
+  },
+  {
+   "say": "But their kidneys can't get rid of that much salt.",
+   "clip_id": 217249,
+   "clip2_id": 20906,
+   "items": [
+    {
+     "emoji": "🫘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO MUCH",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/07643a2c14d3aa0a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8a3df5cd6c0741e4.mp4"
+  },
+  {
+   "say": "So a gland in the corner of each eye pumps the extra salt out.",
+   "clip_id": 244754,
+   "clip2_id": 120390,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 120388,
+   "inset_delay": 1.0,
+   "punch": "SALT PUMP",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/69b401a290219c27.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c944eee08934f6b0.mp4",
+   "inset_path": "/root/.cache/shorts_clips/1176398eb886da69.mp4"
+  },
+  {
+   "say": "A leatherback's tears are almost twice as salty as the ocean.",
+   "clip_id": 797,
+   "clip2_id": 39393,
+   "items": [
+    {
+     "emoji": "🌊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": "X",
+    "label": "saltier than the sea",
+    "y": 0.52,
+    "delay": 1.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/bdee88bffdf49970.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3bd40205fd43bf85.mp4"
+  },
+  {
+   "say": "It eats jellyfish. They're 96 percent water, and the rest is mostly salt.",
+   "clip_id": 140295,
+   "clip2_id": 264272,
+   "items": [
+    {
+     "emoji": "🪼",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 96,
+    "prefix": "",
+    "suffix": "%",
+    "label": "water",
+    "y": 0.52,
+    "delay": 1.4
+   },
+   "clip_path": "/root/.cache/shorts_clips/45adf947a487f59b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/639759a117932813.mp4"
+  },
+  {
+   "say": "Every bite brings in three times more salt than food.",
+   "clip_id": 10480,
+   "clip2_id": 213616,
+   "items": [
+    {
+     "emoji": "😬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "3X SALT",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 26818,
+   "inset_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/0c1197d30fdfecc5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c53a342a0aaf958.mp4",
+   "inset_path": "/root/.cache/shorts_clips/05072079c067ae98.mp4"
+  },
+  {
+   "say": "So it cries about 8 liters of tears an hour. And that's why sea turtles cry.",
+   "clip_id": 35427,
+   "clip2_id": 283533,
+   "items": [
+    {
+     "emoji": "💧",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 8,
+    "prefix": "",
+    "suffix": " L",
+    "label": "of tears per hour",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/f92fab38c169895d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/758b6accf643cfde.mp4"
+  }
+ ],
+ "credits": [
+  "darsi_uwphoto (Pixabay): https://pixabay.com/videos/id-223713/",
+  "Shivkumar91 (Pixabay): https://pixabay.com/videos/id-185711/",
+  "MustaKor (Pixabay): https://pixabay.com/videos/id-273312/",
+  "PaulsAdventures (Pixabay): https://pixabay.com/videos/id-244755/",
+  "RobertSzilagyi (Pixabay): https://pixabay.com/videos/id-217249/",
+  "BennySnuba (Pixabay): https://pixabay.com/videos/id-20906/",
+  "PaulsAdventures (Pixabay): https://pixabay.com/videos/id-244754/",
+  "scitech (Pixabay): https://pixabay.com/videos/id-120390/",
+  "scitech (Pixabay): https://pixabay.com/videos/id-120388/",
+  "Vimeo-Free-Videos (Pixabay): https://pixabay.com/videos/id-797/",
+  "ChristianBodhi (Pixabay): https://pixabay.com/videos/id-39393/",
+  "JimmyS1234 (Pixabay): https://pixabay.com/videos/id-140295/",
+  "_marioosh (Pixabay): https://pixabay.com/videos/id-264272/",
+  "lucdecleir (Pixabay): https://pixabay.com/videos/id-10480/",
+  "ChristianBodhi (Pixabay): https://pixabay.com/videos/id-213616/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-26818/",
+  "JancickaL (Pixabay): https://pixabay.com/videos/id-35427/",
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-283533/"
+ ]
+}

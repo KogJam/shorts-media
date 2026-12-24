@@ -1,0 +1,200 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-tigers-are-orange",
+ "hook": "Why are tigers orange?",
+ "title": "Why Tigers Are Orange (Their Prey Sees Them Green) #shorts",
+ "description": "Deer and wild boar only see two main colors, so a bright orange tiger looks green to them and melts into the forest. A 2019 University of Bristol study showed why: green fur is almost impossible for mammals, and even the 'green' sloth gets its color from algae.\n\nFollow for what's trending, explained!\n\n#tigers #animalfacts #wildlife #nature #shorts",
+ "tags": [
+  "tigers",
+  "why are tigers orange",
+  "tiger camouflage",
+  "deer vision",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are tigers orange? To a deer, they're not.",
+   "clip_id": 213971,
+   "clip2_id": 174896,
+   "items": [
+    {
+     "emoji": "🐯",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NOT ORANGE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/ddd7f3f421fa4012.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/edd668f2a4597abd.mp4"
+  },
+  {
+   "say": "Deer only see two main colors, so orange looks green to them.",
+   "clip_id": 312758,
+   "clip2_id": 102917,
+   "items": [
+    {
+     "emoji": "🦌",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "GREEN",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 54095,
+   "inset_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/c982ca3662160a4b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8569625d045d5435.mp4",
+   "inset_path": "/root/.cache/shorts_clips/7be1e51b8fc68eaa.mp4"
+  },
+  {
+   "say": "Scientists at Bristol tested it in 2019, with a computer model of deer eyes.",
+   "clip_id": 165821,
+   "clip2_id": 91193,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "2019 STUDY",
+   "punch_y": 0.62,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/90f02103b81900c4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/00c201e041e29aca.mp4"
+  },
+  {
+   "say": "To a deer, the tiger blends right into the green forest.",
+   "clip_id": 105545,
+   "clip2_id": 70854,
+   "items": [
+    {
+     "emoji": "🌿",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "HIDDEN",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/2f08752af9ca491f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/021d4d23d2180f74.mp4"
+  },
+  {
+   "say": "Wild boar are on the menu too, and they see colors the same way.",
+   "clip_id": 139512,
+   "clip2_id": 124427,
+   "items": [
+    {
+     "emoji": "🐗",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e2e995ec5337da87.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b7c40c4983b6efb3.mp4"
+  },
+  {
+   "say": "So why not just grow green fur? Almost no mammal can.",
+   "clip_id": 145320,
+   "clip2_id": 173295,
+   "items": [
+    {
+     "emoji": "🤔",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO GREEN",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/69eae5e65523f991.mp4"
+  },
+  {
+   "say": "Even the green sloth cheats. Its color is algae, living in its fur.",
+   "clip_id": 245673,
+   "clip2_id": 385912,
+   "items": [
+    {
+     "emoji": "🦥",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ALGAE",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/1958ed29b74d93ea.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4dd66cd66ef6d41e.mp4"
+  },
+  {
+   "say": "Orange is easy to make, and it works. To its prey, the orange tiger is green.",
+   "clip_id": 213130,
+   "clip2_id": 81454,
+   "items": [
+    {
+     "emoji": "🐯",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "GREEN",
+   "punch_y": 0.66,
+   "punch_delay": 3.6,
+   "clip_path": "/root/.cache/shorts_clips/72827c147a0ee6ae.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5404758a08e1baff.mp4"
+  }
+ ],
+ "credits": [
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-213971/",
+  "u_qwg71ph9rb (Pixabay): https://pixabay.com/videos/id-174896/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-312758/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-102917/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-54095/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-165821/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-91193/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-105545/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-70854/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-139512/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-124427/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-145320/",
+  "Mehul_photography_15 (Pixabay): https://pixabay.com/videos/id-173295/",
+  "hbieser (Pixabay): https://pixabay.com/videos/id-245673/",
+  "BrunoBaly (Pixabay): https://pixabay.com/videos/id-385912/",
+  "Jaisungwani_1 (Pixabay): https://pixabay.com/videos/id-213130/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-81454/"
+ ]
+}
