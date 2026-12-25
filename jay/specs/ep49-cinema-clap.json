@@ -1,0 +1,91 @@
+{
+ "id": "jay-ep49-cinema-clap",
+ "title": "When You Clap In The Cinema And Nobody Else Does",
+ "hook": "POV: you clapped and nobody else did",
+ "engine": "gemini",
+ "music_seed": 49,
+ "voices": {
+  "narrator": {
+   "voice": "Zubenelgenubi",
+   "tempo": 1.1,
+   "style": "clear, clean, crisp studio voice with precise articulation, smooth, not breathy, not raspy; dry deadpan narrator, slightly unimpressed, natural pace"
+  },
+  "theo": {
+   "voice": "Zubenelgenubi",
+   "pitch": 3,
+   "tempo": 1.05,
+   "style": "clear, clean voice, not breathy, not raspy; cheeky young guy roasting his friend, fast pace, no pauses, no laughing"
+  }
+ },
+ "lines": [
+  {
+   "say": "You clapped when the movie ended. Alone.",
+   "img": "jay/lib/jay_cinema_clap_alone.png",
+   "key": "Alone",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Two hundred heads turn around. Slowly. Like owls.",
+   "img": "jay/lib/cinema_audience_turn_stare.png",
+   "key": "owls",
+   "move": "push"
+  },
+  {
+   "say": "Bro thinks the actors can hear him.",
+   "img": "jay/lib/theo_cinema_laugh_point.png",
+   "key": "actors",
+   "move": "push",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "You stand up. Slow clap. Nobody joins. Not even Theo.",
+   "img": "jay/lib/jay_slow_clap_standing.png",
+   "key": "traitor",
+   "move": "pull",
+   "sfx": "pop"
+  },
+  {
+   "say": "A guy in the front row whispers: clown. Fair.",
+   "img": "jay/lib/front_row_guy_turn.png",
+   "key": "clown",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you pretend you were killing a mosquito. In December.",
+   "img": "jay/lib/jay_cinema_mosquito.png",
+   "key": "mosquito",
+   "move": "shake"
+  },
+  {
+   "say": "You fought that mosquito for fifteen seconds, dumbass.",
+   "img": "jay/lib/theo_cinema_laugh_point.png",
+   "key": "dumbass",
+   "move": "pan_r",
+   "sfx": "pop",
+   "who": "theo"
+  },
+  {
+   "say": "Then the screen lights up. The movie wasn't even over.",
+   "img": "jay/lib/jay_cinema_screen_light.png",
+   "key": "over",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Front-row guy claps. Everyone joins. Holy shit.",
+   "img": "jay/lib/cinema_standing_ovation.png",
+   "key": "ovation",
+   "move": "pull",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then they all stop. You're still clapping. Alone.",
+   "img": "jay/lib/jay_cinema_clap_alone.png",
+   "key": "Alone",
+   "move": "push"
+  }
+ ]
+}
