@@ -1,0 +1,209 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "OneGod_TheFather (Pixabay): https://pixabay.com/videos/id-134454/",
+  "scitech (Pixabay): https://pixabay.com/videos/id-120388/",
+  "md579 (Pixabay): https://pixabay.com/videos/id-81165/",
+  "OneGod_TheFather (Pixabay): https://pixabay.com/videos/id-186188/",
+  "PaulsAdventures (Pixabay): https://pixabay.com/videos/id-244754/",
+  "PaulsAdventures (Pixabay): https://pixabay.com/videos/id-244755/",
+  "JulioFeliz (Pixabay): https://pixabay.com/videos/id-90154/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-85661/",
+  "MustaKor (Pixabay): https://pixabay.com/videos/id-273312/",
+  "Trek_Jason (Pixabay): https://pixabay.com/videos/id-226641/",
+  "ashrafnaim (Pixabay): https://pixabay.com/videos/id-211254/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-67512/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-138216/",
+  "ditafaisal_ (Pixabay): https://pixabay.com/videos/id-131645/",
+  "JancickaL (Pixabay): https://pixabay.com/videos/id-35427/",
+  "Vimeo-Free-Videos (Pixabay): https://pixabay.com/videos/id-797/",
+  "MustaKor (Pixabay): https://pixabay.com/videos/id-273304/",
+  "OneGod_TheFather (Pixabay): https://pixabay.com/videos/id-134454/"
+ ],
+ "id": "trend-why-turtles-cant-leave-their-shells",
+ "hook": "Can turtles leave their shells?",
+ "title": "Why Turtles Can't Leave Their Shells (It's Their Skeleton) #shorts",
+ "description": "A turtle's shell isn't armor it wears – it's part of its skeleton: wide, flat ribs fused to the backbone, about 60 bones in all, with the shoulder blades inside the rib cage. The bone has nerves and blood vessels, grows with the turtle, and is covered in keratin scutes like fingernails.\n\nFollow for what's trending, explained!\n\n#turtles #tortoise #animalfacts #reptiles #shorts",
+ "tags": [
+  "turtles",
+  "turtle shell",
+  "can turtles leave their shell",
+  "tortoise",
+  "reptiles",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why can't turtles crawl out of their shells?",
+   "clip_id": 134454,
+   "clip2_id": 120388,
+   "items": [
+    {
+     "emoji": "🐢",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ae1865640b8ad041.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1176398eb886da69.mp4"
+  },
+  {
+   "say": "Because the shell isn't armor they wear. It's their skeleton.",
+   "clip_id": 81165,
+   "clip2_id": 186188,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SKELETON",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/7ea68f9980034f12.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0055f37905ef0dce.mp4"
+  },
+  {
+   "say": "It's built from about 60 bones, fused together.",
+   "clip_id": 244754,
+   "clip2_id": 244755,
+   "items": [
+    {
+     "emoji": "🧩",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 60,
+    "prefix": "",
+    "suffix": "",
+    "label": "bones in the shell",
+    "y": 0.52,
+    "delay": 0.8
+   },
+   "clip_path": "/root/.cache/shorts_clips/69b401a290219c27.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e5c88f6b67db91b6.mp4"
+  },
+  {
+   "say": "Its ribs grow wide and flat, and fuse right onto the backbone.",
+   "clip_id": 90154,
+   "clip2_id": 85661,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "RIBS",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "inset_id": 273312,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/86aae87f0ef2d5ba.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/989883362b331e12.mp4",
+   "inset_path": "/root/.cache/shorts_clips/af8909746558268b.mp4"
+  },
+  {
+   "say": "Even its shoulder blades sit inside its rib cage.",
+   "clip_id": 226641,
+   "clip2_id": 211254,
+   "items": [
+    {
+     "emoji": "🤯",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "INSIDE",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/92da81940ff6cdb6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/369f6785c75bfbdd.mp4"
+  },
+  {
+   "say": "The shell has nerves and blood vessels. It grows with the turtle and can feel a touch.",
+   "clip_id": 67512,
+   "clip2_id": 138216,
+   "items": [
+    {
+     "emoji": "👆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FEELS TOUCH",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "inset_id": 131645,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/453ac87d37a495ca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a00eff8964c34de.mp4",
+   "inset_path": "/root/.cache/shorts_clips/30d8b99d97afcd09.mp4"
+  },
+  {
+   "say": "Those plates on top are scutes, made of keratin, like your fingernails.",
+   "clip_id": 35427,
+   "clip2_id": 797,
+   "items": [
+    {
+     "emoji": "💅",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "KERATIN",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/f92fab38c169895d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bdee88bffdf49970.mp4"
+  },
+  {
+   "say": "Pulling one out would mean pulling out its spine. That's why turtles can't crawl out of their shells.",
+   "clip_id": 273304,
+   "clip2_id": 134454,
+   "items": [
+    {
+     "emoji": "🐢",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO WAY OUT",
+   "punch_y": 0.66,
+   "punch_delay": 3.6,
+   "clip_path": "/root/.cache/shorts_clips/d806e202b8c3a473.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ae1865640b8ad041.mp4"
+  }
+ ]
+}

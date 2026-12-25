@@ -1,0 +1,202 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-163305/",
+  "FestiMania (Pixabay): https://pixabay.com/videos/id-143409/",
+  "myshoun (Pixabay): https://pixabay.com/videos/id-72525/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-172621/",
+  "DavidClode (Pixabay): https://pixabay.com/videos/id-220923/",
+  "DavidClode (Pixabay): https://pixabay.com/videos/id-220923/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65302/",
+  "43413641 (Pixabay): https://pixabay.com/videos/id-212433/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-111135/",
+  "FestiMania (Pixabay): https://pixabay.com/videos/id-173139/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-166586/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-322655/",
+  "16604359 (Pixabay): https://pixabay.com/videos/id-61585/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-220476/",
+  "iha31 (Pixabay): https://pixabay.com/videos/id-30706/",
+  "FestiMania (Pixabay): https://pixabay.com/videos/id-143409/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-163305/"
+ ],
+ "id": "trend-why-egg-eating-snakes-spit-out-shell",
+ "hook": "Why spit out the shell?",
+ "title": "Why This Snake Swallows Eggs Whole, Then Spits Out the Shell #shorts",
+ "description": "African egg-eating snakes are nearly toothless, yet they swallow bird eggs far wider than their heads. Bony points on their backbone crack the egg inside the throat, the contents slide down, and the crushed shell comes back out (Univ. of Cincinnati / Journal of Zoology 2023).\n\nFollow for what's trending, explained!\n\n#snakes #reptiles #animalfacts #nature #shorts",
+ "tags": [
+  "egg eating snake",
+  "snakes",
+  "dasypeltis",
+  "snake facts",
+  "reptiles",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do egg-eating snakes spit out the shell?",
+   "clip_id": 163305,
+   "clip2_id": 143409,
+   "items": [
+    {
+     "emoji": "🥚",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/663f0c1caf407d96.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4"
+  },
+  {
+   "say": "First, they swallow a whole bird egg, much wider than their own head.",
+   "clip_id": 72525,
+   "clip2_id": 172621,
+   "items": [
+    {
+     "emoji": "😮",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "WHOLE",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 220923,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/6715ee6fc2044ae6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b0a7808101d53745.mp4",
+   "inset_path": "/root/.cache/shorts_clips/db671585b63018b9.mp4"
+  },
+  {
+   "say": "They're almost toothless, with stretchy skin between the lower jaws.",
+   "clip_id": 220923,
+   "clip2_id": 65302,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOOTHLESS",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/db671585b63018b9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/21872cdbf27f9e56.mp4"
+  },
+  {
+   "say": "Their mouth opens more than twice as wide as a python's of the same weight.",
+   "clip_id": 212433,
+   "clip2_id": 111135,
+   "items": [
+    {
+     "emoji": "🐍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": "X",
+    "label": "a python's gape",
+    "y": 0.52,
+    "delay": 1.2
+   },
+   "clip_path": "/root/.cache/shorts_clips/20ae71df38577475.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f875fd81c44b7374.mp4"
+  },
+  {
+   "say": "Then comes the trick: bony points on the backbone poke into the throat.",
+   "clip_id": 173139,
+   "clip2_id": 166586,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SPIKES",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/470f9b035f68b157.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1cd0e3fc1e58af78.mp4"
+  },
+  {
+   "say": "The snake squeezes, and the egg cracks open inside its body.",
+   "clip_id": 322655,
+   "clip2_id": 61585,
+   "items": [
+    {
+     "emoji": "💥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "CRACK",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/612aad6f369c9cb0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9ea7aad06b1a886f.mp4"
+  },
+  {
+   "say": "The yolk and egg white slide down to the stomach.",
+   "clip_id": 220476,
+   "clip2_id": 30706,
+   "items": [
+    {
+     "emoji": "😋",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5b6b3d4c710d06f5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3e776138bc16c954.mp4"
+  },
+  {
+   "say": "The shell is useless, so the snake spits it back out. That's why egg-eating snakes spit out the shell.",
+   "clip_id": 143409,
+   "clip2_id": 163305,
+   "items": [
+    {
+     "emoji": "🐍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SPIT IT OUT",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/663f0c1caf407d96.mp4"
+  }
+ ]
+}

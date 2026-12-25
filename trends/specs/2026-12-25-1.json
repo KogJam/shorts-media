@@ -1,0 +1,179 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-cats-chatter-at-birds",
+ "hook": "Why do cats chatter?",
+ "title": "Why Cats Chatter at Birds (One Wild Cat Copies Its Prey) #shorts",
+ "description": "Nobody has fully proven why cats chatter at birds. The main ideas: frustration at prey they can't reach, rehearsing the neck bite – or mimicry: in 2005 a wild margay in Brazil's Amazon was recorded imitating baby pied tamarin calls to lure the monkeys (WCS, Neotropical Primates 2010).\n\nFollow for what's trending, explained!\n\n#cats #catbehavior #animalfacts #catfacts #shorts",
+ "tags": [
+  "cats",
+  "why do cats chatter",
+  "cat chattering",
+  "cat behavior",
+  "margay",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do cats chatter at birds?",
+   "clip_id": 64547,
+   "clip2_id": 94092,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/e5292af9f0a67ca0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4d6dfebd7e4b6026.mp4"
+  },
+  {
+   "say": "Here's the surprise: no lab study has ever pinned it down.",
+   "clip_id": 94093,
+   "clip2_id": 141630,
+   "items": [
+    {
+     "emoji": "🤷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "UNSOLVED",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/356195f72b5db511.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a448ca33c8c0599f.mp4"
+  },
+  {
+   "say": "Idea one: frustration. The bird is right there, but behind glass.",
+   "clip_id": 168347,
+   "clip2_id": 107816,
+   "items": [
+    {
+     "emoji": "😤",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FRUSTRATION",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 63771,
+   "inset_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/214226e0c08e8009.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/acee138ce2017558.mp4",
+   "inset_path": "/root/.cache/shorts_clips/2ed3e8dc0eeabe3b.mp4"
+  },
+  {
+   "say": "Idea two: practice. The jaw copies the bite to the back of a bird's neck.",
+   "clip_id": 94581,
+   "clip2_id": 21160,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "PRACTICE",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/0624bd4938c5ae46.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/af9af0e76afa1729.mp4"
+  },
+  {
+   "say": "Idea three is the wildest: they might be imitating their prey.",
+   "clip_id": 230060,
+   "clip2_id": 224737,
+   "items": [
+    {
+     "emoji": "🎭",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "COPYCAT",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/1764fdd58a6da0d0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7b7fa4600a35a6e2.mp4"
+  },
+  {
+   "say": "In 2005, in the Amazon, a wild margay cat copied the calls of baby tamarin monkeys.",
+   "clip_id": 148042,
+   "clip2_id": 41140,
+   "items": [
+    {
+     "emoji": "🐆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/d41d978d79e67927.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/186a368dc431f54e.mp4",
+   "punch": "AMAZON, 2005",
+   "punch_y": 0.55,
+   "punch_delay": 0.5
+  },
+  {
+   "say": "A curious monkey climbed down to check. Lucky for it, the trick failed.",
+   "clip_id": 21044,
+   "clip2_id": 154709,
+   "items": [
+    {
+     "emoji": "🐒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/fe0c8a1468d30005.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6400d0277315880d.mp4"
+  },
+  {
+   "say": "So when your cat chatters at birds, it might be trying to speak bird.",
+   "clip_id": 202831,
+   "clip2_id": 94319,
+   "items": [
+    {
+     "emoji": "😹",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SPEAK BIRD",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9fdc74a4c7891438.mp4"
+  }
+ ]
+}
