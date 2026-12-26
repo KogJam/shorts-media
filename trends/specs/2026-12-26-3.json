@@ -1,0 +1,177 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-cats-bite-when-petted",
+ "hook": "Why your cat bites you",
+ "title": "Why Cats Suddenly Bite While You Pet Them (It Has a Name) #shorts",
+ "description": "Cats that bite mid-cuddle show 'petting-induced aggression': the petting got too intense or went on too long. Warning signs: a twitching tail, ears pulling back, big pupils, rippling skin, purring that stops. Most cats prefer short pets on the head and face (Psychology Today, VCA).\n\nFollow for what's trending, explained!\n\n#cats #catbehavior #catfacts #animalfacts #shorts",
+ "tags": [
+  "cats",
+  "why does my cat bite me",
+  "cat biting",
+  "petting aggression",
+  "cat behavior",
+  "cat facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your cat bite the hand that pets it?",
+   "clip_id": 12755,
+   "clip2_id": 35727,
+   "items": [
+    {
+     "emoji": "😼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/c625216fd8a64b43.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/41caeca14777d9be.mp4"
+  },
+  {
+   "say": "It's so common, it has a name: petting-induced aggression.",
+   "clip_id": 65438,
+   "clip2_id": 217508,
+   "items": [
+    {
+     "emoji": "🏷️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IT HAS A NAME",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/48a256a6b2f20089.mp4"
+  },
+  {
+   "say": "Most of the time, the petting got too intense, or just went on too long.",
+   "clip_id": 213865,
+   "clip2_id": 210523,
+   "items": [
+    {
+     "emoji": "⏱️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO MUCH",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/736a8b40553debb2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/968fc85b8d543409.mp4"
+  },
+  {
+   "say": "But your cat warns you first. Watch the tail. A twitch means stop.",
+   "clip_id": 48578,
+   "clip2_id": 94319,
+   "items": [
+    {
+     "emoji": "⚠️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TAIL TWITCH",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/28fdcf0c49e3b92f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9fdc74a4c7891438.mp4"
+  },
+  {
+   "say": "Then the ears pull back, the pupils get big, and the skin on the back ripples.",
+   "clip_id": 167029,
+   "clip2_id": 94093,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 130139,
+   "inset_delay": 1.6,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/356195f72b5db511.mp4",
+   "inset_path": "/root/.cache/shorts_clips/a66d689a1fa8e098.mp4"
+  },
+  {
+   "say": "Even the purring can stop, just before the bite.",
+   "clip_id": 94323,
+   "clip2_id": 16230,
+   "items": [
+    {
+     "emoji": "🤫",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SILENCE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/873d603e5dac3db9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3a0f63f647e44c65.mp4"
+  },
+  {
+   "say": "Most cats like short pets on the head and face, not the belly or the tail.",
+   "clip_id": 125485,
+   "clip2_id": 210511,
+   "items": [
+    {
+     "emoji": "👍",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/da90c7dbe7f8d558.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/302b199864579645.mp4"
+  },
+  {
+   "say": "So keep it short, stop at the first warning, and your cat won't bite the hand that pets it.",
+   "clip_id": 180693,
+   "clip2_id": 215338,
+   "items": [
+    {
+     "emoji": "🥰",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "KEEP IT SHORT",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/c63334446ac116b6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4"
+  }
+ ]
+}

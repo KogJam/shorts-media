@@ -1,0 +1,195 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-213971/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-102632/",
+  "Meditation_hypnosis (Pixabay): https://pixabay.com/videos/id-109826/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-70854/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-105542/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-145320/",
+  "u_qwg71ph9rb (Pixabay): https://pixabay.com/videos/id-174896/",
+  "Jaisungwani_1 (Pixabay): https://pixabay.com/videos/id-213130/",
+  "seyhmuskino (Pixabay): https://pixabay.com/videos/id-289061/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-105545/",
+  "MishaCherep (Pixabay): https://pixabay.com/videos/id-146479/",
+  "Mehul_photography_15 (Pixabay): https://pixabay.com/videos/id-173295/",
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-213966/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-94393/",
+  "KIMDAEJEUNG (Pixabay): https://pixabay.com/videos/id-45391/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-129992/",
+  "Jaisungwani_1 (Pixabay): https://pixabay.com/videos/id-213130/"
+ ],
+ "id": "trend-shaved-tiger-still-striped",
+ "hook": "Shave a tiger. Still striped?",
+ "title": "A Shaved Tiger Is Still Striped (Its Skin Has Stripes Too) #shorts",
+ "description": "A tiger's stripes aren't only in its fur – the skin underneath carries the same pattern, as vets have seen on sedated, shaved tigers. Every tiger's stripes are unique, like fingerprints, so researchers identify wild tigers from camera photos (The Conversation / IFAW).\n\nFollow for what's trending, explained!\n\n#tiger #tigers #animalfacts #wildlife #shorts",
+ "tags": [
+  "tiger",
+  "tiger stripes",
+  "shaved tiger",
+  "tiger skin",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Shave a tiger, and it's still striped.",
+   "clip_id": 213971,
+   "clip2_id": 102632,
+   "items": [
+    {
+     "emoji": "🐯",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ddd7f3f421fa4012.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/85b74d9d6c1c9741.mp4"
+  },
+  {
+   "say": "The stripes aren't just in the fur. They're inked right into the skin.",
+   "clip_id": 109826,
+   "clip2_id": 70854,
+   "items": [
+    {
+     "emoji": "🖊️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IN THE SKIN",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/9db32a2e127276fc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/021d4d23d2180f74.mp4"
+  },
+  {
+   "say": "When vets shave a sleeping tiger, the same pattern shows up underneath.",
+   "clip_id": 105542,
+   "clip2_id": 145320,
+   "items": [
+    {
+     "emoji": "✂️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SAME PATTERN",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/187c10ecaed01412.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4"
+  },
+  {
+   "say": "And no two tigers have the same stripes. They're as unique as your fingerprints.",
+   "clip_id": 174896,
+   "clip2_id": 213130,
+   "items": [
+    {
+     "emoji": "🔍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 289061,
+   "inset_delay": 2.2,
+   "inset_y": 0.45,
+   "punch": "UNIQUE",
+   "punch_y": 0.7,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/edd668f2a4597abd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/72827c147a0ee6ae.mp4",
+   "inset_path": "/root/.cache/shorts_clips/28aee36f768184ef.mp4"
+  },
+  {
+   "say": "Even a tiger's left side doesn't match its right side.",
+   "clip_id": 105545,
+   "clip2_id": 146479,
+   "items": [
+    {
+     "emoji": "↔️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2f08752af9ca491f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4c002bbe6093e21c.mp4"
+  },
+  {
+   "say": "That's how scientists count wild tigers: hidden cameras snap their stripes.",
+   "clip_id": 173295,
+   "clip2_id": 213966,
+   "items": [
+    {
+     "emoji": "📷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/69eae5e65523f991.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3005aec1d7e5b0d2.mp4"
+  },
+  {
+   "say": "Why stripes at all? Deer can't see orange, so a tiger looks green, and the stripes break up its shape in tall grass.",
+   "clip_id": 94393,
+   "clip2_id": 45391,
+   "items": [
+    {
+     "emoji": "🦌",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "INVISIBLE",
+   "punch_y": 0.66,
+   "punch_delay": 4.2,
+   "clip_path": "/root/.cache/shorts_clips/5fb7b27e99803f23.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c6bf0aa891365ae4.mp4"
+  },
+  {
+   "say": "So even with no fur at all, a tiger would still wear its stripes.",
+   "clip_id": 129992,
+   "clip2_id": 213130,
+   "items": [
+    {
+     "emoji": "😺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STILL STRIPED",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/614ac4f50524c04f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/72827c147a0ee6ae.mp4"
+  }
+ ]
+}

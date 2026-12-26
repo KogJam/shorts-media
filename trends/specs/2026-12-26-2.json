@@ -1,0 +1,186 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-wolves-walk-single-file",
+ "hook": "Why wolves walk in a line",
+ "title": "Why Wolves Walk in a Line (That Viral Wolf Photo Is Wrong) #shorts",
+ "description": "In deep snow, wolves travel single file along one trail to save energy. The viral 'wolf pack' caption (sick wolves in front, alpha at the back) is false: the photo is from a 2011 documentary of 25 wolves hunting bison in Canada, and wolf biologist L. David Mech found the breeding pair leads – the male was in front 46 of 70 times (Lead Stories fact check).\n\nFollow for what's trending, explained!\n\n#wolf #wolves #animalfacts #wildlife #shorts",
+ "tags": [
+  "wolves",
+  "wolf pack",
+  "wolf pack photo",
+  "wolves single file",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do wolves walk in a single line?",
+   "clip_id": 103275,
+   "clip2_id": 108482,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/21204806dff919ae.mp4"
+  },
+  {
+   "say": "In deep snow, every step is exhausting, so the pack shares one trail.",
+   "clip_id": 66704,
+   "clip2_id": 336603,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ONE TRAIL",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/bc1507f24fadd993.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f35243e0fe0e8c2a.mp4"
+  },
+  {
+   "say": "A viral photo claims the old and sick wolves walk in front.",
+   "clip_id": 142472,
+   "clip2_id": 171545,
+   "items": [
+    {
+     "emoji": "📱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "VIRAL PHOTO",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "clip_path": "/root/.cache/shorts_clips/b74ec5a687ec32da.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4405b164db553432.mp4"
+  },
+  {
+   "say": "And the strongest leader walks at the back.",
+   "clip_id": 118668,
+   "clip2_id": 171191,
+   "items": [
+    {
+     "emoji": "👑",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/5056f66a68f3b421.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/84f4afbc4b5f763e.mp4"
+  },
+  {
+   "say": "It's false. The photo is from a 2011 film of 25 wolves hunting bison in Canada.",
+   "clip_id": 146782,
+   "clip2_id": 41469,
+   "items": [
+    {
+     "emoji": "🦬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 25,
+    "prefix": "",
+    "suffix": "",
+    "label": "WOLVES",
+    "y": 0.55,
+    "delay": 2.2
+   },
+   "punch": "FALSE",
+   "punch_y": 0.4,
+   "punch_delay": 0.2,
+   "clip_path": "/root/.cache/shorts_clips/df05ef3db3a92de3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2a939ae36e008ab2.mp4"
+  },
+  {
+   "say": "The wolf in front wasn't sick at all. It was the pack's lead female.",
+   "clip_id": 171547,
+   "clip2_id": 171549,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/d9417abc93bc19a5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e13a0b55a9ee090e.mp4"
+  },
+  {
+   "say": "One wolf scientist checked 70 times: mom or dad led every time. Dad, 46 of them.",
+   "clip_id": 65299,
+   "clip2_id": 57273,
+   "items": [
+    {
+     "emoji": "📊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 46,
+    "prefix": "",
+    "suffix": " / 70",
+    "label": "DAD IN FRONT",
+    "y": 0.55,
+    "delay": 2.6
+   },
+   "clip_path": "/root/.cache/shorts_clips/32f46aecb098e8d0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/371f0d7930046ae7.mp4"
+  },
+  {
+   "say": "So the leaders break the trail, and that's why wolves walk in a single line.",
+   "clip_id": 92848,
+   "clip2_id": 62374,
+   "items": [
+    {
+     "emoji": "👣",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LEADERS FIRST",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/0c210bb83de8af26.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8589d11c74fdf9c9.mp4"
+  }
+ ]
+}
