@@ -1,0 +1,22 @@
+{
+ "id": "jay-ep50-missed-bus",
+ "title": "When The Bus Driver Sees You Running And Leaves Anyway",
+ "hook": "POV: the bus driver saw you running",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 50,
+ "voices": {"narrator": 0, "theo": 3},
+ "lines": [
+  {"say": "The bus driver saw you running. And closed the door anyway.", "img": "jay/lib/bus_driver_radio.png", "key": "anyway", "move": "snap", "sfx": "impact"},
+  {"say": "You ran half a block for that bus. Like a penguin on fire.", "img": "jay/lib/jay_sprint_street.png", "key": "penguin", "move": "push", "sfx": "pop"},
+  {"say": "Now you're folded in half. Coffee on the floor. Lungs gone.", "img": "jay/lib/jay_street_exhausted.png", "key": "Lungs", "move": "shake"},
+  {"say": "Then you see Theo. Inside the bus. Filming.", "img": "jay/lib/theo_bus_film_laugh.png", "key": "Filming", "move": "push", "sfx": "impact"},
+  {"say": "Bro ran like his knees were rented, dumbass.", "img": "jay/lib/theo_bus_film_laugh.png", "key": "rented", "move": "pan_r", "sfx": "pop", "who": "theo", "speed": 1.12},
+  {"say": "So you keep jogging. Casually. Like that was the plan.", "img": "jay/lib/jay_fake_jog_coffee.png", "key": "plan", "move": "pull"},
+  {"say": "Next bus? Forty minutes. And now it's raining. Holy shit.", "img": "jay/lib/jay_rain_bus_stop.png", "key": "raining", "move": "push", "sfx": "impact"},
+  {"say": "You open the app to complain. Wait.", "img": "jay/lib/jay_rain_kneel_phone.png", "key": "Wait", "move": "push"},
+  {"say": "That wasn't even your bus. Yours left ten minutes ago.", "img": "jay/lib/jay_silent_scream.png", "key": "ten", "move": "snap", "sfx": "impact"},
+  {"say": "So tomorrow you leave early. You sprint. And the bus driver sees you running.", "img": "jay/lib/jay_sprint_street.png", "key": "running", "move": "push", "sfx": "pop"}
+ ]
+}
