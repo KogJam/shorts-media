@@ -1,0 +1,185 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-cheetahs-cant-retract-claws",
+ "hook": "The cat that can't hide claws",
+ "title": "Why Cheetahs Can't Pull In Their Claws (Built-In Running Spikes) #shorts",
+ "description": "Lions, tigers and house cats keep their claws sheathed so they stay sharp. A cheetah's claws are shorter, blunter and always out, more like a dog's: they grip the ground like a sprinter's spikes, helping it reach up to 71 mph (Live Science, BBC Science Focus).\n\nFollow for what's trending, explained!\n\n#cheetah #animalfacts #bigcats #wildlife #shorts",
+ "tags": [
+  "cheetah",
+  "cheetah claws",
+  "why can't cheetahs retract their claws",
+  "big cats",
+  "fastest animal",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why can't a cheetah pull its claws in?",
+   "clip_id": 119527,
+   "clip2_id": 53486,
+   "items": [
+    {
+     "emoji": "🐆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/733e395acb85e181.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a7cb555f20d9d52.mp4"
+  },
+  {
+   "say": "Lions, tigers, even your house cat keep their claws tucked away.",
+   "clip_id": 94580,
+   "clip2_id": 186646,
+   "items": [
+    {
+     "emoji": "😺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/462608bf5fdf1811.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bc7ea052f19a52ce.mp4"
+  },
+  {
+   "say": "Tucked claws stay razor sharp, ready to grab prey.",
+   "clip_id": 111138,
+   "clip2_id": 264361,
+   "items": [
+    {
+     "emoji": "🔪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "RAZOR SHARP",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "inset_id": 40675,
+   "inset_delay": 1.6,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/b71f749193b9e45c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/35ffd6bf8cfcf88a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/56fc9160ae7b60b6.mp4"
+  },
+  {
+   "say": "But a cheetah's claws are shorter, blunter, and always out, a lot like a dog's.",
+   "clip_id": 263735,
+   "clip2_id": 202278,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ALWAYS OUT",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/595c8f72c56fc689.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b06fd51607d3bb47.mp4"
+  },
+  {
+   "say": "The reason? It runs too fast to go without them.",
+   "clip_id": 336178,
+   "clip2_id": 319746,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO FAST",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/bd4807c9a20845ac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0bdfc8be76fb208a.mp4"
+  },
+  {
+   "say": "Those claws dig into the ground like the spikes on a sprinter's shoes.",
+   "clip_id": 129988,
+   "clip2_id": 81469,
+   "items": [
+    {
+     "emoji": "👟",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 3627,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/56f9244a7537e849.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/267740999317a6a5.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3b8597d564f2cf82.mp4"
+  },
+  {
+   "say": "That grip helps it hit up to 71 miles per hour.",
+   "clip_id": 307555,
+   "clip2_id": 287504,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 71,
+    "prefix": "",
+    "suffix": " MPH",
+    "label": "TOP SPEED",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/31a3da14a93d4fe3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fba03d85897ee097.mp4"
+  },
+  {
+   "say": "So the fastest cat on land can never pull its claws in, and that's its secret.",
+   "clip_id": 192688,
+   "clip2_id": 53486,
+   "items": [
+    {
+     "emoji": "🏆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SECRET",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/3f6fa1e419f75c76.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0a7cb555f20d9d52.mp4"
+  }
+ ]
+}

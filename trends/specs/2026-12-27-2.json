@@ -1,0 +1,180 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-rabbits-thump",
+ "hook": "That thump means something",
+ "title": "Why Rabbits Thump Their Feet (It's an Alarm) #shorts",
+ "description": "A rabbit's thump is a warning: it slams its powerful hind legs on the ground to alert other rabbits to danger. Loud noises, strange smells or sudden movements can set it off, bonded rabbits may copy it, and sometimes it just means annoyance (Scottish SPCA).\n\nFollow for what's trending, explained!\n\n#rabbits #bunny #rabbitfacts #animalfacts #shorts",
+ "tags": [
+  "rabbits",
+  "why do rabbits thump",
+  "rabbit thumping",
+  "bunny",
+  "rabbit behavior",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do rabbits suddenly thump their feet?",
+   "clip_id": 210384,
+   "clip2_id": 142888,
+   "items": [
+    {
+     "emoji": "🐇",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/dd2df252dd9d86fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d45187ab65ed2f7f.mp4"
+  },
+  {
+   "say": "It's an alarm. A thump warns other rabbits that danger is near.",
+   "clip_id": 150423,
+   "clip2_id": 120231,
+   "items": [
+    {
+     "emoji": "🚨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ALARM",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "clip_path": "/root/.cache/shorts_clips/2a29580b0d0028df.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/62968e2829a9c726.mp4"
+  },
+  {
+   "say": "They slam one or both powerful back legs into the ground.",
+   "clip_id": 212514,
+   "clip2_id": 81204,
+   "items": [
+    {
+     "emoji": "🦶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "THUMP!",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/51e0921a688c9c62.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6c6125f5aeb8ab8a.mp4"
+  },
+  {
+   "say": "And it's surprisingly loud for such a small animal.",
+   "clip_id": 141719,
+   "clip2_id": 200154,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LOUD",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/1215c6d735107e8f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7298d455b10d7236.mp4"
+  },
+  {
+   "say": "In the wild, it tells the whole warren to stay alert.",
+   "clip_id": 175382,
+   "clip2_id": 146702,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STAY ALERT",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "inset_id": 300859,
+   "inset_delay": 1.0,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/cbaa3c28fd32f551.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/64be0c1101410d7e.mp4",
+   "inset_path": "/root/.cache/shorts_clips/5767fe60d3508d79.mp4"
+  },
+  {
+   "say": "Rabbits are prey, so a strange smell, a sudden move, or a loud noise can set it off.",
+   "clip_id": 305344,
+   "clip2_id": 273313,
+   "items": [
+    {
+     "emoji": "🦊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/4f42c16493cac074.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/65521f4de2b48372.mp4"
+  },
+  {
+   "say": "Bonded rabbits often copy the thump, passing the warning on.",
+   "clip_id": 172613,
+   "clip2_id": 74844,
+   "items": [
+    {
+     "emoji": "🐰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "COPY",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/674a0ab27641104f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6976fcca2709b99a.mp4"
+  },
+  {
+   "say": "Sometimes it just means they're annoyed. Either way, that's why rabbits suddenly thump their feet.",
+   "clip_id": 204409,
+   "clip2_id": 205681,
+   "items": [
+    {
+     "emoji": "😤",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ANNOYED",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/0225fd599a4ceb47.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2d4b5a944777c0c6.mp4"
+  }
+ ]
+}

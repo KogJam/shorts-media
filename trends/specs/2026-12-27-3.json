@@ -1,0 +1,177 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-apes-have-no-tails",
+ "hook": "Where did ape tails go?",
+ "title": "Why Monkeys Have Tails But Apes Don't (A Jumping Gene) #shorts",
+ "description": "Apes lost their tails about 25 million years ago. In 2024 scientists traced it to a small 'jumping gene' (an Alu element) that landed inside TBXT, a gene for tail development; mice given the same change had short tails or none. Our tailbone is what's left (Science News, NYU Langone / Nature 2024).\n\nFollow for what's trending, explained!\n\n#monkeys #apes #evolution #animalfacts #shorts",
+ "tags": [
+  "monkeys",
+  "apes",
+  "why don't apes have tails",
+  "gorilla",
+  "evolution",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do monkeys have tails, but apes don't?",
+   "clip_id": 127736,
+   "clip2_id": 180553,
+   "items": [
+    {
+     "emoji": "🐒",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/19906d9fa7102eca.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1a11e3fcbb4e36c9.mp4"
+  },
+  {
+   "say": "Gorillas, chimps, orangutans, and you: no tail at all.",
+   "clip_id": 49785,
+   "clip2_id": 134320,
+   "items": [
+    {
+     "emoji": "🦍",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO TAIL",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/3268444101a71dbd.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ba8d71777e136731.mp4"
+  },
+  {
+   "say": "Apes lost their tails about 25 million years ago.",
+   "clip_id": 180691,
+   "clip2_id": 248833,
+   "items": [
+    {
+     "emoji": "⏳",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 25,
+    "prefix": "",
+    "suffix": "M",
+    "label": "YEARS AGO",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/6eaca4147933df74.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d4e0a37ed7a0ed81.mp4"
+  },
+  {
+   "say": "In 2024, scientists found the cause: a tiny jumping gene.",
+   "clip_id": 6973,
+   "clip2_id": 141412,
+   "items": [
+    {
+     "emoji": "🧬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "JUMPING GENE",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "clip_path": "/root/.cache/shorts_clips/85c7251c0d55747b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ce0f3fa7bce9850f.mp4"
+  },
+  {
+   "say": "It landed inside a gene that helps build the tail, and changed how it works.",
+   "clip_id": 174944,
+   "clip2_id": 27019,
+   "items": [
+    {
+     "emoji": "🛠️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1c29f8d316949fad.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c1d374e66075c69e.mp4"
+  },
+  {
+   "say": "When researchers gave mice the same change, some had short tails, or none at all.",
+   "clip_id": 197931,
+   "clip2_id": 6368,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO TAIL",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/e55a310b0797ef93.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a2adb080f329a580.mp4"
+  },
+  {
+   "say": "Your tailbone is all that's left of it.",
+   "clip_id": 79747,
+   "clip2_id": 87157,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TAILBONE",
+   "punch_y": 0.66,
+   "punch_delay": 0.8,
+   "clip_path": "/root/.cache/shorts_clips/f9a61b4697f2619a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0f7b27e6721d3cc5.mp4"
+  },
+  {
+   "say": "So one tiny gene jump is why monkeys have tails, but apes don't.",
+   "clip_id": 269919,
+   "clip2_id": 156209,
+   "items": [
+    {
+     "emoji": "🐵",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b4a9f5141076bb9e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3a8d806c47a3e657.mp4"
+  }
+ ]
+}
