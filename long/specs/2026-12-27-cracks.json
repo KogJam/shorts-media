@@ -1,0 +1,526 @@
+{
+ "id": "long-2026-12-27-cracks",
+ "title": "Why Elephant Skin Is Full of Cracks (+9 Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "WHY THE CRACKS?",
+ "thumb_emoji": "🐘",
+ "intro": [
+  {
+   "say": "Elephants cannot sweat. Not one single drop. So their skin does something much stranger instead.",
+   "q": "elephant close up",
+   "q2": "elephant skin",
+   "clip": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+   "clip_id": 126213,
+   "clip2": "/root/.cache/shorts_clips/2446b0f7a17904f8.mp4",
+   "clip2_id": 125062
+  },
+  {
+   "say": "A sea turtle that cries salty tears every hour. An orange tiger that its prey sees as green. And a cat that might be trying to speak bird.",
+   "q": "sea turtle",
+   "q2": "tiger",
+   "clip": "/root/.cache/shorts_clips/69b401a290219c27.mp4",
+   "clip_id": 244754,
+   "clip2": "/root/.cache/shorts_clips/f92fab38c169895d.mp4",
+   "clip2_id": 35427
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one is written all over the biggest animal on land. Stay for it.",
+   "q": "elephant herd",
+   "q2": "african elephant",
+   "clip": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+   "clip_id": 134765,
+   "clip2": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_id": 219323
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Does a duck's quack echo?",
+   "scenes": [
+    {
+     "say": "There is an old saying that a duck's quack does not echo. So in 2003, scientists finally tested it.",
+     "q": "duck",
+     "q2": "mallard",
+     "clip": "/root/.cache/shorts_clips/9414b294c65e4328.mp4",
+     "clip_id": 98504,
+     "clip2": "/root/.cache/shorts_clips/c36f322dab7c1789.mp4",
+     "clip2_id": 265501
+    },
+    {
+     "say": "Acoustic scientists at a university in England borrowed a duck named Daisy. They recorded her quack in an echo chamber, and in front of a fake cliff. The result? The quack echoes, like any other sound.",
+     "q": "mallard duck",
+     "q2": "duck pond",
+     "clip": "/root/.cache/shorts_clips/370aec898d248d39.mp4",
+     "clip_id": 219831,
+     "clip2": "/root/.cache/shorts_clips/7680cbbdc465830d.mp4",
+     "clip2_id": 199205
+    },
+    {
+     "say": "So why do people think it can't? A quack is fairly quiet, so the echo comes back weak. And it fades out slowly, so the echo blends right into it.",
+     "q": "female mallard",
+     "q2": "duck swimming",
+     "clip": "/root/.cache/shorts_clips/8f17c665ffba7867.mp4",
+     "clip_id": 216525,
+     "clip2": "/root/.cache/shorts_clips/25f5f77026f50f39.mp4",
+     "clip2_id": 114437
+    },
+    {
+     "say": "Ducks also live on open water, far from the cliffs that bounce sound back. The echo is real. You just almost never hear it.",
+     "q": "lake ducks",
+     "q2": "duck swimming",
+     "clip": "/root/.cache/shorts_clips/7680cbbdc465830d.mp4",
+     "clip_id": 199205,
+     "clip2": "/root/.cache/shorts_clips/3133369fa88947de.mp4",
+     "clip2_id": 217551
+    }
+   ]
+  },
+  {
+   "title": "Why rabbits thump their feet",
+   "scenes": [
+    {
+     "say": "If you live with a rabbit, you may have heard it. A sudden, loud thump in the middle of the night. That sound is an alarm.",
+     "q": "rabbit",
+     "q2": "bunny",
+     "clip": "/root/.cache/shorts_clips/674a0ab27641104f.mp4",
+     "clip_id": 172613,
+     "clip2": "/root/.cache/shorts_clips/1215c6d735107e8f.mp4",
+     "clip2_id": 141719
+    },
+    {
+     "say": "The rabbit slams one or both of its powerful back legs into the ground. For such a small animal, it is surprisingly loud.",
+     "q": "rabbit legs",
+     "q2": "rabbit jumping",
+     "clip": "/root/.cache/shorts_clips/cbaa3c28fd32f551.mp4",
+     "clip_id": 175382,
+     "clip2": "/root/.cache/shorts_clips/d45187ab65ed2f7f.mp4",
+     "clip2_id": 142888
+    },
+    {
+     "say": "Wild rabbits live together in underground warrens. One thump tells everyone nearby that danger is close.",
+     "q": "wild rabbit",
+     "q2": "rabbit burrow",
+     "clip": "/root/.cache/shorts_clips/dd2df252dd9d86fa.mp4",
+     "clip_id": 210384,
+     "clip2": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+     "clip2_id": 120231
+    },
+    {
+     "say": "Rabbits are prey. Their eyes sit on the sides of the head, so they can see nearly all the way around, except a small blind spot right in front of the face.",
+     "q": "rabbit eye",
+     "q2": "rabbit grass",
+     "clip": "/root/.cache/shorts_clips/c4562b46027fd7b3.mp4",
+     "clip_id": 200082,
+     "clip2": "/root/.cache/shorts_clips/27546c91f71c6942.mp4",
+     "clip2_id": 74846
+    },
+    {
+     "say": "A strange smell, a sudden move, or a loud noise can set off a thump. Bonded rabbits often copy it to pass the warning on. And sometimes, it just means they're annoyed.",
+     "q": "pet rabbit",
+     "q2": "two rabbits",
+     "clip": "/root/.cache/shorts_clips/7298d455b10d7236.mp4",
+     "clip_id": 200154,
+     "clip2": "/root/.cache/shorts_clips/0225fd599a4ceb47.mp4",
+     "clip2_id": 204409
+    }
+   ]
+  },
+  {
+   "title": "The snake that spits out the shell",
+   "scenes": [
+    {
+     "say": "In Africa lives a snake that only eats one thing: bird eggs. And it swallows them whole, even eggs much wider than its own head.",
+     "q": "snake",
+     "q2": "bird eggs nest",
+     "clip": "/root/.cache/shorts_clips/6d23a06cd1de3ed1.mp4",
+     "clip_id": 143409
+    },
+    {
+     "say": "How? These snakes are almost toothless, with stretchy skin between their lower jaws. Their mouth opens more than twice as wide as a python's of the same weight.",
+     "q": "snake head",
+     "q2": "viper",
+     "clip": "/root/.cache/shorts_clips/db671585b63018b9.mp4",
+     "clip_id": 220923
+    },
+    {
+     "say": "Then comes the trick. Bony points on the backbone poke down into the throat. The snake squeezes, and the egg cracks open inside its body.",
+     "q": "snake skin",
+     "q2": "snake crawling",
+     "clip": "/root/.cache/shorts_clips/f875fd81c44b7374.mp4",
+     "clip_id": 111135
+    },
+    {
+     "say": "The yolk slides down to the stomach. But the shell is useless, so the snake folds it up and spits it back out. The next animals have a different problem: deep snow.",
+     "q": "snake tongue",
+     "q2": "python snake",
+     "clip": "/root/.cache/shorts_clips/44d70650ed5012ff.mp4",
+     "clip_id": 212324,
+     "clip2": "/root/.cache/shorts_clips/db671585b63018b9.mp4",
+     "clip2_id": 220923
+    }
+   ]
+  },
+  {
+   "title": "Why wolves walk in a line",
+   "scenes": [
+    {
+     "say": "In winter, wolves often travel in one long single line. In deep snow, every step is exhausting, so the pack shares one trail and saves energy.",
+     "q": "wolf snow",
+     "q2": "wolves",
+     "clip": "/root/.cache/shorts_clips/378c2f8549a90786.mp4",
+     "clip_id": 103275,
+     "clip2": "/root/.cache/shorts_clips/b74ec5a687ec32da.mp4",
+     "clip2_id": 142472
+    },
+    {
+     "say": "You may have seen a viral photo of this. The caption claims the old and sick wolves walk in front, and the strongest leader guards from the back.",
+     "q": "wolf pack",
+     "q2": "wolf walking",
+     "clip": "/root/.cache/shorts_clips/2f9d22676f9c313c.mp4",
+     "clip_id": 65300,
+     "clip2": "/root/.cache/shorts_clips/5056f66a68f3b421.mp4",
+     "clip2_id": 118668
+    },
+    {
+     "say": "It's false. The photo comes from a 2011 nature film of twenty five wolves hunting bison in Canada. The wolf in front was not sick. It was the pack's lead female.",
+     "q": "bison snow",
+     "q2": "wolf running",
+     "clip": "/root/.cache/shorts_clips/12b1e9519d2616c4.mp4",
+     "clip_id": 342093,
+     "clip2": "/root/.cache/shorts_clips/df05ef3db3a92de3.mp4",
+     "clip2_id": 146782
+    },
+    {
+     "say": "A famous wolf scientist watched packs lead the way seventy times. Every single time, it was mom or dad in front. Dad led forty six of those times.",
+     "q": "grey wolf",
+     "q2": "wolf howling",
+     "clip": "/root/.cache/shorts_clips/5a9855ebd7b6504f.mp4",
+     "clip_id": 26170,
+     "clip2": "/root/.cache/shorts_clips/f8863cfb501f6df6.mp4",
+     "clip2_id": 26168
+    },
+    {
+     "say": "So the parents break the trail, and the family follows. That's why wolves walk in a single line.",
+     "q": "wolves forest",
+     "q2": "wolf pup",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/6c102757c7d6c978.mp4",
+     "clip2_id": 219720
+    }
+   ]
+  },
+  {
+   "title": "Why rabbits eat their own poop",
+   "scenes": [
+    {
+     "say": "Back to rabbits, because they have another secret. Rabbits eat their own poop. On purpose.",
+     "q": "rabbit eating",
+     "q2": "bunny eating",
+     "clip": "/root/.cache/shorts_clips/cfaf014357a8af39.mp4",
+     "clip_id": 4553,
+     "clip2": "/root/.cache/shorts_clips/cac55b14f952fa1e.mp4",
+     "clip2_id": 74849
+    },
+    {
+     "say": "Rabbits make two kinds of droppings. Hard, dry pellets, and soft ones called cecotropes. They only eat the soft ones, usually straight as they come out.",
+     "q": "rabbit hay",
+     "q2": "rabbit close up",
+     "clip": "/root/.cache/shorts_clips/285d04645e32f64c.mp4",
+     "clip_id": 113202,
+     "clip2": "/root/.cache/shorts_clips/86caaf639b0451ba.mp4",
+     "clip2_id": 112768
+    },
+    {
+     "say": "Grass is tough to digest. So bacteria in a pouch called the cecum ferment it first, filling the soft droppings with protein and B vitamins. Eating them sends the food through a second time, a bit like a cow chewing its cud.",
+     "q": "grass meadow",
+     "q2": "green grass",
+     "clip": "/root/.cache/shorts_clips/9d3129eb5dba1311.mp4",
+     "clip_id": 203923,
+     "clip2": "/root/.cache/shorts_clips/edb4588a48cbfa6e.mp4",
+     "clip2_id": 57647
+    },
+    {
+     "say": "Stop a rabbit from doing it, and it can get sick. That poop really is a second meal. Now, the next animal has a problem with salt. A lot of salt.",
+     "q": "rabbit garden",
+     "q2": "rabbit",
+     "clip": "/root/.cache/shorts_clips/fed90979b30a1aa2.mp4",
+     "clip_id": 70589,
+     "clip2": "/root/.cache/shorts_clips/a7ce776c42215bf0.mp4",
+     "clip2_id": 4542
+    }
+   ]
+  },
+  {
+   "title": "Why sea turtles cry",
+   "scenes": [
+    {
+     "say": "Sea turtles often look like they are crying. But they are not sad. Those tears are salt.",
+     "q": "sea turtle",
+     "q2": "turtle swimming",
+     "clip": "/root/.cache/shorts_clips/e5c88f6b67db91b6.mp4",
+     "clip_id": 244755,
+     "clip2": "/root/.cache/shorts_clips/30d8b99d97afcd09.mp4",
+     "clip2_id": 131645
+    },
+    {
+     "say": "Sea turtles drink sea water. But their kidneys cannot get rid of that much salt. So a gland at the corner of each eye pumps the extra salt out.",
+     "q": "turtle ocean",
+     "q2": "green turtle",
+     "clip": "/root/.cache/shorts_clips/bdee88bffdf49970.mp4",
+     "clip_id": 797,
+     "clip2": "/root/.cache/shorts_clips/3bd40205fd43bf85.mp4",
+     "clip2_id": 39393
+    },
+    {
+     "say": "The leatherback has it worst. It eats jellyfish, which are about ninety six percent water, and the rest is mostly salt. And it can eat more than half its body weight in jellyfish in a single day.",
+     "q": "jellyfish",
+     "q2": "jellyfish ocean",
+     "clip": "/root/.cache/shorts_clips/7c53a342a0aaf958.mp4",
+     "clip_id": 213616,
+     "clip2": "/root/.cache/shorts_clips/05072079c067ae98.mp4",
+     "clip2_id": 26818
+    },
+    {
+     "say": "So its salt glands are huge. Together they are about twenty times bigger than its brain. And its tears are almost twice as salty as the ocean.",
+     "q": "turtle underwater",
+     "q2": "green sea turtle",
+     "clip": "/root/.cache/shorts_clips/dc638f0b1981508e.mp4",
+     "clip_id": 113456,
+     "clip2": "/root/.cache/shorts_clips/b8c8a16c210bb5a2.mp4",
+     "clip2_id": 185711
+    },
+    {
+     "say": "One estimate says a leatherback cries around eight liters of tears an hour. It's not sadness. It's just taking out the salt.",
+     "q": "turtle beach",
+     "q2": "sea turtle swimming",
+     "clip": "/root/.cache/shorts_clips/f92fab38c169895d.mp4",
+     "clip_id": 35427,
+     "clip2": "/root/.cache/shorts_clips/3bd40205fd43bf85.mp4",
+     "clip2_id": 39393
+    }
+   ]
+  },
+  {
+   "title": "Why cats chatter at birds",
+   "scenes": [
+    {
+     "say": "A cat at the window, staring at a bird, chattering its jaw. Here is the surprise: nobody has fully proven why.",
+     "q": "cat window",
+     "q2": "cat looking",
+     "clip": "/root/.cache/shorts_clips/91149d3f1a80edaf.mp4",
+     "clip_id": 141714,
+     "clip2": "/root/.cache/shorts_clips/1bad4cb10ee00ad8.mp4",
+     "clip2_id": 195704
+    },
+    {
+     "say": "Idea one: frustration. The bird is right there, but out of reach. Idea two: practice. The jaw copies the bite to the back of a bird's neck.",
+     "q": "cat watching bird",
+     "q2": "bird branch",
+     "clip": "/root/.cache/shorts_clips/427523495c18a0a5.mp4",
+     "clip_id": 21723,
+     "clip2": "/root/.cache/shorts_clips/aaedec7c33ab323c.mp4",
+     "clip2_id": 345244
+    },
+    {
+     "say": "Idea three is the wildest. Cats might be imitating their prey. In 2005, in the Amazon, researchers recorded a small wild cat called a margay copying the calls of baby tamarin monkeys.",
+     "q": "rainforest",
+     "q2": "tamarin monkey",
+     "clip": "/root/.cache/shorts_clips/541c8680b158f196.mp4",
+     "clip_id": 46026,
+     "clip2": "/root/.cache/shorts_clips/8d7bcce1ae71e1fd.mp4",
+     "clip2_id": 314
+    },
+    {
+     "say": "And these cats are built for the trees. Their ankles can rotate one hundred and eighty degrees, so they can climb down a trunk head first, and even hang by one back foot.",
+     "q": "wild cat tree",
+     "q2": "ocelot",
+     "clip": "/root/.cache/shorts_clips/6a840a6d7610edd5.mp4",
+     "clip_id": 216163,
+     "clip2": "/root/.cache/shorts_clips/0bdfc8be76fb208a.mp4",
+     "clip2_id": 319746
+    },
+    {
+     "say": "A curious monkey did climb down to check. Lucky for it, the trick failed. So your cat might be trying to speak bird. But number three never sneaks. It just runs.",
+     "q": "cat chattering",
+     "q2": "cat staring",
+     "clip": "/root/.cache/shorts_clips/bd9680b768837b9f.mp4",
+     "clip_id": 130789
+    }
+   ]
+  },
+  {
+   "title": "Why cheetahs can't pull in their claws",
+   "scenes": [
+    {
+     "say": "Lions, tigers, even your house cat keep their claws tucked away, so they stay razor sharp.",
+     "q": "cheetah",
+     "q2": "lion",
+     "clip": "/root/.cache/shorts_clips/3f6fa1e419f75c76.mp4",
+     "clip_id": 192688,
+     "clip2": "/root/.cache/shorts_clips/0a7cb555f20d9d52.mp4",
+     "clip2_id": 53486
+    },
+    {
+     "say": "But a cheetah's claws are shorter, blunter, and always out, a lot like a dog's. It runs too fast to go without them.",
+     "q": "cheetah running",
+     "q2": "cheetah walking",
+     "clip": "/root/.cache/shorts_clips/31a3da14a93d4fe3.mp4",
+     "clip_id": 307555,
+     "clip2": "/root/.cache/shorts_clips/1b57174550fa4ee8.mp4",
+     "clip2_id": 330874
+    },
+    {
+     "say": "Those claws dig into the ground like the spikes on a sprinter's shoes. That grip helps the cheetah hit up to seventy one miles per hour.",
+     "q": "cheetah sprint",
+     "q2": "cheetah savanna",
+     "clip": "/root/.cache/shorts_clips/ade9b636f0470889.mp4",
+     "clip_id": 387990,
+     "clip2": "/root/.cache/shorts_clips/733e395acb85e181.mp4",
+     "clip2_id": 119527
+    },
+    {
+     "say": "It can go from zero to fifty miles per hour in just three strides. And the flat tip of its tail works like a rudder, steering it through sharp turns.",
+     "q": "cheetah hunting",
+     "q2": "cheetah tail",
+     "clip": "/root/.cache/shorts_clips/fba03d85897ee097.mp4",
+     "clip_id": 287504,
+     "clip2": "/root/.cache/shorts_clips/bd4807c9a20845ac.mp4",
+     "clip2_id": 336178
+    },
+    {
+     "say": "One claw does stay sharp: the dewclaw, high on each front leg. The cheetah uses it to swat and trip its prey. But our number two hides in plain sight.",
+     "q": "cheetah close up",
+     "q2": "cheetah cub",
+     "clip": "/root/.cache/shorts_clips/b06fd51607d3bb47.mp4",
+     "clip_id": 202278,
+     "clip2": "/root/.cache/shorts_clips/044cb2f65bace59c.mp4",
+     "clip2_id": 134362
+    }
+   ]
+  },
+  {
+   "title": "Why tigers are orange",
+   "scenes": [
+    {
+     "say": "A tiger is bright orange. So how does it sneak up on anything? Here is the secret: to a deer, it is not orange at all.",
+     "q": "tiger",
+     "q2": "tiger walking",
+     "clip": "/root/.cache/shorts_clips/021d4d23d2180f74.mp4",
+     "clip_id": 70854,
+     "clip2": "/root/.cache/shorts_clips/edd668f2a4597abd.mp4",
+     "clip2_id": 174896
+    },
+    {
+     "say": "Deer only see two main colors. So orange looks green to them. In 2019, scientists at the University of Bristol tested it with a computer model of deer eyes.",
+     "q": "deer forest",
+     "q2": "deer",
+     "clip": "/root/.cache/shorts_clips/4c8c7cac931ecbe0.mp4",
+     "clip_id": 133888,
+     "clip2": "/root/.cache/shorts_clips/90f02103b81900c4.mp4",
+     "clip2_id": 165821
+    },
+    {
+     "say": "To a deer, the tiger blends right into the green forest, and the stripes break up its outline. Wild boar see colors the same way.",
+     "q": "tiger grass",
+     "q2": "tiger forest",
+     "clip": "/root/.cache/shorts_clips/c8a7645adc5f60c4.mp4",
+     "clip_id": 145320,
+     "clip2": "/root/.cache/shorts_clips/85b74d9d6c1c9741.mp4",
+     "clip2_id": 102632
+    },
+    {
+     "say": "Why not just grow green fur? Almost no mammal can. Even the green sloth cheats. Its color comes from algae living in its fur.",
+     "q": "sloth",
+     "q2": "sloth tree",
+     "clip": "/root/.cache/shorts_clips/1958ed29b74d93ea.mp4",
+     "clip_id": 245673,
+     "clip2": "/root/.cache/shorts_clips/fc902cd17874e8f7.mp4",
+     "clip2_id": 327056
+    },
+    {
+     "say": "And a bonus: shave a tiger, and it is still striped. The pattern is in the skin too. And no two tigers have the same stripes.",
+     "q": "tiger close up",
+     "q2": "tiger face",
+     "clip": "/root/.cache/shorts_clips/9db32a2e127276fc.mp4",
+     "clip_id": 109826,
+     "clip2": "/root/.cache/shorts_clips/85b74d9d6c1c9741.mp4",
+     "clip2_id": 102632
+    }
+   ]
+  },
+  {
+   "title": "Why elephant skin is full of cracks",
+   "scenes": [
+    {
+     "say": "And number one. Look closely at an African elephant, and you will see its skin is covered in a web of lines. Those are not just wrinkles. They are real cracks.",
+     "q": "elephant skin",
+     "q2": "elephant close up",
+     "clip": "/root/.cache/shorts_clips/07b7bf9746e3803c.mp4",
+     "clip_id": 131517,
+     "clip2": "/root/.cache/shorts_clips/03746fd73cccb050.mp4",
+     "clip2_id": 141017
+    },
+    {
+     "say": "African elephants have no sweat glands. They cannot cool off by sweating like we do. So they spray themselves with water and roll in mud.",
+     "q": "elephant mud",
+     "q2": "elephant dust",
+     "clip": "/root/.cache/shorts_clips/dd6b11aff34d1ac1.mp4",
+     "clip_id": 244242,
+     "clip2": "/root/.cache/shorts_clips/8c71a798bb163cb5.mp4",
+     "clip2_id": 258583
+    },
+    {
+     "say": "This is where the cracks come in. The tiny channels, only micrometers wide, soak the water up. They hold five to ten times more water than flat skin.",
+     "q": "elephant bathing",
+     "q2": "elephant spraying water",
+     "clip": "/root/.cache/shorts_clips/bc3a78d6461c61a1.mp4",
+     "clip_id": 119596,
+     "clip2": "/root/.cache/shorts_clips/d6ee2f8c5198123f.mp4",
+     "clip2_id": 138307
+    },
+    {
+     "say": "As that water slowly dries, it cools the elephant down, just like sweat. And the mud stuck in the cracks works like sunscreen and bug spray.",
+     "q": "african elephant",
+     "q2": "elephant dust",
+     "clip": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+     "clip_id": 134761,
+     "clip2": "/root/.cache/shorts_clips/f8e20a5f12ed92fc.mp4",
+     "clip2_id": 180699
+    },
+    {
+     "say": "Why does it crack? The outer skin keeps growing thicker, but it barely sheds. So it bends over tiny bumps until it breaks. A broken skin that keeps the biggest animal on land alive.",
+     "q": "elephant walking",
+     "q2": "elephant savanna",
+     "clip": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4",
+     "clip_id": 126210,
+     "clip2": "/root/.cache/shorts_clips/cc9c030c0f705ed1.mp4",
+     "clip2_id": 126215
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The crying turtle, the green tiger, or the cracked elephant? Tell me in the comments.",
+   "q": "animals wildlife",
+   "q2": "elephant family",
+   "clip": "/root/.cache/shorts_clips/9c5523d633172451.mp4",
+   "clip_id": 120739,
+   "clip2": "/root/.cache/shorts_clips/a27954f93b9d46e4.mp4",
+   "clip2_id": 327101
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days. Thanks for watching.",
+   "q": "baby elephant",
+   "q2": "wildlife",
+   "clip": "/root/.cache/shorts_clips/92b772ead3217adc.mp4",
+   "clip_id": 361057,
+   "clip2": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+   "clip2_id": 363512
+  }
+ ]
+}

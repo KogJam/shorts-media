@@ -262,5 +262,30 @@
   "duration_min": 9.6,
   "metricool_id": 482387987,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-27",
+  "id": "long-2026-12-27-cracks",
+  "title": "Why Elephant Skin Is Full of Cracks (+9 Animal Secrets)",
+  "spec": "long/specs/2026-12-27-cracks.json",
+  "chapters": [
+   "trend-does-a-ducks-quack-echo",
+   "trend-why-rabbits-thump",
+   "trend-why-egg-eating-snakes-spit-out-shell",
+   "trend-why-wolves-walk-single-file",
+   "trend-why-rabbits-eat-their-poop",
+   "trend-why-sea-turtles-cry",
+   "trend-why-cats-chatter-at-birds",
+   "trend-why-cheetahs-cant-retract-claws",
+   "trend-why-tigers-are-orange",
+   "trend-why-elephant-skin-is-cracked"
+  ],
+  "extra_chapters": [
+   "trend-shaved-tiger-still-striped"
+  ],
+  "slot": "2026-12-27T18:07 Europe/Berlin",
+  "duration_min": 9.57,
+  "metricool_id": 488155843,
+  "thumbnail": true
  }
 ]
