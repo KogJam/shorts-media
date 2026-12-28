@@ -1,0 +1,211 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "gavinllo (Pixabay): https://pixabay.com/videos/id-126213/",
+  "ucuzucuyorum (Pixabay): https://pixabay.com/videos/id-135035/",
+  "gavinllo (Pixabay): https://pixabay.com/videos/id-126211/",
+  "xBriantcx (Pixabay): https://pixabay.com/videos/id-217512/",
+  "RaimundoMaciel (Pixabay): https://pixabay.com/videos/id-273476/",
+  "u_134iwnc6v7 (Pixabay): https://pixabay.com/videos/id-219323/",
+  "makabera (Pixabay): https://pixabay.com/videos/id-244242/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-178049/",
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-258583/",
+  "Teshy (Pixabay): https://pixabay.com/videos/id-134765/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-310623/",
+  "davidfoxx (Pixabay): https://pixabay.com/videos/id-167124/",
+  "Solarselle77 (Pixabay): https://pixabay.com/videos/id-336177/",
+  "Apay2xMeditationChannel (Pixabay): https://pixabay.com/videos/id-128561/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-161449/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-90293/",
+  "Teshy (Pixabay): https://pixabay.com/videos/id-134761/",
+  "KunalKapoor7 (Pixabay): https://pixabay.com/videos/id-215845/"
+ ],
+ "id": "trend-why-elephants-fear-bees",
+ "hook": "Giant scared of a bee?",
+ "title": "Why Elephants Are Afraid of Tiny Bees (They Run From the Buzz) #shorts",
+ "description": "Bees can sting elephants in the eyes, behind the ears and inside the trunk. When researchers played the buzz of disturbed bees to elephant families in Kenya, almost half fled within 10 seconds, while white noise barely bothered them (King, Douglas-Hamilton & Vollrath 2007; National Geographic). Elephants even make a special alarm rumble, and beehive fences near Tsavo East deterred about 86% of elephants from crops in peak seasons (University of Oxford 2024).\n\nFollow for what's trending, explained!\n\n#elephant #bees #animalfacts #wildlife #shorts",
+ "tags": [
+  "elephant",
+  "elephants and bees",
+  "why are elephants afraid of bees",
+  "beehive fence",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are giant elephants afraid of tiny bees?",
+   "clip_id": 126213,
+   "clip2_id": 135035,
+   "items": [
+    {
+     "emoji": "🐘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2afd455baf8f98c4.mp4"
+  },
+  {
+   "say": "Bees can sting them in the eyes, behind the ears, even inside the trunk.",
+   "clip_id": 126211,
+   "clip2_id": 217512,
+   "items": [
+    {
+     "emoji": "🐝",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "INSIDE THE TRUNK",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 273476,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/fd167d5817b5c581.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5ea979a47732c8aa.mp4",
+   "inset_path": "/root/.cache/shorts_clips/46fb1e1b1ad029b7.mp4"
+  },
+  {
+   "say": "Scientists in Kenya played the buzz of angry bees to elephant families.",
+   "clip_id": 219323,
+   "clip2_id": 244242,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 178049,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dd6b11aff34d1ac1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/36126835ef3910aa.mp4"
+  },
+  {
+   "say": "Within 10 seconds, almost half the families ran away, tails in the air.",
+   "clip_id": 258583,
+   "clip2_id": 134765,
+   "items": [
+    {
+     "emoji": "💨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 10,
+    "prefix": "",
+    "suffix": " SEC",
+    "label": "TO RUN AWAY",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/8c71a798bb163cb5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4"
+  },
+  {
+   "say": "A plain hiss of white noise? It barely bothered them.",
+   "clip_id": 310623,
+   "clip2_id": 167124,
+   "items": [
+    {
+     "emoji": "🤷",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BARELY",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/d6d4d1340f2bdfc2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c809732391cf090.mp4"
+  },
+  {
+   "say": "They shake their heads, throw dust, and give a special rumble that warns the others.",
+   "clip_id": 336177,
+   "clip2_id": 128561,
+   "items": [
+    {
+     "emoji": "📢",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ALARM CALL",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/826dab758b0b8086.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7063443e01767b24.mp4"
+  },
+  {
+   "say": "Now farmers hang beehive fences, which kept out about 86 percent of elephants in peak seasons.",
+   "clip_id": 161449,
+   "clip2_id": 90293,
+   "items": [
+    {
+     "emoji": "🌽",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 86,
+    "prefix": "",
+    "suffix": "%",
+    "label": "ELEPHANTS KEPT OUT",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/dfa0e9f3a854b5d1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bf981e0ea44e11dc.mp4"
+  },
+  {
+   "say": "Tiny stings in soft spots. That's why giant elephants are afraid of bees.",
+   "clip_id": 134761,
+   "clip2_id": 215845,
+   "items": [
+    {
+     "emoji": "🐝",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "AFRAID",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0be16ae65430bef1.mp4"
+  }
+ ]
+}

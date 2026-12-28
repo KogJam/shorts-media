@@ -1,0 +1,204 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "scitech (Pixabay): https://pixabay.com/videos/id-120231/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-204409/",
+  "JawadAliKhan (Pixabay): https://pixabay.com/videos/id-142888/",
+  "AkyiaMediaPro (Pixabay): https://pixabay.com/videos/id-150423/",
+  "Olga_Fil (Pixabay): https://pixabay.com/videos/id-141719/",
+  "FinjaM (Pixabay): https://pixabay.com/videos/id-74844/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-81204/",
+  "scitech (Pixabay): https://pixabay.com/videos/id-120231/",
+  "Eaktas06 (Pixabay): https://pixabay.com/videos/id-112768/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-30651/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-113202/",
+  "hsahmad472 (Pixabay): https://pixabay.com/videos/id-205681/",
+  "MaggieDelilah (Pixabay): https://pixabay.com/videos/id-263843/",
+  "MaggieDelilah (Pixabay): https://pixabay.com/videos/id-264264/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-30652/",
+  "Prora (Pixabay): https://pixabay.com/videos/id-33321/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-172613/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-146702/"
+ ],
+ "id": "trend-why-rabbit-teeth-never-stop-growing",
+ "hook": "Teeth that never stop",
+ "title": "Why Rabbit Teeth Never Stop Growing (Hay Is Their Toothbrush) #shorts",
+ "description": "A rabbit's front teeth grow about 2 to 3 mm every week for its whole life (Veterinary Practice News, PetMD), and it has two tiny peg teeth hidden behind the top incisors (VCA). Tough grass and hay are ground with a sideways chewing stroke that wears the teeth down evenly; soft food alone can lead to overgrown teeth.\n\nFollow for what's trending, explained!\n\n#rabbit #bunny #animalfacts #pets #shorts",
+ "tags": [
+  "rabbit",
+  "bunny",
+  "rabbit teeth",
+  "why do rabbit teeth keep growing",
+  "peg teeth",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do a rabbit's teeth never stop growing?",
+   "clip_id": 120231,
+   "clip2_id": 204409,
+   "items": [
+    {
+     "emoji": "🐰",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0225fd599a4ceb47.mp4"
+  },
+  {
+   "say": "Its front teeth grow about 3 millimeters every single week, for life.",
+   "clip_id": 142888,
+   "clip2_id": 150423,
+   "items": [
+    {
+     "emoji": "🦷",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 3,
+    "prefix": "",
+    "suffix": " MM",
+    "label": "EVERY WEEK",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/d45187ab65ed2f7f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2a29580b0d0028df.mp4"
+  },
+  {
+   "say": "And there's a secret extra pair: tiny peg teeth hiding behind the top ones.",
+   "clip_id": 141719,
+   "clip2_id": 74844,
+   "items": [
+    {
+     "emoji": "🤫",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SECRET TEETH",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/1215c6d735107e8f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6976fcca2709b99a.mp4"
+  },
+  {
+   "say": "The reason is their food. Grass and hay are tough and wear teeth down fast.",
+   "clip_id": 81204,
+   "clip2_id": 120231,
+   "items": [
+    {
+     "emoji": "🌾",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 112768,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/6c6125f5aeb8ab8a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+   "inset_path": "/root/.cache/shorts_clips/86caaf639b0451ba.mp4"
+  },
+  {
+   "say": "Rabbits grind it with a sideways chewing stroke, like a file.",
+   "clip_id": 30651,
+   "clip2_id": 113202,
+   "items": [
+    {
+     "emoji": "🪚",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LIKE A FILE",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/85aeae10290a38d8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/285d04645e32f64c.mp4"
+  },
+  {
+   "say": "So the teeth grow just as fast as they wear away.",
+   "clip_id": 205681,
+   "clip2_id": 263843,
+   "items": [
+    {
+     "emoji": "⚖️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 264264,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/2d4b5a944777c0c6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d3da8dcf1bad9596.mp4",
+   "inset_path": "/root/.cache/shorts_clips/1d4bc45d52c50f2a.mp4"
+  },
+  {
+   "say": "But on soft food alone, the teeth can grow too long and get sharp points that hurt.",
+   "clip_id": 30652,
+   "clip2_id": 33321,
+   "items": [
+    {
+     "emoji": "⚠️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOO LONG",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/84c8d93b69c350a9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dadde5f27b355bc4.mp4"
+  },
+  {
+   "say": "So hay is a bunny's toothbrush, and that's why rabbit teeth never stop growing.",
+   "clip_id": 172613,
+   "clip2_id": 146702,
+   "items": [
+    {
+     "emoji": "🪥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOOTHBRUSH",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/674a0ab27641104f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/64be0c1101410d7e.mp4"
+  }
+ ]
+}

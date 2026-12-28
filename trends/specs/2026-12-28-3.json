@@ -1,0 +1,206 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2717/",
+  "klimkin (Pixabay): https://pixabay.com/videos/id-1312/",
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2776/",
+  "16977974 (Pixabay): https://pixabay.com/videos/id-53524/",
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2717/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-130413/",
+  "jLasWilson (Pixabay): https://pixabay.com/videos/id-2776/",
+  "klimkin (Pixabay): https://pixabay.com/videos/id-1312/",
+  "DeanMarston (Pixabay): https://pixabay.com/videos/id-20799/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-133960/",
+  "Nick_the_Photographer (Pixabay): https://pixabay.com/videos/id-133962/",
+  "u_q268buv00w (Pixabay): https://pixabay.com/videos/id-165868/",
+  "Mohamedksm (Pixabay): https://pixabay.com/videos/id-202831/",
+  "baranova_n (Pixabay): https://pixabay.com/videos/id-395195/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-72444/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-63677/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-3904/"
+ ],
+ "id": "trend-how-squirrels-run-down-trees-headfirst",
+ "hook": "Headfirst down a tree?",
+ "title": "How Squirrels Run Down Trees Headfirst (Their Feet Flip) #shorts",
+ "description": "Tree squirrels can rotate their hind feet a full 180 degrees, so their back claws hook into the bark and hold against gravity while they run down headfirst (Sierra Club, Wildlife Online). House cats can't twist their ankles all the way around, which is why they climb up trees but struggle getting down. Gray squirrels can clear gaps of about 2.5 m (8 ft).\n\nFollow for what's trending, explained!\n\n#squirrel #animalfacts #wildlife #nature #shorts",
+ "tags": [
+  "squirrel",
+  "squirrels",
+  "how do squirrels climb down trees",
+  "squirrel feet",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "How do squirrels run down trees headfirst?",
+   "clip_id": 2717,
+   "clip2_id": 1312,
+   "items": [
+    {
+     "emoji": "🐿️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ec53d4c851d02fc6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3841d58afb72a247.mp4"
+  },
+  {
+   "say": "Their back feet can twist around a full 180 degrees.",
+   "clip_id": 2776,
+   "clip2_id": 53524,
+   "items": [
+    {
+     "emoji": "🔄",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 180,
+    "prefix": "",
+    "suffix": "°",
+    "label": "FOOT ROTATION",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/b4373ce6a7967579.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5e3c04489fca64bb.mp4"
+  },
+  {
+   "say": "So the head points down, but the back toes point up the trunk.",
+   "clip_id": 2717,
+   "clip2_id": 130413,
+   "items": [
+    {
+     "emoji": "⬆️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TOES UP",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/ec53d4c851d02fc6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3a6ddb83ecad66b3.mp4"
+  },
+  {
+   "say": "Their curved claws hook into the bark and hold them against gravity.",
+   "clip_id": 2776,
+   "clip2_id": 1312,
+   "items": [
+    {
+     "emoji": "🪝",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "HOOKED",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 20799,
+   "inset_delay": 1.4,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/b4373ce6a7967579.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3841d58afb72a247.mp4",
+   "inset_path": "/root/.cache/shorts_clips/f24cfdb01de772d2.mp4"
+  },
+  {
+   "say": "Cats can't twist their ankles all the way around.",
+   "clip_id": 133960,
+   "clip2_id": 133962,
+   "items": [
+    {
+     "emoji": "🐱",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/caac3cb9878abce3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d2ed7c369418d4b3.mp4"
+  },
+  {
+   "say": "That's why a cat climbs up a tree fine, then gets stuck coming down.",
+   "clip_id": 165868,
+   "clip2_id": 202831,
+   "items": [
+    {
+     "emoji": "😿",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STUCK",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/df991486a68ec743.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4"
+  },
+  {
+   "say": "And a gray squirrel can leap a gap of about 8 feet, using its tail to steer.",
+   "clip_id": 395195,
+   "clip2_id": 72444,
+   "items": [
+    {
+     "emoji": "🦘",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 8,
+    "prefix": "",
+    "suffix": " FT",
+    "label": "LEAP",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/201f1282bf6b11c9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7096c86077ca3989.mp4"
+  },
+  {
+   "say": "Feet that turn around, that's how squirrels run down trees headfirst.",
+   "clip_id": 63677,
+   "clip2_id": 3904,
+   "items": [
+    {
+     "emoji": "🌳",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FEET REVERSED",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/4636004598c69baa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7ab14d88dcc2beaa.mp4"
+  }
+ ]
+}
