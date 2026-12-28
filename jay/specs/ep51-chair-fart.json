@@ -1,0 +1,84 @@
+{
+ "id": "jay-ep51-chair-fart",
+ "title": "When Your Chair Makes A Fart Noise In A Silent Meeting",
+ "hook": "POV: your chair farted in a meeting",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 51,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "Your chair just made a fart noise. In a silent meeting.",
+   "img": "jay/lib/jay_meeting_frozen.png",
+   "key": "fart",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Twelve coworkers look up. Nobody laughs. Worse.",
+   "img": "jay/lib/coworkers_meeting_stare.png",
+   "key": "Worse",
+   "move": "push"
+  },
+  {
+   "say": "So you try to make the noise again. To prove it was the chair.",
+   "img": "jay/lib/jay_chair_tip_back.png",
+   "key": "prove",
+   "move": "pan_r"
+  },
+  {
+   "say": "Nothing. The chair is a snitch.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "snitch",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro is trying to un-fart, dumbass.",
+   "img": "jay/lib/theo_under_table_laugh.png",
+   "key": "un-fart",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "You wiggle harder. Squeak. A sad little duck.",
+   "img": "jay/lib/jay_meeting_heart_hands.png",
+   "key": "duck",
+   "move": "shake"
+  },
+  {
+   "say": "Now it sounds like you farted twice. Holy shit.",
+   "img": "jay/lib/coworkers_meeting_stare.png",
+   "key": "twice",
+   "move": "pull",
+   "sfx": "impact"
+  },
+  {
+   "say": "Meeting ends. You sit down alone. Perfect fart noise.",
+   "img": "jay/lib/jay_desk_lean_relax.png",
+   "key": "Perfect",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Nobody heard it. Of course.",
+   "img": "jay/lib/jay_silent_scream.png",
+   "key": "Nobody",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next meeting, new chair. And your chair just made a fart noise.",
+   "img": "jay/lib/jay_meeting_frozen.png",
+   "key": "new",
+   "move": "push",
+   "sfx": "pop"
+  }
+ ]
+}
