@@ -1,0 +1,83 @@
+{
+ "id": "jay-ep52-reply-later",
+ "title": "When You Forget To Reply For Three Weeks",
+ "hook": "POV: you forgot to reply for 3 weeks",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 52,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "You opened Mia's text. Three weeks ago. Still no reply.",
+   "img": "jay/lib/jay_sofa_sent_horror.png",
+   "key": "weeks",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "She asked one thing. Pizza Friday? That Friday is dead.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "dead",
+   "move": "push"
+  },
+  {
+   "say": "You thought, I'll reply later. Later never came.",
+   "img": "jay/lib/jay_sofa_phone_hover.png",
+   "key": "later",
+   "move": "pan_r"
+  },
+  {
+   "say": "Now a normal reply is illegal. You need a reason.",
+   "img": "jay/lib/jay_bed_typing_sweat.png",
+   "key": "illegal",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "So you write an essay. Wi-Fi died. Grandma's goat.",
+   "img": "jay/lib/jay_desk_night_writing.png",
+   "key": "essay",
+   "move": "pan_l"
+  },
+  {
+   "say": "Bro wrote a whole novel for one pizza, dumbass.",
+   "img": "jay/lib/theo_desk_cry_laugh.png",
+   "key": "novel",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "You delete it. Haha sorry, just saw this. Lie.",
+   "img": "jay/lib/jay_bed_phone_stare_night.png",
+   "key": "Lie",
+   "move": "push"
+  },
+  {
+   "say": "You send it. Holy shit. She's typing. For ages.",
+   "img": "jay/lib/jay_bed_panic_phone.png",
+   "key": "typing",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then: omg sorry, just saw this. She did it too.",
+   "img": "jay/lib/jay_silent_scream.png",
+   "key": "too",
+   "move": "shake",
+   "sfx": "impact"
+  },
+  {
+   "say": "So you open her text. And think: I'll reply later.",
+   "img": "jay/lib/jay_sofa_realize.png",
+   "key": "later",
+   "move": "push",
+   "sfx": "pop"
+  }
+ ]
+}
