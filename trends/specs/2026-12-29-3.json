@@ -1,0 +1,200 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-pandas-dont-hibernate",
+ "hook": "Bears sleep. Pandas don't?",
+ "title": "Why Pandas Don't Hibernate Like Other Bears #shorts",
+ "description": "Giant pandas never hibernate: bamboo is so low in energy that they can't build up enough fat for months without food. They get only about 20% of the energy from bamboo, versus 60-90% for meat eaters, so they eat around 40 lb (18 kg) a day for 12-16 hours (HowStuffWorks, Natural Habitat Adventures). In winter they simply move down to warmer, lower slopes.\n\nFollow for what's trending, explained!\n\n#panda #giantpanda #animalfacts #wildlife #shorts",
+ "tags": [
+  "panda",
+  "giant panda",
+  "do pandas hibernate",
+  "panda facts",
+  "bamboo",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why don't pandas hibernate like other bears?",
+   "clip_id": 137015,
+   "clip2_id": 236883,
+   "items": [
+    {
+     "emoji": "🐼",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f7393db9947186bd.mp4"
+  },
+  {
+   "say": "Bamboo is so low in energy, pandas can't store enough fat for a long winter sleep.",
+   "clip_id": 81457,
+   "clip2_id": 137015,
+   "items": [
+    {
+     "emoji": "🎋",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO FAT",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4"
+  },
+  {
+   "say": "They get only about 20 percent of the energy in their bamboo.",
+   "clip_id": 136771,
+   "clip2_id": 272562,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 20,
+    "prefix": "",
+    "suffix": "%",
+    "label": "ENERGY KEPT",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3486162d5cf1d97a.mp4"
+  },
+  {
+   "say": "Meat eaters like lions can get up to 90 percent from a meal.",
+   "clip_id": 29044,
+   "clip2_id": 2022,
+   "items": [
+    {
+     "emoji": "🦁",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 90,
+    "prefix": "",
+    "suffix": "%",
+    "label": "MEAT EATERS",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/7f72f8fbaffcf7a2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/39d4199599fcda5c.mp4"
+  },
+  {
+   "say": "So a panda eats about 40 pounds of bamboo every single day.",
+   "clip_id": 272562,
+   "clip2_id": 137015,
+   "items": [
+    {
+     "emoji": "🍽️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 40,
+    "prefix": "",
+    "suffix": " LB",
+    "label": "BAMBOO A DAY",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/3486162d5cf1d97a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4"
+  },
+  {
+   "say": "And it spends up to 16 hours a day just eating.",
+   "clip_id": 72924,
+   "clip2_id": 136771,
+   "items": [
+    {
+     "emoji": "⏰",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 136771,
+   "inset_delay": 1.0,
+   "inset_y": 0.45,
+   "punch": "16 HOURS",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/c756b11fa623cd27.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+   "inset_path": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4"
+  },
+  {
+   "say": "Sleeping for months would mean starving, while bears live off their fat.",
+   "clip_id": 4217,
+   "clip2_id": 25477,
+   "items": [
+    {
+     "emoji": "😴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STARVING",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip2_path": "/root/.cache/shorts_clips/8ab0d80f377ba688.mp4",
+   "clip_path": "/root/.cache/shorts_clips/45a339e076ccf23f.mp4"
+  },
+  {
+   "say": "So in the cold, pandas just walk down to warmer slopes. That's why pandas don't hibernate.",
+   "clip_id": 160472,
+   "clip2_id": 207309,
+   "items": [
+    {
+     "emoji": "⛰️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 137015,
+   "inset_delay": 1.0,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/0203cea799f9ad43.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e5c22bd6223532ee.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4"
+  }
+ ],
+ "credits": [
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-236883/",
+  "素君 (Pixabay): https://pixabay.com/videos/id-137015/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-4217/"
+ ]
+}

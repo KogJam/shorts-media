@@ -1,0 +1,188 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "id": "trend-why-dogs-steal-socks",
+ "hook": "The sock thief, explained",
+ "title": "Why Dogs Steal Your Socks (It's Not the Sock They Want) #shorts",
+ "description": "Dogs go for worn socks and laundry because they are covered in your scent, and a dog's nose is up to 100,000 times more sensitive than yours (AKC). Chewing releases even more smell, and chasing your dog turns sock theft into a fun game. Swallowed socks can block a dog's intestines, so trade them for a treat instead of chasing.\n\nFollow for what's trending, explained!\n\n#dogs #dogbehavior #animalfacts #pets #shorts",
+ "tags": [
+  "dogs",
+  "why do dogs steal socks",
+  "dog behavior",
+  "dog facts",
+  "animal facts",
+  "pets",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why does your dog keep stealing your socks?",
+   "clip_id": 78200,
+   "clip2_id": 78199,
+   "items": [
+    {
+     "emoji": "🧦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/cfe54ce1b42adc83.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c417fef378b0670d.mp4"
+  },
+  {
+   "say": "Because your worn socks are soaked in your scent, and that's the prize.",
+   "clip_id": 109614,
+   "clip2_id": 30704,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "YOUR SCENT",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/05f8517faaf4bd91.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9b09ff5fdc791499.mp4"
+  },
+  {
+   "say": "A dog's nose is up to 100,000 times stronger than yours.",
+   "clip_id": 111250,
+   "clip2_id": 98822,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 100000,
+    "prefix": "",
+    "suffix": "x",
+    "label": "NOSE POWER",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/5f379238ea441c89.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3dcf6b6ab8706a57.mp4"
+  },
+  {
+   "say": "Worn clothes carry the most of your smell, and socks are easy to grab.",
+   "clip_id": 181225,
+   "clip2_id": 27178,
+   "items": [
+    {
+     "emoji": "🧺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 78199,
+   "inset_delay": 1.6,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/8e966a4fed425178.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/13c6fa16efd2f2f2.mp4",
+   "inset_path": "/root/.cache/shorts_clips/c417fef378b0670d.mp4"
+  },
+  {
+   "say": "Chewing and licking the sock releases even more of that smell.",
+   "clip_id": 152379,
+   "clip2_id": 156318,
+   "items": [
+    {
+     "emoji": "😋",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "MORE SMELL",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "clip_path": "/root/.cache/shorts_clips/e7a246b1d6a04f11.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4"
+  },
+  {
+   "say": "Then you chase them, and your dog learns that socks start a game.",
+   "clip_id": 216019,
+   "clip2_id": 4727,
+   "items": [
+    {
+     "emoji": "🏃",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 109819,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "punch": "GAME ON",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/b440d8aa3f149ff2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/50e6d513411c9474.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3f9b9ebe15b0241c.mp4"
+  },
+  {
+   "say": "But a swallowed sock can block a dog's gut, so trade it for a treat instead.",
+   "clip_id": 158935,
+   "clip2_id": 156424,
+   "items": [
+    {
+     "emoji": "🦴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TRADE IT",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/1863c6bcc680bb7f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6de89629ba24b940.mp4"
+  },
+  {
+   "say": "The sock isn't the treasure. You are. That's why your dog keeps stealing your socks.",
+   "clip_id": 326429,
+   "clip2_id": 15305,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "YOU",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/95e9886860b32cde.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4"
+  }
+ ],
+ "credits": []
+}
