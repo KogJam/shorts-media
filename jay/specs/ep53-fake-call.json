@@ -1,0 +1,92 @@
+{
+ "id": "jay-ep53-fake-call",
+ "title": "When Your Fake Phone Call Starts Ringing",
+ "hook": "POV: your fake phone call starts ringing",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 53,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "Your fake phone call just started ringing.",
+   "img": "jay/lib/jay_street_phone_red.png",
+   "key": "ringing",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Dave from accounting is right next to you.",
+   "img": "jay/lib/jay_stranger_sidewalk_faceoff.png",
+   "key": "Dave",
+   "move": "push"
+  },
+  {
+   "say": "Rewind. Dave waves. Small talk incoming.",
+   "img": "jay/lib/stranger_greycoat_jog.png",
+   "key": "small",
+   "move": "pan_r",
+   "sfx": "pop"
+  },
+  {
+   "say": "So you fake a call. Yeah, totally, the meeting.",
+   "img": "jay/lib/jay_street_fake_smile.png",
+   "key": "fake",
+   "move": "push"
+  },
+  {
+   "say": "You go full CEO. Sell everything. Fire Kevin.",
+   "img": "jay/lib/jay_street_proud_smile.png",
+   "key": "CEO",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Then it rings. Your ringtone is a screaming goat.",
+   "img": "jay/lib/jay_street_phone_red.png",
+   "key": "goat",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Bro, who the hell are you talking to? I'm calling you!",
+   "img": "jay/lib/theo_street_yell_phone.png",
+   "key": "hell",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "Dave stares. You whisper: conference call.",
+   "img": "jay/lib/jay_street_sorry_hands.png",
+   "key": "conference",
+   "move": "push"
+  },
+  {
+   "say": "Conference with your imaginary friends, dumbass.",
+   "img": "jay/lib/theo_brickwall_laugh.png",
+   "key": "imaginary",
+   "move": "shake",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "Then you notice: Dave's screen is black. He was faking too.",
+   "img": "jay/lib/jay_stranger_fake_calls.png",
+   "key": "faking",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Next morning, Dave waves. You grab your phone. It rings.",
+   "img": "jay/lib/stranger_greycoat_jog.png",
+   "key": "ringing",
+   "move": "push",
+   "sfx": "pop"
+  }
+ ]
+}
