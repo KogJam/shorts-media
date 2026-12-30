@@ -287,5 +287,27 @@
   "duration_min": 9.57,
   "metricool_id": 488155843,
   "thumbnail": true
+ },
+ {
+  "date": "2026-12-30",
+  "id": "long-2026-12-30-bite",
+  "title": "Why Cats Bite While You Pet Them (+9 Animal Secrets)",
+  "spec": "long/specs/2026-12-30-bite.json",
+  "chapters": [
+   "trend-why-apes-have-no-tails",
+   "trend-why-pandas-dont-hibernate",
+   "trend-how-squirrels-run-down-trees-headfirst",
+   "trend-why-rabbit-teeth-never-stop-growing",
+   "trend-why-elephants-can-snorkel",
+   "trend-why-turtles-cant-leave-their-shells",
+   "trend-why-elephants-fear-bees",
+   "trend-why-dogs-steal-socks",
+   "trend-why-dogs-lick-your-face",
+   "trend-why-cats-bite-when-petted"
+  ],
+  "slot": "2026-12-30T18:07 Europe/Berlin",
+  "duration_min": 9.73,
+  "metricool_id": 494101017,
+  "thumbnail": true
  }
 ]

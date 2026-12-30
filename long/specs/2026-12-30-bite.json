@@ -1,0 +1,605 @@
+{
+ "id": "long-2026-12-30-bite",
+ "title": "Why Cats Bite While You Pet Them (+9 Animal Secrets)",
+ "voice": "bm_lewis",
+ "speed": 1.05,
+ "music": "upbeat",
+ "countdown": true,
+ "thumb_text": "PET… THEN BITE?",
+ "thumb_emoji": "🐱",
+ "intro": [
+  {
+   "say": "A turtle cannot leave its shell. Not even for a second. Because the shell is its own spine.",
+   "q": "turtle close up",
+   "q2": "tortoise walking",
+   "clip": "/root/.cache/shorts_clips/ae1865640b8ad041.mp4",
+   "clip_id": 134454,
+   "clip2": "/root/.cache/shorts_clips/453ac87d37a495ca.mp4",
+   "clip2_id": 67512
+  },
+  {
+   "say": "An elephant that breathes through its trunk out at sea. A dog that steals your socks for a sweet reason. And an ape that lost its tail to one tiny gene.",
+   "q": "elephant swimming",
+   "q2": "dog playing",
+   "clip": "/root/.cache/shorts_clips/bc3a78d6461c61a1.mp4",
+   "clip_id": 119596,
+   "clip2": "/root/.cache/shorts_clips/d6ee2f8c5198123f.mp4",
+   "clip2_id": 138307
+  },
+  {
+   "say": "Here are ten animal secrets, counted down. And number one happens on your couch, maybe tonight. Stay for it.",
+   "q": "cat sofa",
+   "q2": "cat close up",
+   "clip": "/root/.cache/shorts_clips/762c6c4e0ff3b4fe.mp4",
+   "clip_id": 129543,
+   "clip2": "/root/.cache/shorts_clips/95f0c94136297c73.mp4",
+   "clip2_id": 167434
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Why apes have no tails",
+   "scenes": [
+    {
+     "say": "Monkeys have tails. Gorillas, chimps and orangutans do not. And neither do you. So where did the ape tail go?",
+     "q": "monkey tail",
+     "q2": "gorilla",
+     "clip": "/root/.cache/shorts_clips/1e27ddc0b8086576.mp4",
+     "clip_id": 94455,
+     "clip2": "/root/.cache/shorts_clips/19906d9fa7102eca.mp4",
+     "clip2_id": 127736
+    },
+    {
+     "say": "Apes lost their tails about 25 million years ago. For a long time, nobody knew how. Then, in 2024, scientists found the answer hiding in our DNA.",
+     "q": "chimpanzee",
+     "q2": "orangutan",
+     "clip": "/root/.cache/shorts_clips/ba8d71777e136731.mp4",
+     "clip_id": 134320,
+     "clip2": "/root/.cache/shorts_clips/7b3026f6d793c1ee.mp4",
+     "clip2_id": 127591
+    },
+    {
+     "say": "It was a tiny jumping gene, a piece of DNA that copies itself into new places. It landed inside a gene that helps build the tail.",
+     "q": "monkey",
+     "q2": "capuchin monkey",
+     "clip_id": 17644,
+     "clip": "/root/.cache/shorts_clips/2c58eea7586f39e2.mp4",
+     "clip2": "/root/.cache/shorts_clips/6eaca4147933df74.mp4",
+     "clip2_id": 180691
+    },
+    {
+     "say": "When researchers gave mice the same change, some were born with short tails, and some with no tail at all. One small jump, and the tail was gone.",
+     "q": "white mice",
+     "q2": "rat",
+     "clip_id": 65812,
+     "clip": "/root/.cache/shorts_clips/1cf3022ebb04a917.mp4",
+     "clip2": "/root/.cache/shorts_clips/4ab3739f7a535fbd.mp4",
+     "clip2_id": 134352
+    },
+    {
+     "say": "And here is the strange part. Most human babies grow a little tail in the womb. It disappears by about eight weeks, and becomes your tailbone.",
+     "q": "gorilla baby",
+     "q2": "chimpanzee baby",
+     "clip": "/root/.cache/shorts_clips/398bfe052c5b1460.mp4",
+     "clip_id": 131811,
+     "clip2": "/root/.cache/shorts_clips/a815051090ffb601.mp4",
+     "clip2_id": 85379
+    }
+   ]
+  },
+  {
+   "title": "Why pandas don't hibernate",
+   "scenes": [
+    {
+     "say": "Most bears sleep through the winter. Giant pandas never do. And the reason is the food they love most.",
+     "q": "giant panda",
+     "q2": "panda snow",
+     "clip": "/root/.cache/shorts_clips/c4e7900ab984cd59.mp4",
+     "clip_id": 137015,
+     "clip2": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+     "clip2_id": 136771
+    },
+    {
+     "say": "Bamboo is very low in energy. Pandas get only about 20 percent of the energy in it. Meat eaters like lions can get up to 90 percent from a meal.",
+     "q": "panda eating bamboo",
+     "q2": "bamboo forest",
+     "clip": "/root/.cache/shorts_clips/efa2b8771766e1a7.mp4",
+     "clip_id": 81457
+    },
+    {
+     "say": "So a panda eats about 40 pounds of bamboo every single day, and spends up to 16 hours just eating. To grip the stalks, it even has a false thumb, made from a wrist bone.",
+     "q": "giant panda eating",
+     "q2": "panda",
+     "clip_id": 136771,
+     "clip": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+     "clip2": "/root/.cache/shorts_clips/3486162d5cf1d97a.mp4",
+     "clip2_id": 272562
+    },
+    {
+     "say": "Pandas also save energy. A 2015 study found they burn only about 38 percent of the energy of a similar sized animal.",
+     "q": "giant panda",
+     "q2": "panda bear",
+     "clip_id": 235862,
+     "clip": "/root/.cache/shorts_clips/d4d5acd28b0ecbb5.mp4",
+     "clip2": "/root/.cache/shorts_clips/fde5be737e35bfa7.mp4",
+     "clip2_id": 348505
+    },
+    {
+     "say": "But they can never store enough fat for months without food. So when it gets cold, pandas just walk down to warmer slopes.",
+     "q": "giant panda",
+     "q2": "giant panda",
+     "clip_id": 348505,
+     "clip": "/root/.cache/shorts_clips/fde5be737e35bfa7.mp4",
+     "clip2": "/root/.cache/shorts_clips/aca1024bf6b95bd7.mp4",
+     "clip2_id": 136771
+    },
+    {
+     "say": "The next animal has a different winter trick. It runs straight down a tree, head first.",
+     "q": "squirrel tree",
+     "q2": "squirrel",
+     "clip": "/root/.cache/shorts_clips/7ab14d88dcc2beaa.mp4",
+     "clip_id": 3904,
+     "clip2": "/root/.cache/shorts_clips/ec53d4c851d02fc6.mp4",
+     "clip2_id": 2717
+    }
+   ]
+  },
+  {
+   "title": "How squirrels run down trees",
+   "scenes": [
+    {
+     "say": "Watch a squirrel come down a tree. It does not back down slowly. It runs down head first. How?",
+     "q": "squirrel tree",
+     "q2": "squirrel climbing",
+     "clip": "/root/.cache/shorts_clips/4636004598c69baa.mp4",
+     "clip_id": 63677,
+     "clip2": "/root/.cache/shorts_clips/7096c86077ca3989.mp4",
+     "clip2_id": 72444
+    },
+    {
+     "say": "Its back feet can twist around a full 180 degrees. So the head points down, but the back toes point up the trunk.",
+     "q": "squirrel climbing down",
+     "q2": "grey squirrel",
+     "clip": "/root/.cache/shorts_clips/1634262f506ded46.mp4",
+     "clip_id": 27042,
+     "clip2": "/root/.cache/shorts_clips/d9fbd198c551547a.mp4",
+     "clip2_id": 77327
+    },
+    {
+     "say": "Those curved claws hook into the bark like little anchors, and hold it against gravity.",
+     "q": "squirrel bark",
+     "q2": "red squirrel",
+     "clip": "/root/.cache/shorts_clips/b4373ce6a7967579.mp4",
+     "clip_id": 2776,
+     "clip2": "/root/.cache/shorts_clips/3a6ddb83ecad66b3.mp4",
+     "clip2_id": 130413
+    },
+    {
+     "say": "A house cat cannot twist its ankles like that. That is why a cat climbs up a tree just fine, and then gets stuck at the top.",
+     "q": "cat on tree",
+     "q2": "cat branch",
+     "clip_id": 137613,
+     "clip": "/root/.cache/shorts_clips/cc073009524765a3.mp4",
+     "clip2": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+     "clip2_id": 65438
+    },
+    {
+     "say": "But one wild cat can. The margay, a small cat of the rainforest, has ankles that rotate 180 degrees. It walks down trees, just like a squirrel.",
+     "q": "ocelot",
+     "q2": "wildcat",
+     "clip_id": 353437,
+     "clip": "/root/.cache/shorts_clips/267ff9e058b8d789.mp4",
+     "clip2": "/root/.cache/shorts_clips/05b4b80a7083be6a.mp4",
+     "clip2_id": 359040
+    }
+   ]
+  },
+  {
+   "title": "Why rabbit teeth never stop growing",
+   "scenes": [
+    {
+     "say": "A rabbit's front teeth never stop growing. They grow about 3 millimeters every single week, for its whole life.",
+     "q": "rabbit eating",
+     "q2": "rabbit close up",
+     "clip": "/root/.cache/shorts_clips/674a0ab27641104f.mp4",
+     "clip_id": 172613,
+     "clip2": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+     "clip2_id": 120231
+    },
+    {
+     "say": "And there is a secret extra pair. Tiny peg teeth hide right behind the top front teeth. That is one reason rabbits are not rodents at all.",
+     "q": "bunny",
+     "q2": "rabbit",
+     "clip": "/root/.cache/shorts_clips/1215c6d735107e8f.mp4",
+     "clip_id": 141719,
+     "clip2": "/root/.cache/shorts_clips/2a29580b0d0028df.mp4",
+     "clip2_id": 150423
+    },
+    {
+     "say": "The reason for the growing teeth is their food. Grass and hay are tough, and they wear teeth down fast.",
+     "q": "rabbit grass",
+     "q2": "rabbit hay",
+     "clip": "/root/.cache/shorts_clips/cbaa3c28fd32f551.mp4",
+     "clip_id": 175382,
+     "clip2": "/root/.cache/shorts_clips/d45187ab65ed2f7f.mp4",
+     "clip2_id": 142888
+    },
+    {
+     "say": "Rabbits grind their food with a sideways chewing stroke, like a file. So the teeth grow just as fast as they wear away.",
+     "q": "rabbit eating grass",
+     "q2": "hare",
+     "clip_id": 120231,
+     "clip": "/root/.cache/shorts_clips/62968e2829a9c726.mp4",
+     "clip2": "/root/.cache/shorts_clips/cfaf014357a8af39.mp4",
+     "clip2_id": 4553
+    },
+    {
+     "say": "But on soft food alone, the teeth can grow too long, and get sharp points. So for a bunny, hay is the toothbrush.",
+     "q": "pet rabbit",
+     "q2": "bunny eating",
+     "clip": "/root/.cache/shorts_clips/7298d455b10d7236.mp4",
+     "clip_id": 200154,
+     "clip2": "/root/.cache/shorts_clips/0225fd599a4ceb47.mp4",
+     "clip2_id": 204409
+    },
+    {
+     "say": "Next up, the biggest animal on land does something you could never survive. Underwater.",
+     "q": "elephant water",
+     "q2": "elephant",
+     "clip": "/root/.cache/shorts_clips/c71d85cb7491bd85.mp4",
+     "clip_id": 134765,
+     "clip2": "/root/.cache/shorts_clips/2c53e7fef6603c09.mp4",
+     "clip2_id": 134761
+    }
+   ]
+  },
+  {
+   "title": "Why elephants can snorkel",
+   "scenes": [
+    {
+     "say": "Elephants can snorkel, and you cannot. They are strong swimmers, and they hold their trunk up like a breathing tube.",
+     "q": "elephant swimming",
+     "q2": "elephant river",
+     "clip": "/root/.cache/shorts_clips/29103460d84ac0fd.mp4",
+     "clip_id": 81788,
+     "clip2": "/root/.cache/shorts_clips/7c809732391cf090.mp4",
+     "clip2_id": 167124
+    },
+    {
+     "say": "In 2017, one elephant was swept almost 10 miles out to sea off Sri Lanka. It kept breathing through its trunk until the navy brought it back to shore.",
+     "q": "elephant water",
+     "q2": "sea waves",
+     "clip": "/root/.cache/shorts_clips/0be16ae65430bef1.mp4",
+     "clip_id": 215845,
+     "clip2": "/root/.cache/shorts_clips/0a45a08ea6f3176d.mp4",
+     "clip2_id": 138304
+    },
+    {
+     "say": "Human snorkels stop working at about 40 centimeters deep. Any deeper, and the water pressure is too strong for your chest.",
+     "q": "snorkel",
+     "q2": "underwater",
+     "clip": "/root/.cache/shorts_clips/bd20292ce2c95b2b.mp4",
+     "clip_id": 10835,
+     "clip2": "/root/.cache/shorts_clips/69b401a290219c27.mp4",
+     "clip2_id": 244754
+    },
+    {
+     "say": "Elephants have no gap around their lungs. Tough tissue holds the lungs to the chest wall. So even two meters down, the pressure cannot hurt them.",
+     "q": "elephant bathing",
+     "q2": "elephant herd water",
+     "clip": "/root/.cache/shorts_clips/80e831429d2097b2.mp4",
+     "clip_id": 81786,
+     "clip2": "/root/.cache/shorts_clips/d75404caa93701bf.mp4",
+     "clip2_id": 128477
+    },
+    {
+     "say": "Scientists think this goes back to water loving ancestors. About 37 million years ago, one early elephant relative lived a lot like a hippo.",
+     "q": "manatee",
+     "q2": "hippo",
+     "clip": "/root/.cache/shorts_clips/13fdac7ae1e24aba.mp4",
+     "clip_id": 396565,
+     "clip2": "/root/.cache/shorts_clips/14690860f5d71bd2.mp4",
+     "clip2_id": 30126
+    }
+   ]
+  },
+  {
+   "title": "Why turtles can't leave their shells",
+   "scenes": [
+    {
+     "say": "In cartoons, turtles slip out of their shells. In real life, that is impossible. Because the shell is not armor. It is their skeleton.",
+     "q": "turtle",
+     "q2": "tortoise",
+     "clip": "/root/.cache/shorts_clips/f92fab38c169895d.mp4",
+     "clip_id": 35427,
+     "clip2": "/root/.cache/shorts_clips/1176398eb886da69.mp4",
+     "clip2_id": 120388
+    },
+    {
+     "say": "The shell is built from about 60 bones, fused together. The ribs grow wide and flat, and fuse right onto the backbone.",
+     "q": "tortoise shell",
+     "q2": "turtle walking",
+     "clip": "/root/.cache/shorts_clips/7ea68f9980034f12.mp4",
+     "clip_id": 81165
+    },
+    {
+     "say": "Even the shoulder blades sit inside the rib cage. And the plates on top are scutes, made of keratin, like your fingernails.",
+     "q": "turtle shell close up",
+     "q2": "sea turtle",
+     "clip": "/root/.cache/shorts_clips/857295f373a92c2f.mp4",
+     "clip_id": 67511,
+     "clip2": "/root/.cache/shorts_clips/548589e839cdb273.mp4",
+     "clip2_id": 85718
+    },
+    {
+     "say": "The shell has nerves and blood vessels. It grows with the turtle, and it can even feel a touch.",
+     "q": "tortoise eating",
+     "q2": "turtle pond",
+     "clip": "/root/.cache/shorts_clips/a697bfe86e79daf7.mp4",
+     "clip_id": 261582,
+     "clip2": "/root/.cache/shorts_clips/90cded57e55471a6.mp4",
+     "clip2_id": 334198
+    },
+    {
+     "say": "How did it start? A fossil turtle from about 220 million years ago had only the bottom half of a shell. The top came later.",
+     "q": "turtle swimming",
+     "q2": "tortoise close up",
+     "clip": "/root/.cache/shorts_clips/bdee88bffdf49970.mp4",
+     "clip_id": 797
+    },
+    {
+     "say": "The next animal weighs tons. And it runs from something smaller than your thumb.",
+     "q": "african elephant",
+     "q2": "bee",
+     "clip": "/root/.cache/shorts_clips/fd167d5817b5c581.mp4",
+     "clip_id": 126211,
+     "clip2": "/root/.cache/shorts_clips/c47299c8e4161292.mp4",
+     "clip2_id": 219323
+    }
+   ]
+  },
+  {
+   "title": "Why elephants fear bees",
+   "scenes": [
+    {
+     "say": "An elephant can weigh as much as a truck. But it is afraid of bees. Why?",
+     "q": "african elephant",
+     "q2": "elephant herd",
+     "clip": "/root/.cache/shorts_clips/f8e20a5f12ed92fc.mp4",
+     "clip_id": 180699,
+     "clip2": "/root/.cache/shorts_clips/28eb21d48a85d9eb.mp4",
+     "clip2_id": 126213
+    },
+    {
+     "say": "Bees go for the soft spots. They can sting around the eyes, behind the ears, and even inside the trunk.",
+     "q": "bees",
+     "q2": "bee hive",
+     "clip": "/root/.cache/shorts_clips/36126835ef3910aa.mp4",
+     "clip_id": 178049,
+     "clip2": "/root/.cache/shorts_clips/0c9af8f135e2562c.mp4",
+     "clip2_id": 59483
+    },
+    {
+     "say": "Scientists in Kenya played the buzz of angry bees to elephant families. Within 10 seconds, almost half the families ran away. A plain hiss of white noise barely bothered them.",
+     "q": "elephants walking",
+     "q2": "elephant savanna",
+     "clip": "/root/.cache/shorts_clips/92b772ead3217adc.mp4",
+     "clip_id": 361057,
+     "clip2": "/root/.cache/shorts_clips/18488b41d58f2dd4.mp4",
+     "clip2_id": 126210
+    },
+    {
+     "say": "When elephants hear bees, they shake their heads, and give a low rumble. Other elephants that hear that rumble move away too.",
+     "q": "elephant family",
+     "q2": "elephant dust",
+     "clip": "/root/.cache/shorts_clips/25977b74c3bb2a52.mp4",
+     "clip_id": 363512
+    },
+    {
+     "say": "Now farmers use it. They hang beehive fences around their fields. In peak seasons, those fences kept out about 86 percent of elephants.",
+     "q": "honey bees",
+     "q2": "beekeeper",
+     "clip_id": 14384,
+     "clip": "/root/.cache/shorts_clips/7c014ff054bc9c0c.mp4",
+     "clip2": "/root/.cache/shorts_clips/3655d504bdb53884.mp4",
+     "clip2_id": 4816
+    }
+   ]
+  },
+  {
+   "title": "Why dogs steal socks",
+   "scenes": [
+    {
+     "say": "Your dog grabs a sock, and runs. It is not the sock it wants. It is you.",
+     "q": "dog sock",
+     "q2": "dog running",
+     "clip": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+     "clip_id": 251873,
+     "clip2": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4",
+     "clip2_id": 5631
+    },
+    {
+     "say": "Worn socks are soaked in your scent. And a dog's nose is up to 100,000 times more sensitive than yours.",
+     "q": "dog nose",
+     "q2": "dog sniffing",
+     "clip": "/root/.cache/shorts_clips/ba1c1093207ad704.mp4",
+     "clip_id": 109612,
+     "clip2": "/root/.cache/shorts_clips/433b9356fe84a1c4.mp4",
+     "clip2_id": 116041
+    },
+    {
+     "say": "A dog has up to 300 million smell receptors. You have about 6 million.",
+     "q": "dog close up",
+     "q2": "puppy",
+     "clip": "/root/.cache/shorts_clips/0af119a5cea3e194.mp4",
+     "clip_id": 132355,
+     "clip2": "/root/.cache/shorts_clips/f8863cfb501f6df6.mp4",
+     "clip2_id": 26168
+    },
+    {
+     "say": "Worn clothes carry the most of your smell, and socks are easy to grab. Chewing and licking releases even more of it.",
+     "q": "dog chewing",
+     "q2": "dog toy",
+     "clip_id": 77624,
+     "clip": "/root/.cache/shorts_clips/84811c26f620ac9a.mp4",
+     "clip2": "/root/.cache/shorts_clips/cfe54ce1b42adc83.mp4",
+     "clip2_id": 78200
+    },
+    {
+     "say": "Then you chase them, and your dog learns that a sock starts the best game in the house. But a swallowed sock can block a dog's gut, so trade it for a treat.",
+     "q": "dog playing toy",
+     "q2": "happy dog",
+     "clip": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4",
+     "clip_id": 156318,
+     "clip2": "/root/.cache/shorts_clips/f7cef6a291cd4fc0.mp4",
+     "clip2_id": 394371
+    },
+    {
+     "say": "And the next dog habit started long before there were any socks. Back when dogs were still wolves.",
+     "q": "wolf",
+     "q2": "wolf pack",
+     "clip": "/root/.cache/shorts_clips/834c387f8b05d4f3.mp4",
+     "clip_id": 27400,
+     "clip2": "/root/.cache/shorts_clips/2f9d22676f9c313c.mp4",
+     "clip2_id": 65300
+    }
+   ]
+  },
+  {
+   "title": "Why dogs lick your face",
+   "scenes": [
+    {
+     "say": "Why does your dog lick your face? Believe it or not, it started as begging for food.",
+     "q": "dog licking",
+     "q2": "dog face",
+     "clip": "/root/.cache/shorts_clips/eb4fe8df4da96be6.mp4",
+     "clip_id": 132660,
+     "clip2": "/root/.cache/shorts_clips/557197d2bdadff92.mp4",
+     "clip2_id": 178030
+    },
+    {
+     "say": "Wolf pups lick their mother's mouth when she comes back from a hunt. That gets her to bring up food for them. Yes, really.",
+     "q": "wolf pups",
+     "q2": "wolf",
+     "clip": "/root/.cache/shorts_clips/32f46aecb098e8d0.mp4",
+     "clip_id": 65299,
+     "clip2": "/root/.cache/shorts_clips/6c102757c7d6c978.mp4",
+     "clip2_id": 219720
+    },
+    {
+     "say": "Dogs kept the habit. Today it is mostly a way to say hello. Puppies also lick older dogs, to say: relax, I am no threat.",
+     "q": "puppies",
+     "q2": "dogs playing",
+     "clip": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+     "clip_id": 222838,
+     "clip2": "/root/.cache/shorts_clips/9045b7b218535e82.mp4",
+     "clip2_id": 202576
+    },
+    {
+     "say": "But is it just your salty skin? One test salted a knee for 20 dogs. They licked the salty knee no longer than the plain one.",
+     "q": "dog owner",
+     "q2": "golden retriever",
+     "clip": "/root/.cache/shorts_clips/1d80d4af1e35cbcf.mp4",
+     "clip_id": 31100,
+     "clip2": "/root/.cache/shorts_clips/3638d9774cf43cc9.mp4",
+     "clip2_id": 125060
+    },
+    {
+     "say": "Experts think our happy squeals reward it too. So every face lick still says hello, and maybe, feed me.",
+     "q": "happy dog",
+     "q2": "dog puppy",
+     "clip": "/root/.cache/shorts_clips/a65904232712024a.mp4",
+     "clip_id": 19572,
+     "clip2": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+     "clip2_id": 120522
+    },
+    {
+     "say": "And now, number one. A cuddle that suddenly turns into a bite.",
+     "q": "cat",
+     "q2": "cat close up",
+     "clip": "/root/.cache/shorts_clips/9bce14e5081d376e.mp4",
+     "clip_id": 202831
+    }
+   ]
+  },
+  {
+   "title": "Why cats bite while you pet them",
+   "scenes": [
+    {
+     "say": "You are petting your cat. It is purring. And then, out of nowhere, it bites you. This is so common, it even has a name: petting induced aggression.",
+     "q": "stroking cat",
+     "q2": "cat purring",
+     "clip_id": 128026,
+     "clip": "/root/.cache/shorts_clips/0e1241c5daf6e0a8.mp4",
+     "clip2": "/root/.cache/shorts_clips/736a8b40553debb2.mp4",
+     "clip2_id": 213865
+    },
+    {
+     "say": "Most of the time, the petting got too intense, or just went on too long. What felt nice at first becomes too much.",
+     "q": "cat lap",
+     "q2": "cat sofa",
+     "clip": "/root/.cache/shorts_clips/302b199864579645.mp4",
+     "clip_id": 210511,
+     "clip2": "/root/.cache/shorts_clips/968fc85b8d543409.mp4",
+     "clip2_id": 210523
+    },
+    {
+     "say": "But your cat warns you first. Watch the tail. A twitch means stop. Then the ears pull back, and the pupils get big.",
+     "q": "cat tail",
+     "q2": "cat eyes",
+     "clip": "/root/.cache/shorts_clips/28fdcf0c49e3b92f.mp4",
+     "clip_id": 48578,
+     "clip2": "/root/.cache/shorts_clips/b31173287384f212.mp4",
+     "clip2_id": 95091
+    },
+    {
+     "say": "The skin on the back can ripple. And even the purring can stop, just before the bite.",
+     "q": "cat close up",
+     "q2": "angry cat",
+     "clip": "/root/.cache/shorts_clips/03f5d59d5534433f.mp4",
+     "clip_id": 167029,
+     "clip2": "/root/.cache/shorts_clips/5457e2f9ad157890.mp4",
+     "clip2_id": 130424
+    },
+    {
+     "say": "Most cats like short pets on the head and face, not the belly or the tail. Their cheeks and chin carry scent glands, which is why they rub their faces on you.",
+     "q": "cat portrait",
+     "q2": "cat",
+     "clip_id": 94580,
+     "clip": "/root/.cache/shorts_clips/462608bf5fdf1811.mp4",
+     "clip2": "/root/.cache/shorts_clips/28fb77b0a89daeab.mp4",
+     "clip2_id": 129459
+    },
+    {
+     "say": "So keep it short, stop at the first warning sign, and your cat will not bite the hand that pets it.",
+     "q": "cat relaxing",
+     "q2": "kitten",
+     "clip": "/root/.cache/shorts_clips/5fc9d0793b46ecf3.mp4",
+     "clip_id": 39009,
+     "clip2": "/root/.cache/shorts_clips/d2f75bd443d03f8c.mp4",
+     "clip2_id": 3740
+    }
+   ]
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, which one surprised you most? The squirrel's backwards feet, the snorkeling elephant, or the cat that bites mid cuddle? Tell me in the comments.",
+   "q": "animals wildlife",
+   "q2": "squirrel",
+   "clip": "/root/.cache/shorts_clips/9c5523d633172451.mp4",
+   "clip_id": 120739,
+   "clip2": "/root/.cache/shorts_clips/a27954f93b9d46e4.mp4",
+   "clip2_id": 327101
+  },
+  {
+   "say": "And if you want more animal secrets explained, subscribe. There is a new one every few days. Thanks for watching.",
+   "q": "kitten",
+   "q2": "wildlife",
+   "clip": "/root/.cache/shorts_clips/d255cfa2cbee1a0a.mp4",
+   "clip_id": 4216,
+   "clip2": "/root/.cache/shorts_clips/59386bbe10f3396f.mp4",
+   "clip2_id": 65438
+  }
+ ]
+}
