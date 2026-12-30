@@ -1,0 +1,201 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "u_5zxqd0533a (Pixabay): https://pixabay.com/videos/id-156317/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111254/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "Orun123 (Pixabay): https://pixabay.com/videos/id-113802/",
+  "blackstone01 (Pixabay): https://pixabay.com/videos/id-219661/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-229565/",
+  "seanlee95 (Pixabay): https://pixabay.com/videos/id-31100/",
+  "Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-47892/",
+  "u_5zxqd0533a (Pixabay): https://pixabay.com/videos/id-156318/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-14869/",
+  "LEONFINDEL (Pixabay): https://pixabay.com/videos/id-168077/",
+  "Edward_Everidge (Pixabay): https://pixabay.com/videos/id-111250/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-15305/",
+  "vistagrandy (Pixabay): https://pixabay.com/videos/id-132645/",
+  "gammeholton84 (Pixabay): https://pixabay.com/videos/id-77626/",
+  "naveensharma98435 (Pixabay): https://pixabay.com/videos/id-210733/",
+  "sharkolot (Pixabay): https://pixabay.com/videos/id-120522/",
+  "LEONFINDEL (Pixabay): https://pixabay.com/videos/id-47312/"
+ ],
+ "id": "trend-talking-button-dogs",
+ "hook": "Do button dogs get it?",
+ "title": "Do Talking Button Dogs Understand? Scientists Tested It #shorts",
+ "description": "Those viral dogs pressing soundboard buttons got tested by UC San Diego scientists (PLOS ONE, 2024). Dogs responded appropriately to words like \"play\" and \"outside\" whether the word was spoken or played from a button, and whether their owner or a stranger pressed it.\n\nFollow for what's trending, explained!\n\n#dogs #dogtraining #animalfacts #science #shorts",
+ "tags": [
+  "dogs",
+  "talking dog buttons",
+  "dog soundboard",
+  "do dogs understand words",
+  "dog science",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Do dogs with talking buttons really understand them?",
+   "clip_id": 156317,
+   "clip2_id": 111254,
+   "items": [
+    {
+     "emoji": "🐶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f02cad0bdc3b4a84.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/912e52d478e6d395.mp4"
+  },
+  {
+   "say": "For some words, yes. Scientists actually tested it.",
+   "clip_id": 251873,
+   "clip2_id": 113802,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TESTED",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c50b62f59bbd22d9.mp4"
+  },
+  {
+   "say": "Researchers visited 30 dogs at home, and 29 more owners ran the test themselves.",
+   "clip_id": 219661,
+   "clip2_id": 229565,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 30,
+    "suffix": "",
+    "label": "DOGS VISITED",
+    "y": 0.55,
+    "prefix": ""
+   },
+   "clip_path": "/root/.cache/shorts_clips/a33ca1c1333d0de8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dd7f69e3bcd88bc7.mp4"
+  },
+  {
+   "say": "Someone pressed buttons like play or outside, then filmed what the dog did.",
+   "clip_id": 31100,
+   "clip2_id": 47892,
+   "items": [
+    {
+     "emoji": "🔘",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 156318,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/1d80d4af1e35cbcf.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c0423a8be6ad2aa5.mp4",
+   "inset_path": "/root/.cache/shorts_clips/aa5ab1d3bf3e7d71.mp4"
+  },
+  {
+   "say": "The dogs reacted to the right word, even when a stranger pressed the button.",
+   "clip_id": 14869,
+   "clip2_id": 168077,
+   "items": [
+    {
+     "emoji": "🕵️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STRANGER",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/39be2e0ca5063b24.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fac1a4f06ddc64c5.mp4"
+  },
+  {
+   "say": "Spoken out loud or played from a button, it made no difference.",
+   "clip_id": 111250,
+   "clip2_id": 15305,
+   "items": [
+    {
+     "emoji": "🗣️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 132645,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/5f379238ea441c89.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "inset_path": "/root/.cache/shorts_clips/3cc5e13239d81610.mp4"
+  },
+  {
+   "say": "So it wasn't just their owner's hints. The word itself mattered.",
+   "clip_id": 77626,
+   "clip2_id": 210733,
+   "items": [
+    {
+     "emoji": "💡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "THE WORD",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/c91290a448618a02.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b9ca56ad9fc4e7b8.mp4"
+  },
+  {
+   "say": "At least for play and outside, they really do. That's the truth about talking button dogs.",
+   "clip_id": 120522,
+   "clip2_id": 47312,
+   "items": [
+    {
+     "emoji": "🎾",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ec921b854af7a813.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9080db06c1a23879.mp4"
+  }
+ ]
+}

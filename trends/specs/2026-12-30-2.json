@@ -1,0 +1,192 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-why-bears-toss-salmon",
+ "hook": "Why toss a fresh fish?",
+ "title": "Why Bears Throw Away Half-Eaten Salmon (They Want the Fat) #shorts",
+ "description": "When salmon are plentiful, brown bears \"high-grade\" their bites: they eat the fattiest parts like skin, eggs and brains first and leave the rest to scavengers (U.S. Fish & Wildlife Service). A big male on Kodiak can eat around 30 salmon a day and gain about 6 pounds a day before winter.\n\nFollow for what's trending, explained!\n\n#bears #salmon #animalfacts #wildlife #shorts",
+ "tags": [
+  "bears",
+  "brown bear",
+  "bears eating salmon",
+  "why bears waste salmon",
+  "fat bear",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do bears toss away salmon they've barely eaten?",
+   "clip_id": 930,
+   "clip2_id": 43108,
+   "items": [
+    {
+     "emoji": "🐟",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9ffc70c6459991ba.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9e1617e40c128f42.mp4"
+  },
+  {
+   "say": "Because they're picky, and they go straight for the fattiest bites.",
+   "clip_id": 192078,
+   "clip2_id": 172598,
+   "items": [
+    {
+     "emoji": "🐻",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "PICKY",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/2d811952f9cd4fb7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b34e48e5a517efba.mp4"
+  },
+  {
+   "say": "The skin, the eggs and the brain are packed with fat and protein.",
+   "clip_id": 413,
+   "clip2_id": 931,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FAT",
+   "punch_y": 0.66,
+   "punch_delay": 2.8,
+   "clip_path": "/root/.cache/shorts_clips/f000185e40e98e32.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/e3711bf88f723417.mp4"
+  },
+  {
+   "say": "At the peak of the salmon run, a big male can eat about 30 salmon a day.",
+   "clip_id": 313965,
+   "clip2_id": 43109,
+   "items": [
+    {
+     "emoji": "🍽️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 30,
+    "suffix": "",
+    "label": "SALMON A DAY",
+    "y": 0.55,
+    "prefix": ""
+   },
+   "inset_id": 931,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/0321f9f68c317d3c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7c9df1fc2fc2a54c.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e3711bf88f723417.mp4"
+  },
+  {
+   "say": "That's around 80 to 90 pounds of food, every single day.",
+   "clip_id": 180819,
+   "clip2_id": 217745,
+   "items": [
+    {
+     "emoji": "⚖️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 90,
+    "suffix": " LBS",
+    "label": "FOOD A DAY",
+    "y": 0.55,
+    "prefix": ""
+   },
+   "clip_path": "/root/.cache/shorts_clips/87f2015babbaa71b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/306ccee55e515839.mp4"
+  },
+  {
+   "say": "And a bear can put on about 6 pounds of body weight per day.",
+   "clip_id": 198545,
+   "clip2_id": 180696,
+   "items": [
+    {
+     "emoji": "📈",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "+6 LBS",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "inset_id": 930,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/40fa30d25453b82f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1fd783ff6ad44870.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9ffc70c6459991ba.mp4"
+  },
+  {
+   "say": "The leftovers aren't wasted. Scavengers clean up the rest.",
+   "clip_id": 203047,
+   "clip2_id": 208239,
+   "items": [
+    {
+     "emoji": "🐦‍⬛",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1b28bde50d27c0ea.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/a16f394f45d56fe3.mp4"
+  },
+  {
+   "say": "That fat has to last all winter in the den. That's why bears toss salmon they've barely eaten.",
+   "clip_id": 180696,
+   "clip2_id": 192078,
+   "items": [
+    {
+     "emoji": "❄️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ALL WINTER",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/1fd783ff6ad44870.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2d811952f9cd4fb7.mp4"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-ducks-sleep-one-eye-open",
+ "hook": "One eye always open?",
+ "title": "Why Ducks Sleep With One Eye Open (The Edge Duck Keeps Watch) #shorts",
+ "description": "Ducks can sleep with half their brain at a time. In a famous 1999 Nature study, mallards at the ends of a row slept with one eye open about 150% more than ducks in the middle, and kept the open eye facing away from the group 86% of the time.\n\nFollow for what's trending, explained!\n\n#ducks #birds #animalfacts #sleep #shorts",
+ "tags": [
+  "ducks",
+  "ducks sleep one eye open",
+  "unihemispheric sleep",
+  "bird facts",
+  "mallard",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do ducks sleep with one eye open?",
+   "clip_id": 89108,
+   "clip2_id": 250253,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/20d2792f73fb09f0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d212e969946b9174.mp4"
+  },
+  {
+   "say": "Because half of their brain stays awake while the other half sleeps.",
+   "clip_id": 117465,
+   "clip2_id": 219124,
+   "items": [
+    {
+     "emoji": "🧠",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "HALF AWAKE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 250253,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/d778497984327069.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/24b35df3c5c7e259.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d212e969946b9174.mp4"
+  },
+  {
+   "say": "Scientists filmed mallard ducks sleeping side by side in a row.",
+   "clip_id": 217551,
+   "clip2_id": 150161,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/3133369fa88947de.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ec76432ba35ee4ba.mp4"
+  },
+  {
+   "say": "The ducks on the ends slept with one eye open far more than the ducks in the middle.",
+   "clip_id": 167970,
+   "clip2_id": 109446,
+   "items": [
+    {
+     "emoji": "↔️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 150,
+    "suffix": "%",
+    "label": "MORE ONE-EYED SLEEP",
+    "y": 0.55,
+    "prefix": ""
+   },
+   "clip_path": "/root/.cache/shorts_clips/59366acc0bdcd37b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d9c9e85b86ebab60.mp4"
+  },
+  {
+   "say": "And 86 percent of the time, that open eye faced away from the group.",
+   "clip_id": 119732,
+   "clip2_id": 111557,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 86,
+    "suffix": "%",
+    "label": "EYE FACING OUT",
+    "y": 0.55,
+    "prefix": ""
+   },
+   "clip_path": "/root/.cache/shorts_clips/417ded31b30fd608.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1339caa336e94933.mp4"
+  },
+  {
+   "say": "It's watching for foxes and other predators sneaking up.",
+   "clip_id": 273307,
+   "clip2_id": 319743,
+   "items": [
+    {
+     "emoji": "🦊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "PREDATORS",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "inset_id": 287503,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/246faa0326f25c9f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3697d0f2944e7118.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9ea614d9874c825e.mp4"
+  },
+  {
+   "say": "When scientists played a video of an attack, the half-asleep ducks escaped quickly.",
+   "clip_id": 186184,
+   "clip2_id": 216525,
+   "items": [
+    {
+     "emoji": "🚨",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ESCAPE",
+   "punch_y": 0.66,
+   "punch_delay": 3.0,
+   "clip_path": "/root/.cache/shorts_clips/8129971ffc61c8f1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8f17c665ffba7867.mp4"
+  },
+  {
+   "say": "The edge duck is the night guard. That's why ducks sleep with one eye open.",
+   "clip_id": 139285,
+   "clip2_id": 114437,
+   "items": [
+    {
+     "emoji": "🌙",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NIGHT GUARD",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/a7be0c8cef251418.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/25f5f77026f50f39.mp4"
+  }
+ ]
+}
