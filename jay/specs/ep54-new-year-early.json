@@ -1,0 +1,91 @@
+{
+ "id": "jay-ep54-new-year-early",
+ "title": "When You Yell Happy New Year A Minute Early",
+ "hook": "POV: you yelled Happy New Year too early",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 54,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "You just yelled Happy New Year. At eleven fifty-nine.",
+   "img": "jay/lib/jay_party_fakelaugh.png",
+   "key": "screamed",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Thirty people stare. Total silence.",
+   "img": "jay/lib/party_guests_stare_frog.png",
+   "key": "silence",
+   "move": "push"
+  },
+  {
+   "say": "Your phone is a minute fast. Like your mouth.",
+   "img": "jay/lib/jay_panic_livingroom.png",
+   "key": "fast",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "Bro started the new year alone. Time-traveling clown!",
+   "img": "jay/lib/theo_party_spill_laugh.png",
+   "key": "clown",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "You call it a practice round. Nobody asked.",
+   "img": "jay/lib/jay_party_hands_up_frog.png",
+   "key": "practice",
+   "move": "pan_l"
+  },
+  {
+   "say": "Even the dog leaves the room.",
+   "img": "jay/lib/dog_judging_leave.png",
+   "key": "dog",
+   "move": "pan_r"
+  },
+  {
+   "say": "Longest fifty seconds of your fucking life.",
+   "img": "jay/lib/jay_party_nervous_nod.png",
+   "key": "fucking",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "Midnight. You whisper happy new year like an apology.",
+   "img": "jay/lib/jay_party_scheme_hands.png",
+   "key": "apology",
+   "move": "push"
+  },
+  {
+   "say": "Then Theo checks. The TV was a minute slow. You were right.",
+   "img": "jay/lib/theo_party_yell_card.png",
+   "key": "right",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Still a clown though, dumbass.",
+   "img": "jay/lib/theo_party_evil_grin.png",
+   "key": "clown",
+   "move": "shake",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "So next year, you yell it a minute early. Just to be safe.",
+   "img": "jay/lib/jay_party_fakelaugh.png",
+   "key": "early",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
