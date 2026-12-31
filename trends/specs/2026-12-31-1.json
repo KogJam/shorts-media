@@ -1,0 +1,199 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-dogs-scared-of-fireworks",
+ "hook": "Why dogs panic at midnight",
+ "title": "Why Dogs Are Terrified of Fireworks (They Hear What You Can't) #shorts",
+ "description": "Nearly half of dogs in one big UK study were afraid of fireworks. Dogs hear up to about 45,000 Hz, far above our limit, and can pick up sounds from about four times farther away, so every bang hits harder.\n\nFollow for what's trending, explained!\n\n#dogs #fireworks #newyearseve #animalfacts #shorts",
+ "tags": [
+  "dogs",
+  "dogs scared of fireworks",
+  "fireworks",
+  "new years eve",
+  "dog hearing",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are so many dogs terrified of fireworks?",
+   "clip_id": 382351,
+   "clip2_id": 210733,
+   "items": [
+    {
+     "emoji": "🎆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/2c9a04b80f4654c5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b9ca56ad9fc4e7b8.mp4"
+  },
+  {
+   "say": "In one big UK study, owners said 49 percent of dogs feared fireworks.",
+   "clip_id": 251873,
+   "clip2_id": 15305,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "%",
+    "y": 0.55,
+    "value": 49,
+    "label": "OF DOGS AFRAID"
+   },
+   "clip_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4"
+  },
+  {
+   "say": "Part of the reason is their ears. Dogs hear sounds up to about 45,000 hertz.",
+   "clip_id": 233673,
+   "clip2_id": 110228,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": " Hz",
+    "y": 0.55,
+    "value": 45000,
+    "label": "DOG HEARING"
+   },
+   "inset_id": 201955,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/3348994982051385.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5ff6fbabc5c78285.mp4",
+   "inset_path": "/root/.cache/shorts_clips/cb49c574ceb7a318.mp4"
+  },
+  {
+   "say": "Our hearing stops near 23,000, so dogs hear crackles we miss.",
+   "clip_id": 185938,
+   "clip2_id": 237988,
+   "items": [
+    {
+     "emoji": "🔊",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "WE MISS IT",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/467c76f51b33b715.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7b9dc2cda34d0554.mp4"
+  },
+  {
+   "say": "They can also hear sounds from about four times farther away than we can.",
+   "clip_id": 157288,
+   "clip2_id": 383848,
+   "items": [
+    {
+     "emoji": "📡",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "x",
+    "y": 0.55,
+    "value": 4,
+    "label": "FARTHER AWAY"
+   },
+   "clip_path": "/root/.cache/shorts_clips/d5898adc6f30b662.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/641e4871e7bdcf5c.mp4"
+  },
+  {
+   "say": "So fireworks across town still reach them loud and clear.",
+   "clip_id": 32826,
+   "clip2_id": 134017,
+   "items": [
+    {
+     "emoji": "💥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "LOUD",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/3dde9d73d8d21818.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6e96a4276254a98d.mp4"
+  },
+  {
+   "say": "And every bang comes without warning, so a dog can't tell it's harmless.",
+   "clip_id": 210733,
+   "clip2_id": 237988,
+   "items": [
+    {
+     "emoji": "⚠️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO WARNING",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "inset_id": 187509,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/b9ca56ad9fc4e7b8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7b9dc2cda34d0554.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9dece793f596c32e.mp4"
+  },
+  {
+   "say": "Tonight, keep them inside with the curtains closed. That's why so many dogs are terrified of fireworks.",
+   "clip_id": 15305,
+   "clip2_id": 382351,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "KEEP THEM IN",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/9c94f5d291df4672.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2c9a04b80f4654c5.mp4"
+  }
+ ]
+}

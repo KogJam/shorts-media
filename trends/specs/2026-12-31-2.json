@@ -1,0 +1,218 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "kumbalasuthuvom (Pixabay): https://pixabay.com/videos/id-42364/",
+  "Krimker (Pixabay): https://pixabay.com/videos/id-300931/",
+  "BellCan68 (Pixabay): https://pixabay.com/videos/id-342472/",
+  "ChristianBodhi (Pixabay): https://pixabay.com/videos/id-138891/",
+  "BlenderTimer (Pixabay): https://pixabay.com/videos/id-117804/",
+  "BellCan68 (Pixabay): https://pixabay.com/videos/id-342468/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-228691/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-222344/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-83879/",
+  "Engin_Akyurt (Pixabay): https://pixabay.com/videos/id-228691/",
+  "ChristianBodhi (Pixabay): https://pixabay.com/videos/id-138891/",
+  "BellCan68 (Pixabay): https://pixabay.com/videos/id-342464/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-68405/",
+  "Alexas_Fotos (Pixabay): https://pixabay.com/videos/id-372799/",
+  "IMZ36 (Pixabay): https://pixabay.com/videos/id-25829/",
+  "ChristianBodhi (Pixabay): https://pixabay.com/videos/id-138891/",
+  "Krimker (Pixabay): https://pixabay.com/videos/id-300931/",
+  "Kmeel_com (Pixabay): https://pixabay.com/videos/id-134017/"
+ ],
+ "id": "trend-birds-flee-new-years-fireworks",
+ "hook": "Why birds flee at midnight",
+ "title": "Why Birds Take Off at Midnight on New Year's (Radar Caught It) #shorts",
+ "description": "Weather radar in the Netherlands showed thousands of birds taking flight minutes after midnight on New Year's, climbing to about 500 m. A newer study found 1,000 times more birds in the air near fireworks than on a normal night.\n\nFollow for what's trending, explained!\n\n#birds #fireworks #newyearseve #geese #shorts",
+ "tags": [
+  "birds",
+  "fireworks",
+  "new years eve",
+  "geese",
+  "bird radar",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do birds take off at midnight on New Year's?",
+   "clip_id": 42364,
+   "clip2_id": 300931,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/287ed81b1adca133.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f424203bdea2e539.mp4"
+  },
+  {
+   "say": "Fireworks. Dutch weather radar caught thousands of birds rising minutes after midnight.",
+   "clip_id": 342472,
+   "clip2_id": 138891,
+   "items": [
+    {
+     "emoji": "📡",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "RADAR",
+   "punch_y": 0.66,
+   "punch_delay": 2.0,
+   "inset_id": 117804,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/0b6854e5ddee58cc.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c15948698b625355.mp4",
+   "inset_path": "/root/.cache/shorts_clips/016f6f2566f8a9ac.mp4"
+  },
+  {
+   "say": "They climbed as high as 500 meters into the dark sky.",
+   "clip_id": 342468,
+   "clip2_id": 228691,
+   "items": [
+    {
+     "emoji": "⬆️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": " m",
+    "y": 0.55,
+    "value": 500,
+    "label": "HIGH IN THE DARK"
+   },
+   "clip_path": "/root/.cache/shorts_clips/a620b32064467c5b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/67bb16861129a083.mp4"
+  },
+  {
+   "say": "Most were geese and ducks that had been sleeping on lakes.",
+   "clip_id": 222344,
+   "clip2_id": 83879,
+   "items": [
+    {
+     "emoji": "🦆",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "WOKEN UP",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/3ffdbe8383b9f018.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/0c5ffe524a4175be.mp4"
+  },
+  {
+   "say": "Near fireworks, 1,000 times more birds fly than on a normal night.",
+   "clip_id": 228691,
+   "clip2_id": 138891,
+   "items": [
+    {
+     "emoji": "🎆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "x",
+    "y": 0.55,
+    "value": 1000,
+    "label": "MORE BIRDS IN THE AIR"
+   },
+   "clip_path": "/root/.cache/shorts_clips/67bb16861129a083.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c15948698b625355.mp4"
+  },
+  {
+   "say": "Tracked geese flew up to 150 meters higher than usual.",
+   "clip_id": 342464,
+   "clip2_id": 68405,
+   "items": [
+    {
+     "emoji": "🪿",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": " m",
+    "y": 0.55,
+    "value": 150,
+    "label": "HIGHER THAN USUAL"
+   },
+   "clip_path": "/root/.cache/shorts_clips/a9fc387379df259b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9cc483df9d6c8881.mp4"
+  },
+  {
+   "say": "Then they fed 10 percent longer for almost two weeks.",
+   "clip_id": 372799,
+   "clip2_id": 25829,
+   "items": [
+    {
+     "emoji": "🌾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "CATCHING UP",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/a04ae8b60317dd35.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f3d06ec046c300b4.mp4"
+  },
+  {
+   "say": "Even 10 kilometers away, ten times more birds are flying. That's why birds take off at midnight on New Year's.",
+   "clip_id": 138891,
+   "clip2_id": 300931,
+   "items": [
+    {
+     "emoji": "🌙",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "10 KM AWAY",
+   "punch_y": 0.66,
+   "punch_delay": 0.6,
+   "inset_id": 134017,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/c15948698b625355.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f424203bdea2e539.mp4",
+   "inset_path": "/root/.cache/shorts_clips/6e96a4276254a98d.mp4"
+  }
+ ]
+}

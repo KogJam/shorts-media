@@ -1,0 +1,188 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-squirrels-flick-tails",
+ "hook": "That tail is a warning",
+ "title": "Why Squirrels Flick Their Tails (Some Even Heat Them Up) #shorts",
+ "description": "Squirrels flag their tails to tell snakes they've been spotted. California ground squirrels even pump warm blood into their tails when facing rattlesnakes, which sense heat, and robot-squirrel tests showed the hot tail puts the snake on defense.\n\nFollow for what's trending, explained!\n\n#squirrels #snakes #animalfacts #wildlife #shorts",
+ "tags": [
+  "squirrels",
+  "squirrel tail",
+  "ground squirrel",
+  "rattlesnake",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do squirrels flick their tails?",
+   "clip_id": 197966,
+   "clip2_id": 130413,
+   "items": [
+    {
+     "emoji": "🐿️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b47c932730ac2afb.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/3a6ddb83ecad66b3.mp4"
+  },
+  {
+   "say": "Often it's a message for a snake: I see you.",
+   "clip_id": 215069,
+   "clip2_id": 111137,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "I SEE YOU",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/c2e38e0f18dbb7f9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/4506ebb55ab34d28.mp4"
+  },
+  {
+   "say": "California ground squirrels wave their tails at rattlesnakes, right in front of them.",
+   "clip_id": 306789,
+   "clip2_id": 379274,
+   "items": [
+    {
+     "emoji": "🐍",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 111137,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/c3717e02ff77af2c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d232e254b888f83a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/4506ebb55ab34d28.mp4"
+  },
+  {
+   "say": "But against rattlesnakes, the tail has a secret. It heats up.",
+   "clip_id": 147443,
+   "clip2_id": 3904,
+   "items": [
+    {
+     "emoji": "🔥",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IT HEATS UP",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "inset_id": 4921,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/507d37d0c8020bf0.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7ab14d88dcc2beaa.mp4",
+   "inset_path": "/root/.cache/shorts_clips/545fea103967627c.mp4"
+  },
+  {
+   "say": "They pump warm blood into it, up to about 82 degrees Fahrenheit.",
+   "clip_id": 130413,
+   "clip2_id": 72444,
+   "items": [
+    {
+     "emoji": "🌡️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "°F",
+    "y": 0.55,
+    "value": 82,
+    "label": "HOT TAIL"
+   },
+   "clip_path": "/root/.cache/shorts_clips/3a6ddb83ecad66b3.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7096c86077ca3989.mp4"
+  },
+  {
+   "say": "Rattlesnakes sense heat with special pits on their face, so to them, the tail glows.",
+   "clip_id": 111137,
+   "clip2_id": 379273,
+   "items": [
+    {
+     "emoji": "✨",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "IT GLOWS",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/4506ebb55ab34d28.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d685d738a340d32b.mp4"
+  },
+  {
+   "say": "Scientists tested robot squirrels. With a heated tail, rattlesnakes coiled up and rattled.",
+   "clip_id": 2717,
+   "clip2_id": 379274,
+   "items": [
+    {
+     "emoji": "🤖",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ON DEFENSE",
+   "punch_y": 0.66,
+   "punch_delay": 3.4,
+   "clip_path": "/root/.cache/shorts_clips/ec53d4c851d02fc6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d232e254b888f83a.mp4"
+  },
+  {
+   "say": "Rattlesnakes hunt squirrel pups, so the tail says back off. That's why squirrels flick their tails.",
+   "clip_id": 215069,
+   "clip2_id": 197966,
+   "items": [
+    {
+     "emoji": "✋",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BACK OFF",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/c2e38e0f18dbb7f9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b47c932730ac2afb.mp4"
+  }
+ ]
+}
