@@ -1,0 +1,204 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "jeffreygustin77 (Pixabay): https://pixabay.com/videos/id-98825/",
+  "11352507 (Pixabay): https://pixabay.com/videos/id-116041/",
+  "11352507 (Pixabay): https://pixabay.com/videos/id-116041/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-237987/",
+  "DigitalDreamer (Pixabay): https://pixabay.com/videos/id-171547/",
+  "tahagem_nin (Pixabay): https://pixabay.com/videos/id-180682/",
+  "chayka1270 (Pixabay): https://pixabay.com/videos/id-9492/",
+  "Zethian (Pixabay): https://pixabay.com/videos/id-197226/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-103275/",
+  "goutamdasg6 (Pixabay): https://pixabay.com/videos/id-222837/",
+  "jeffreygustin77 (Pixabay): https://pixabay.com/videos/id-98823/",
+  "Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-5631/",
+  "naveensharma98435 (Pixabay): https://pixabay.com/videos/id-210733/",
+  "brixiv (Pixabay): https://pixabay.com/videos/id-251873/",
+  "seanlee95 (Pixabay): https://pixabay.com/videos/id-31100/",
+  "iddea_photo (Pixabay): https://pixabay.com/videos/id-229565/",
+  "goutamdasg6 (Pixabay): https://pixabay.com/videos/id-222838/",
+  "moshehar (Pixabay): https://pixabay.com/videos/id-108132/"
+ ],
+ "id": "trend-dog-puppy-eyes-muscle",
+ "hook": "Dogs grew a new face muscle",
+ "title": "Why Dogs Make Puppy Eyes (Wolves Can't Do It) #shorts",
+ "description": "Dogs have a muscle that lifts the inner eyebrow, and a 2019 study found it was almost completely missing in wolves. That brow lift makes a dog's eyes look bigger, and shelter dogs that did it more were adopted sooner.\n\nFollow for what's trending, explained!\n\n#dogs #puppyeyes #doglovers #animalfacts #shorts",
+ "tags": [
+  "dogs",
+  "puppy eyes",
+  "puppy dog eyes",
+  "dog eyebrows",
+  "dogs vs wolves",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why do dogs make puppy eyes at you?",
+   "clip_id": 98825,
+   "clip2_id": 116041,
+   "items": [
+    {
+     "emoji": "🥺",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/b4e15090c3c57094.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/433b9356fe84a1c4.mp4"
+  },
+  {
+   "say": "Dogs have a tiny muscle that lifts the inner eyebrow. Wolves almost don't.",
+   "clip_id": 116041,
+   "clip2_id": 237987,
+   "items": [
+    {
+     "emoji": "🐕",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "EYEBROW MUSCLE",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "inset_id": 171547,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/433b9356fe84a1c4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f25946e4b7796c45.mp4",
+   "inset_path": "/root/.cache/shorts_clips/d9417abc93bc19a5.mp4"
+  },
+  {
+   "say": "In a 2019 study, scientists found it in all 6 dogs they checked.",
+   "clip_id": 180682,
+   "clip2_id": 9492,
+   "items": [
+    {
+     "emoji": "🔬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": " of 6",
+    "y": 0.55,
+    "value": 6,
+    "label": "DOGS HAD IT"
+   },
+   "clip_path": "/root/.cache/shorts_clips/667ff37abd5038c8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/907bb35f14a00a2c.mp4"
+  },
+  {
+   "say": "But in the wolves, it was almost completely missing.",
+   "clip_id": 197226,
+   "clip2_id": 103275,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "MISSING",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/6dfeddc22936c941.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/378c2f8549a90786.mp4"
+  },
+  {
+   "say": "Lifting that brow makes the eyes look bigger, like a baby's, or a sad face.",
+   "clip_id": 222837,
+   "clip2_id": 98823,
+   "items": [
+    {
+     "emoji": "👀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 5631,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/9822c9df126c7021.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d79a7fbf9b4ec8ab.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ef698eb84b27585c.mp4"
+  },
+  {
+   "say": "And it works. In a shelter study, dogs that raised their brows more got adopted sooner.",
+   "clip_id": 210733,
+   "clip2_id": 251873,
+   "items": [
+    {
+     "emoji": "🏠",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ADOPTED SOONER",
+   "punch_y": 0.66,
+   "punch_delay": 3.2,
+   "clip_path": "/root/.cache/shorts_clips/b9ca56ad9fc4e7b8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b3125a4409cd61fa.mp4"
+  },
+  {
+   "say": "Dogs mostly do it when a person is looking at them.",
+   "clip_id": 31100,
+   "clip2_id": 229565,
+   "items": [
+    {
+     "emoji": "👤",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/1d80d4af1e35cbcf.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dd7f69e3bcd88bc7.mp4"
+  },
+  {
+   "say": "Scientists think thousands of years with us shaped a face we can't resist. That's why dogs make puppy eyes.",
+   "clip_id": 222838,
+   "clip2_id": 108132,
+   "items": [
+    {
+     "emoji": "❤️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "CAN'T RESIST",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/2349fce21dc49007.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6e13de44543af94e.mp4"
+  }
+ ]
+}

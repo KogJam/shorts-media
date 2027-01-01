@@ -1,0 +1,204 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "Hiten458 (Pixabay): https://pixabay.com/videos/id-143040/",
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-343653/",
+  "Shravan1991 (Pixabay): https://pixabay.com/videos/id-206294/",
+  "Mehul_photography_15 (Pixabay): https://pixabay.com/videos/id-172597/",
+  "Alexvo996 (Pixabay): https://pixabay.com/videos/id-380898/",
+  "u_qxb1q6wjyl (Pixabay): https://pixabay.com/videos/id-146644/",
+  "Yoniteck (Pixabay): https://pixabay.com/videos/id-6574/",
+  "RoyBuri (Pixabay): https://pixabay.com/videos/id-133583/",
+  "loilamtan (Pixabay): https://pixabay.com/videos/id-41002/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-103275/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-239034/",
+  "19168820 (Pixabay): https://pixabay.com/videos/id-208356/",
+  "Afzaal0001 (Pixabay): https://pixabay.com/videos/id-226957/",
+  "Neugiernase (Pixabay): https://pixabay.com/videos/id-62028/",
+  "Peter_Hanzo (Pixabay): https://pixabay.com/videos/id-214817/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-222112/",
+  "TatianaTz (Pixabay): https://pixabay.com/videos/id-343653/",
+  "Mehul_photography_15 (Pixabay): https://pixabay.com/videos/id-172183/"
+ ],
+ "id": "trend-horse-eyes-on-sides",
+ "hook": "A horse sees almost everything",
+ "title": "Why Horses Have Eyes on the Sides (They See Almost 350°) #shorts",
+ "description": "A horse's side-set eyes give it a view of about 350 degrees, and they are the largest eyes of any land mammal. But horses have blind spots right in front of the nose and directly behind them, so never walk up behind a horse.\n\nFollow for what's trending, explained!\n\n#horses #horsefacts #equestrian #animalfacts #shorts",
+ "tags": [
+  "horses",
+  "horse vision",
+  "horse eyes",
+  "horse facts",
+  "equestrian",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are a horse's eyes on the sides of its head?",
+   "clip_id": 143040,
+   "clip2_id": 343653,
+   "items": [
+    {
+     "emoji": "🐴",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/ccb32f48f9e4524c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f51fa71e454b841d.mp4"
+  },
+  {
+   "say": "They let a horse see almost all the way around, about 350 degrees.",
+   "clip_id": 206294,
+   "clip2_id": 172597,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "",
+    "suffix": "°",
+    "y": 0.55,
+    "value": 350,
+    "label": "FIELD OF VIEW"
+   },
+   "inset_id": 380898,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/311b487ba0e938d4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/7186bdd90f229e8c.mp4",
+   "inset_path": "/root/.cache/shorts_clips/ca72545fc61f83c5.mp4"
+  },
+  {
+   "say": "We see about 180. And horses have the biggest eyes of any land mammal.",
+   "clip_id": 146644,
+   "clip2_id": 6574,
+   "items": [
+    {
+     "emoji": "🏆",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BIGGEST EYES",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/b22332159e62766f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1d1c7d4522399a3c.mp4"
+  },
+  {
+   "say": "Side eyes are a prey trick. Predators, like wolves, have eyes in front.",
+   "clip_id": 133583,
+   "clip2_id": 41002,
+   "items": [
+    {
+     "emoji": "🐺",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 103275,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/2405e85c7b5f3b4a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2582d7065be21b28.mp4",
+   "inset_path": "/root/.cache/shorts_clips/378c2f8549a90786.mp4"
+  },
+  {
+   "say": "So a grazing horse can spot movement long before a predator gets close.",
+   "clip_id": 239034,
+   "clip2_id": 208356,
+   "items": [
+    {
+     "emoji": "🌾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SPOT MOVEMENT",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/2647e47d4546f5f4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/29034e052bb690f2.mp4"
+  },
+  {
+   "say": "But there are blind spots, right in front of its nose, and directly behind it.",
+   "clip_id": 226957,
+   "clip2_id": 62028,
+   "items": [
+    {
+     "emoji": "🚫",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BLIND SPOTS",
+   "punch_y": 0.66,
+   "punch_delay": 1.0,
+   "clip_path": "/root/.cache/shorts_clips/49da6d5c41f02bf5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/d706728ebe103da0.mp4"
+  },
+  {
+   "say": "So never walk up behind a horse. It can't see you, and it might kick.",
+   "clip_id": 214817,
+   "clip2_id": 222112,
+   "items": [
+    {
+     "emoji": "⚠️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "MIGHT KICK",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/57da73c506cfa838.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9ccdad4636e9ae1a.mp4"
+  },
+  {
+   "say": "Come from the side and talk. That's why a horse's eyes are on the sides of its head.",
+   "clip_id": 343653,
+   "clip2_id": 172183,
+   "items": [
+    {
+     "emoji": "👋",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f51fa71e454b841d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/6b2e1a5a70c2d77a.mp4"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-arctic-fox-minus-70",
+ "hook": "This fox never shivers",
+ "title": "The Arctic Fox Doesn't Shiver Until -70°C (Here's How) #shorts",
+ "description": "Arctic foxes don't need to shiver until about -70°C (-94°F). Fur on their paw soles, a heat swap in their legs, a compact body with small ears and a tail they use as a blanket keep them warm.\n\nFollow for what's trending, explained!\n\n#arcticfox #fox #snow #animalfacts #shorts",
+ "tags": [
+  "arctic fox",
+  "fox",
+  "snow day",
+  "winter animals",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "The arctic fox doesn't shiver until minus 70 degrees.",
+   "clip_id": 385341,
+   "clip2_id": 382171,
+   "items": [
+    {
+     "emoji": "🦊",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/52965ffa303a5fa1.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8be30a719a2c1745.mp4"
+  },
+  {
+   "say": "That's minus 94 Fahrenheit. Its coat is called the best insulation of any mammal.",
+   "clip_id": 345020,
+   "clip2_id": 191288,
+   "items": [
+    {
+     "emoji": "🥶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "prefix": "-",
+    "suffix": "°C",
+    "y": 0.55,
+    "value": 70,
+    "label": "BEFORE IT SHIVERS"
+   },
+   "clip_path": "/root/.cache/shorts_clips/38b670222b8e7fc6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/52b452bfb7fddbcd.mp4"
+  },
+  {
+   "say": "Even its paw soles are furry, like built-in snow boots.",
+   "clip_id": 382171,
+   "clip2_id": 333483,
+   "items": [
+    {
+     "emoji": "🥾",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "FURRY PAWS",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/8be30a719a2c1745.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b46c0b70e7e08535.mp4"
+  },
+  {
+   "say": "In its legs, warm blood flowing down heats the cold blood coming back up.",
+   "clip_id": 63281,
+   "clip2_id": 7090,
+   "items": [
+    {
+     "emoji": "🔁",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "HEAT SWAP",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/dba3b721274094a2.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/200971d6d3e31aa9.mp4"
+  },
+  {
+   "say": "Small ears and a round, compact body let less heat leak out.",
+   "clip_id": 396321,
+   "clip2_id": 385341,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/bbe9a1ee3271ed2a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/52965ffa303a5fa1.mp4"
+  },
+  {
+   "say": "When it sleeps, it wraps its fluffy tail around itself like a blanket.",
+   "clip_id": 335201,
+   "clip2_id": 396321,
+   "items": [
+    {
+     "emoji": "🛌",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TAIL BLANKET",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/51b8a086a565a265.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/bbe9a1ee3271ed2a.mp4"
+  },
+  {
+   "say": "Its coat even changes color, white in winter and brown in summer.",
+   "clip_id": 225882,
+   "clip2_id": 48188,
+   "items": [
+    {
+     "emoji": "🔄",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 48188,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/39e058201476c815.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/24f340687acac659.mp4",
+   "inset_path": "/root/.cache/shorts_clips/24f340687acac659.mp4"
+  },
+  {
+   "say": "It can even hear prey under the snow. That's how the arctic fox laughs at minus 70.",
+   "clip_id": 333483,
+   "clip2_id": 382171,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "UNDER THE SNOW",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/b46c0b70e7e08535.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8be30a719a2c1745.mp4"
+  }
+ ]
+}
