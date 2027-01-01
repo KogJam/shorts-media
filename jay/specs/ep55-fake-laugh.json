@@ -1,0 +1,98 @@
+{
+ "id": "jay-ep55-fake-laugh",
+ "title": "When You Laugh At A Joke You Didn't Hear",
+ "hook": "POV: you laughed but didn't hear the joke",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 55,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "You laughed at a joke you didn't even hear.",
+   "img": "jay/lib/jay_party_fakelaugh.png",
+   "key": "laughed",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Now Mia asks: which part was funny?",
+   "img": "jay/lib/woman_bob_party_stare.png",
+   "key": "funny",
+   "move": "push"
+  },
+  {
+   "say": "Everybody turns. Even the frog lamp.",
+   "img": "jay/lib/party_guests_stare_frog.png",
+   "key": "frog",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "You say: the ending. She wasn't finished.",
+   "img": "jay/lib/jay_party_nervous_nod.png",
+   "key": "ending",
+   "move": "push"
+  },
+  {
+   "say": "He laughed at the intro. Absolute clown!",
+   "img": "jay/lib/theo_party_spill_laugh.png",
+   "key": "clown",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "You nod like a wise owl. Classic. Nobody knows why.",
+   "img": "jay/lib/jay_party_scheme_hands.png",
+   "key": "classic",
+   "move": "pan_l"
+  },
+  {
+   "say": "Then she finishes. She got fired today.",
+   "img": "jay/lib/woman_bob_party_stare.png",
+   "key": "fired",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You laughed at her getting fired. Holy shit.",
+   "img": "jay/lib/jay_silent_scream.png",
+   "key": "shit",
+   "move": "push",
+   "sfx": "impact"
+  },
+  {
+   "say": "You turn the laugh into a cough. Then a tiny hiccup.",
+   "img": "jay/lib/jay_party_lean_woman.png",
+   "key": "hiccup",
+   "move": "pan_r"
+  },
+  {
+   "say": "What the hell was that, a broken car alarm?",
+   "img": "jay/lib/theo_party_evil_grin.png",
+   "key": "hell",
+   "move": "shake",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "Twist: Mia laughs too. She hated that job.",
+   "img": "jay/lib/jay_closeup_deadpan.png",
+   "key": "hated",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "Then she tells a new joke. You don't hear a single word. And you laugh.",
+   "img": "jay/lib/jay_party_fakelaugh.png",
+   "key": "laugh",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
