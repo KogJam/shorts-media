@@ -1,0 +1,85 @@
+{
+ "id": "jay-ep56-autocorrect",
+ "title": "When Autocorrect Texts Your Boss For You",
+ "hook": "POV: autocorrect texted your boss",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music_seed": 56,
+ "voices": {
+  "narrator": 0,
+  "theo": 3
+ },
+ "lines": [
+  {
+   "say": "Autocorrect just told your boss you're stuck in a giraffe.",
+   "img": "jay/lib/jay_sofa_sent_horror.png",
+   "key": "giraffe",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You meant traffic. You're on the sofa.",
+   "img": "jay/lib/jay_sofa_phone_hover.png",
+   "key": "sofa",
+   "move": "push"
+  },
+  {
+   "say": "Boss reads it. Three dots. Nothing.",
+   "img": "jay/lib/boss_meeting_eyebrow.png",
+   "key": "nothing",
+   "move": "push",
+   "sfx": "pop"
+  },
+  {
+   "say": "You fix it: sorry, I meant traffic.",
+   "img": "jay/lib/jay_bed_typing_sweat.png",
+   "key": "traffic",
+   "move": "pan_r"
+  },
+  {
+   "say": "It sends: sorry, I meat traffic.",
+   "img": "jay/lib/jay_silent_scream.png",
+   "key": "meat",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You're a meat giraffe now. Congrats, dumbass!",
+   "img": "jay/lib/theo_sofa_pointing.png",
+   "key": "dumbass",
+   "move": "shake",
+   "sfx": "pop",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "Autocorrect off. On my way becomes: in my wya.",
+   "img": "jay/lib/jay_sofa_realize.png",
+   "key": "wya",
+   "move": "push"
+  },
+  {
+   "say": "He thinks a raccoon has your phone. Holy shit.",
+   "img": "jay/lib/theo_phone_facepalm.png",
+   "key": "raccoon",
+   "move": "shake",
+   "who": "theo",
+   "speed": 1.12
+  },
+  {
+   "say": "Twist: he replies. Same, stuck in a giraffe. In a bathrobe.",
+   "img": "jay/lib/boss_bathrobe_videocall.png",
+   "key": "bathrobe",
+   "move": "snap",
+   "sfx": "impact"
+  },
+  {
+   "say": "You type: haha same. It says you're stuck in a giraffe.",
+   "img": "jay/lib/jay_sofa_sent_horror.png",
+   "key": "giraffe",
+   "move": "snap",
+   "sfx": "impact"
+  }
+ ]
+}
