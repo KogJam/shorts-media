@@ -1,0 +1,194 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-camel-sandstorm",
+ "hook": "Why camels don't mind sandstorms",
+ "title": "Why Camels Don't Mind Sandstorms (They Have Built-In Wipers) #shorts",
+ "description": "Camels have a third eyelid that wipes sand away like a windscreen wiper, long lashes (Bactrians have two rows), nostrils they can fully close and wide snowshoe-like feet.\n\nFollow for what's trending, explained!\n\n#camel #desert #sandstorm #animalfacts #shorts",
+ "tags": [
+  "camel",
+  "camels",
+  "desert",
+  "sandstorm",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why don't camels mind sandstorms?",
+   "clip_id": 199821,
+   "clip2_id": 100591,
+   "items": [
+    {
+     "emoji": "🐪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/eda7192e45db5ca5.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/1f46744ab9efee1e.mp4"
+  },
+  {
+   "say": "They have built-in windshield wipers. A third eyelid sweeps the sand out.",
+   "clip_id": 168304,
+   "clip2_id": 145516,
+   "items": [
+    {
+     "emoji": "🧽",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "THIRD EYELID",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/d2ad004d8641c134.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5f1a96c4f76b86c6.mp4"
+  },
+  {
+   "say": "Bactrian camels even have two rows of long eyelashes.",
+   "clip_id": 100591,
+   "clip2_id": 199821,
+   "items": [
+    {
+     "emoji": "👁️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": "",
+    "label": "ROWS OF LASHES",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/1f46744ab9efee1e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/eda7192e45db5ca5.mp4"
+  },
+  {
+   "say": "Research found the best lash length is about one third of the eye's width.",
+   "clip_id": 168304,
+   "clip2_id": 145516,
+   "items": [
+    {
+     "emoji": "📏",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "ONE THIRD",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "inset_id": 100591,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/d2ad004d8641c134.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5f1a96c4f76b86c6.mp4",
+   "inset_path": "/root/.cache/shorts_clips/1f46744ab9efee1e.mp4"
+  },
+  {
+   "say": "When sand starts flying, they can fully close their nostrils.",
+   "clip_id": 358451,
+   "clip2_id": 365000,
+   "items": [
+    {
+     "emoji": "👃",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NOSE SHUT",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "inset_id": 241694,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/b6b492d932e2e175.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5813783f7fa8f2c1.mp4",
+   "inset_path": "/root/.cache/shorts_clips/e84d99d14ffc22aa.mp4"
+  },
+  {
+   "say": "Wide, two-toed feet spread out like snowshoes, so they don't sink.",
+   "clip_id": 112040,
+   "clip2_id": 149780,
+   "items": [
+    {
+     "emoji": "🦶",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SNOWSHOES",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/60b461d69cd7058d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2d6b0a1fbcb72fc1.mp4"
+  },
+  {
+   "say": "That matters when a camel can weigh up to 1,000 kilograms.",
+   "clip_id": 26994,
+   "clip2_id": 217298,
+   "items": [
+    {
+     "emoji": "🏋️",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 1000,
+    "prefix": "",
+    "suffix": " KG",
+    "label": "UP TO",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/c80504291b49e0d4.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fbeeb7304c2c9ff8.mp4"
+  },
+  {
+   "say": "Wipers, lashes, a nose that shuts. That's why camels don't mind sandstorms.",
+   "clip_id": 290297,
+   "clip2_id": 199821,
+   "items": [
+    {
+     "emoji": "🌪️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SAND PROOF",
+   "punch_y": 0.66,
+   "punch_delay": 1.4,
+   "clip_path": "/root/.cache/shorts_clips/4540dfba9c65bbfe.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/eda7192e45db5ca5.mp4"
+  }
+ ]
+}

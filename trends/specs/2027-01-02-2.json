@@ -1,0 +1,206 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [
+  "dlabiebrzy (Pixabay): https://pixabay.com/videos/id-56136/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-116657/",
+  "Garyuk31 (Pixabay): https://pixabay.com/videos/id-8623/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-93235/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-116657/",
+  "mda621326 (Pixabay): https://pixabay.com/videos/id-80954/",
+  "Lirofilm (Pixabay): https://pixabay.com/videos/id-18244/",
+  "mds524680 (Pixabay): https://pixabay.com/videos/id-80154/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-161402/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-103280/",
+  "Lirofilm (Pixabay): https://pixabay.com/videos/id-18244/",
+  "OrsonCarte (Pixabay): https://pixabay.com/videos/id-354906/",
+  "flutie8211 (Pixabay): https://pixabay.com/videos/id-363944/",
+  "danydory (Pixabay): https://pixabay.com/videos/id-65809/",
+  "federicomaderno (Pixabay): https://pixabay.com/videos/id-139660/",
+  "NickyPe (Pixabay): https://pixabay.com/videos/id-93235/",
+  "mda621326 (Pixabay): https://pixabay.com/videos/id-80290/",
+  "dianakuehn30010 (Pixabay): https://pixabay.com/videos/id-26934/"
+ ],
+ "id": "trend-owl-silent-flight",
+ "hook": "Why can't you hear owls?",
+ "title": "Why You Can't Hear an Owl Fly (Its Feathers Eat the Sound) #shorts",
+ "description": "A barn owl can glide in at about 2 mph on huge wings. Comb-like edges, a soft fringe and velvety feathers kill the noise, so prey can't hear it and it can hear prey.\n\nFollow for what's trending, explained!\n\n#owl #owls #birds #animalfacts #shorts",
+ "tags": [
+  "owl",
+  "owls",
+  "silent flight",
+  "barn owl",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why can't you hear an owl fly?",
+   "clip_id": 56136,
+   "clip2_id": 116657,
+   "items": [
+    {
+     "emoji": "🦉",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/f46832c5990c2c3e.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/c31a6699fa45402f.mp4"
+  },
+  {
+   "say": "Most birds whoosh and flap. A barn owl can glide in at just 2 miles per hour.",
+   "clip_id": 8623,
+   "clip2_id": 93235,
+   "items": [
+    {
+     "emoji": "🐦",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 2,
+    "prefix": "",
+    "suffix": " MPH",
+    "label": "BARN OWL GLIDE",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/8067323483a66fd6.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/653a02b839d348c1.mp4"
+  },
+  {
+   "say": "Its wings are huge for its light body, so it barely needs to flap.",
+   "clip_id": 116657,
+   "clip2_id": 80954,
+   "items": [
+    {
+     "emoji": "🪶",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "BARELY FLAPS",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/c31a6699fa45402f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/def6482184e5a778.mp4"
+  },
+  {
+   "say": "The front edge of its wing feathers has tiny combs that break up the air.",
+   "clip_id": 18244,
+   "clip2_id": 80154,
+   "items": [
+    {
+     "emoji": "🪮",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TINY COMBS",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/34fe858fc434950a.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/8a88f71663828b65.mp4"
+  },
+  {
+   "say": "The back edge ends in a soft, porous fringe that calms the noisy swirls.",
+   "clip_id": 161402,
+   "clip2_id": 103280,
+   "items": [
+    {
+     "emoji": "🌀",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "SOFT FRINGE",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "inset_id": 18244,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/18ae972590c2589d.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/b0b8f729883fc959.mp4",
+   "inset_path": "/root/.cache/shorts_clips/34fe858fc434950a.mp4"
+  },
+  {
+   "say": "And the top is covered in velvety fluff that soaks up sound.",
+   "clip_id": 354906,
+   "clip2_id": 363944,
+   "items": [
+    {
+     "emoji": "🤫",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "VELVET",
+   "punch_y": 0.66,
+   "punch_delay": 1.8,
+   "clip_path": "/root/.cache/shorts_clips/14a095a92d650b3c.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/fd488c9be5abd541.mp4"
+  },
+  {
+   "say": "Silence works twice. The mouse can't hear the owl, and the owl can hear the mouse.",
+   "clip_id": 65809,
+   "clip2_id": 139660,
+   "items": [
+    {
+     "emoji": "🐭",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "inset_id": 93235,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/ceb6107029a5182a.mp4",
+   "inset_path": "/root/.cache/shorts_clips/653a02b839d348c1.mp4"
+  },
+  {
+   "say": "Fish owls don't need stealth, so they lack all this. That's why you can't hear an owl fly.",
+   "clip_id": 80290,
+   "clip2_id": 26934,
+   "items": [
+    {
+     "emoji": "👂",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "STEALTH MODE",
+   "punch_y": 0.66,
+   "punch_delay": 1.2,
+   "clip_path": "/root/.cache/shorts_clips/3cdcc1dd9e6ffc46.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/abe8ea57017fc469.mp4"
+  }
+ ]
+}

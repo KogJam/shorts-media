@@ -1,0 +1,191 @@
+{
+ "voice": "bm_lewis",
+ "speed": 1.08,
+ "music": "upbeat",
+ "endcard": "FOLLOW: TRENDS EXPLAINED",
+ "credits": [],
+ "id": "trend-cats-fish-umami",
+ "hook": "Why are cats obsessed with fish?",
+ "title": "Why Cats Are Obsessed With Fish (Their Ancestors Never Ate It) #shorts",
+ "description": "Cats' wild ancestors hunted in dry lands, not at sea, and cats can't even taste sweet. A study of 25 cats showed their umami sensor loves two compounds that tuna is packed with.\n\nFollow for what's trending, explained!\n\n#cats #catfacts #tuna #animalfacts #shorts",
+ "tags": [
+  "cats",
+  "cat facts",
+  "why cats love fish",
+  "tuna",
+  "animal facts",
+  "shorts"
+ ],
+ "lines": [
+  {
+   "say": "Why are cats so obsessed with fish?",
+   "clip_id": 256770,
+   "clip2_id": 2360,
+   "items": [
+    {
+     "emoji": "🐟",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "clip_path": "/root/.cache/shorts_clips/9146c9821089724b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5b8a8c44750e1b6f.mp4"
+  },
+  {
+   "say": "Their wild ancestors hunted mice in dry lands, far from any sea.",
+   "clip_id": 39903,
+   "clip2_id": 65809,
+   "items": [
+    {
+     "emoji": "🏜️",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "NO SEA",
+   "punch_y": 0.66,
+   "punch_delay": 2.4,
+   "clip_path": "/root/.cache/shorts_clips/49d0f1d1fa4fa5d7.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/dccf709d8929fa01.mp4"
+  },
+  {
+   "say": "And cats can't even taste sweet. Their sweet gene is broken.",
+   "clip_id": 4916,
+   "clip2_id": 133587,
+   "items": [
+    {
+     "emoji": "🍬",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3,
+     "cross": true
+    }
+   ],
+   "punch": "NO SWEET",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/6df417250bf760a8.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2bbee0a9745d2ce9.mp4"
+  },
+  {
+   "say": "But they can taste umami, the savory, meaty taste.",
+   "clip_id": 2360,
+   "clip2_id": 215338,
+   "items": [
+    {
+     "emoji": "🍖",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "UMAMI",
+   "punch_y": 0.66,
+   "punch_delay": 1.3,
+   "inset_id": 154115,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/5b8a8c44750e1b6f.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4",
+   "inset_path": "/root/.cache/shorts_clips/0403eb8984673892.mp4"
+  },
+  {
+   "say": "Scientists tested 25 cats with bowls of flavored water.",
+   "clip_id": 133587,
+   "clip2_id": 94319,
+   "items": [
+    {
+     "emoji": "🧪",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "number": {
+    "value": 25,
+    "prefix": "",
+    "suffix": "",
+    "label": "CATS TESTED",
+    "y": 0.55
+   },
+   "clip_path": "/root/.cache/shorts_clips/2bbee0a9745d2ce9.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/9fdc74a4c7891438.mp4"
+  },
+  {
+   "say": "The cats picked the bowls that made their umami sensor fire the hardest.",
+   "clip_id": 165303,
+   "clip2_id": 215338,
+   "items": [
+    {
+     "emoji": "⚡",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "MAX UMAMI",
+   "punch_y": 0.66,
+   "punch_delay": 2.6,
+   "clip_path": "/root/.cache/shorts_clips/997c9f7ed4a9a3ac.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/f4a74fcf3dfeb967.mp4"
+  },
+  {
+   "say": "And tuna is loaded with exactly those two compounds.",
+   "clip_id": 154115,
+   "clip2_id": 16166,
+   "items": [
+    {
+     "emoji": "🍣",
+     "x": 0.76,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "TUNA",
+   "punch_y": 0.66,
+   "punch_delay": 2.2,
+   "inset_id": 256770,
+   "inset_delay": 1.5,
+   "inset_y": 0.45,
+   "clip_path": "/root/.cache/shorts_clips/0403eb8984673892.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/2e6a366b5cf472c5.mp4",
+   "inset_path": "/root/.cache/shorts_clips/9146c9821089724b.mp4"
+  },
+  {
+   "say": "So it's not the fish. It's the meaty taste. That's why cats are obsessed with fish.",
+   "clip_id": 256770,
+   "clip2_id": 2360,
+   "items": [
+    {
+     "emoji": "😻",
+     "x": 0.25,
+     "y": 0.3,
+     "size": 0.15,
+     "anim": "pop",
+     "delay": 0.3
+    }
+   ],
+   "punch": "MEATY TASTE",
+   "punch_y": 0.66,
+   "punch_delay": 1.6,
+   "clip_path": "/root/.cache/shorts_clips/9146c9821089724b.mp4",
+   "clip2_path": "/root/.cache/shorts_clips/5b8a8c44750e1b6f.mp4"
+  }
+ ]
+}
